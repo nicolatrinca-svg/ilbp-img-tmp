@@ -1,6 +1,0 @@
-<?php // wp eval-file rl.php [go] : adds fa to the newsletter router (IT 4737) and llms.txt, backups first, only additions
-global $wpdb; $go=($args[0]??'')==='go'; $c=$wpdb->get_var("SELECT post_content FROM $wpdb->posts WHERE ID=4737");
-if(strpos($c,'"fa":')) echo "router has fa\n"; else { $a='"uz":"/uz/obuna-tasdiqlandi/",'; if(substr_count($c,$a)!==1) die("router anchor\n"); $add='"fa":"/fa/taid-eshterak/",'; $x=str_replace($a,$a.$add,$c); echo strlen($c),' > ',strlen($x),"\n"; if($go){ file_put_contents(__DIR__.'/router-before.html',$c); $wpdb->update($wpdb->posts,['post_content'=>$x],['ID'=>4737]); clean_post_cache(4737); echo $wpdb->get_var("SELECT post_content FROM $wpdb->posts WHERE ID=4737")===$x?"router ok\n":"router DIFF\n"; } }
-$f=ABSPATH.'llms.txt'; $l=file_get_contents($f); if(strpos($l,'`/fa/`')) die("llms has fa\n");
-$x=preg_replace_callback('/in (\d+) other languages/',fn($m)=>'in '.($m[1]+1).' other languages',$l,1,$k); $x=preg_replace('/(, | and )(Uzbek `\/uz\/`)/','$1Persian `/fa/`$1$2',$x,1,$q);
-echo "llms $k $q ",strlen($l),' > ',strlen($x),"\n"; if($k===1&&$q===1){ preg_match('/.{90}`\/fa\/`.{60}/su',$x,$m); echo $m[0]??'',"\n"; if($go){ copy($f,__DIR__.'/llms-before.txt'); file_put_contents($f,$x); echo "llms ok\n"; } }
