@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Pakistan – Il Backpacker</name>
+<description>The places mentioned in the guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/
+Positions: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Monal viewpoint</name><description>What to do and see in Islamabad
+Google Maps: https://maps.app.goo.gl/4VEjoUBfo7RGLpWr5
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>73.065968,33.760031,0</coordinates></Point></Placemark>
+<Placemark><name>Daman-e-Koh</name><description>What to do and see in Islamabad
+Google Maps: https://maps.app.goo.gl/ULkKVLshPZcwDDjRA
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>73.056499,33.738314,0</coordinates></Point></Placemark>
+<Placemark><name>Walled City of Lahore</name><description>What to do and see in Lahore
+Google Maps: https://maps.app.goo.gl/S5ZQ9S3f1MPtC5oL8
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>74.316998,31.584002,0</coordinates></Point></Placemark>
+<Placemark><name>Badshahi Mosque</name><description>What to do and see in Lahore
+Google Maps: https://maps.app.goo.gl/gCV28RBvR5dtUYjNA
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>74.309673,31.588144,0</coordinates></Point></Placemark>
+<Placemark><name>Gurdwara Dehra Sahib Sikh temple</name><description>What to do and see in Lahore
+Google Maps: https://maps.app.goo.gl/wWCBcuuf7zzbbTHG7
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>74.311726,31.58984,0</coordinates></Point></Placemark>
+<Placemark><name>Wazir Khan Mosque</name><description>What to do and see in Lahore
+Google Maps: https://maps.app.goo.gl/TiNTiRUocdC39XWj6
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>74.32333,31.583057,0</coordinates></Point></Placemark>
+<Placemark><name>Lahore Museum</name><description>What to do and see in Lahore
+Google Maps: https://maps.app.goo.gl/DJdpz4WH4PTjAd8h8
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>74.308102,31.568441,0</coordinates></Point></Placemark>
+<Placemark><name>Lahore: bus stations in the south</name><description>What to do and see in Lahore
+Google Maps: https://goo.gl/maps/C2zB6nLw11n4hFy86
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>74.273304,31.537197,0</coordinates></Point></Placemark>
+<Placemark><name>Regale Internet Inn</name><description>What to do and see in Lahore
+Google Maps: https://goo.gl/maps/EZctdkgeLEb4qF9MA
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>74.318913,31.561337,0</coordinates></Point></Placemark>
+<Placemark><name>Fairy Meadows: viewpoint</name><description>What to do and see in Fairy Meadows
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=35.337704,74.580872
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>74.580872,35.337704,0</coordinates></Point></Placemark>
+<Placemark><name>Rakhiot Bridge</name><description>What to do and see in Fairy Meadows
+Google Maps: https://maps.app.goo.gl/PMqufHtSqF9pgbgp9
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>74.591905,35.492429,0</coordinates></Point></Placemark>
+<Placemark><name>Rakaposhi View</name><description>Minapin (Rakaposhi Base Camp)
+Google Maps: https://goo.gl/maps/WspHJvZj4MXcFcYJ8
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>74.488422,36.2395,0</coordinates></Point></Placemark>
+<Placemark><name>Osho Thang Hotel</name><description>How to get to Rakaposhi Base Camp
+Google Maps: https://goo.gl/maps/APEav3XBaFZcdzoy8
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>74.530777,36.252199,0</coordinates></Point></Placemark>
+<Placemark><name>Café de Hunza</name><description>What to do and see in Karimabad
+Google Maps: https://goo.gl/maps/DbDU1hqPP47XAKkh6
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>74.670177,36.321339,0</coordinates></Point></Placemark>
+<Placemark><name>Baltit Fort</name><description>What to do and see in Karimabad
+Google Maps: https://maps.app.goo.gl/RPRhbJQ6XLBVvCRY6
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>74.669781,36.32564,0</coordinates></Point></Placemark>
+<Placemark><name>Altit Fort</name><description>What to do and see in Karimabad
+Google Maps: https://maps.app.goo.gl/nMJxHAQA9SxsyDUV7
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>74.681858,36.316212,0</coordinates></Point></Placemark>
+<Placemark><name>Eagle’s Nest</name><description>What to do and see in Karimabad
+Google Maps: https://maps.app.goo.gl/MLHfnECxY7XjQQUz7
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>74.690506,36.323874,0</coordinates></Point></Placemark>
+<Placemark><name>Ganish</name><description>What to do and see in Karimabad
+Google Maps: https://maps.app.goo.gl/xuhXAYHHRvyNJihj6
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>74.668385,36.313143,0</coordinates></Point></Placemark>
+<Placemark><name>Ultar base camp: start of the trail</name><description>What to do and see in Karimabad
+Google Maps: https://goo.gl/maps/iHpb8Rmr2UeEd9jM7
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>74.668639,36.32579,0</coordinates></Point></Placemark>
+<Placemark><name>Hopper: as far as I got</name><description>What to do and see in Hopper
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=36.190293,74.821721
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>74.821721,36.190293,0</coordinates></Point></Placemark>
+<Placemark><name>Passu suspension bridge</name><description>What to do and see in Passu
+Google Maps: https://goo.gl/maps/GKmj5PXbfpqXJm5X6
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>74.900528,36.44755,0</coordinates></Point></Placemark>
+<Placemark><name>Borith Lake</name><description>What to do and see in Passu
+Google Maps: https://goo.gl/maps/HWpZ1SxZCL2TqNTt5
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>74.862408,36.43074,0</coordinates></Point></Placemark>
+<Placemark><name>Passu Glacier: viewpoint</name><description>What to do and see in Passu
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=36.454219,74.843605
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>74.843605,36.454219,0</coordinates></Point></Placemark>
+<Placemark><name>Passu Peak</name><description>What to do and see in Passu
+Google Maps: https://maps.app.goo.gl/vVD333h2MEGNWKXs8
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>74.882565,36.482679,0</coordinates></Point></Placemark>
+<Placemark><name>PTDC Motel</name><description>What to do and see in Skardu
+Google Maps: https://goo.gl/maps/2oE5fPeFsiLpQnUX9
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>75.647465,35.295549,0</coordinates></Point></Placemark>
+<Placemark><name>Kharpocho Fort</name><description>What to do and see in Skardu
+Google Maps: https://goo.gl/maps/QoFFTnk1u3bDRXvN6
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>75.639549,35.303789,0</coordinates></Point></Placemark>
+<Placemark><name>Manthokha</name><description>What to do and see in Skardu
+Google Maps: https://goo.gl/maps/qEGuAiRu58ZNgG4j6
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>75.995354,35.066492,0</coordinates></Point></Placemark>
+<Placemark><name>Indus Motel</name><description>What to do and see in Skardu
+Google Maps: https://goo.gl/maps/suLqCqaeBSgXNZNc9
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>75.624691,35.302383,0</coordinates></Point></Placemark>
+<Placemark><name>Chota Pani</name><description>What to do and see in Deosai
+Google Maps: https://goo.gl/maps/95ccHyqjwGjNrbMe8
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>75.332035,35.003756,0</coordinates></Point></Placemark>
+<Placemark><name>Rama Lake</name><description>Astore and Rama Lake
+Google Maps: https://maps.app.goo.gl/NLch8gsxrNMfuZ3i9
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>74.786095,35.33025,0</coordinates></Point></Placemark>
+<Placemark><name>Al Farooq Hotel</name><description>Shandur Pass
+Google Maps: https://goo.gl/maps/6BQRx9PzMmujSeNQ6
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>71.787342,35.855688,0</coordinates></Point></Placemark>
+<Placemark><name>Khalti Lake</name><description>Yasin Valley
+Google Maps: https://goo.gl/maps/xXa4HRMt2n7Mji1d9
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>73.363758,36.249218,0</coordinates></Point></Placemark>
+<Placemark><name>Bus to Gupis</name><description>Yasin Valley
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=35.923329,74.302955
+Guide: https://ilbackpacker.it/en/destinations-en/pakistan-en/backpacking-pakistan/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>74.302955,35.923329,0</coordinates></Point></Placemark>
+</Document>
+</kml>

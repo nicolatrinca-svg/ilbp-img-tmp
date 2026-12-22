@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Laos – Il Backpacker</name>
+<description>The places mentioned in the guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/
+Positions: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Huay Xai temple</name><description>What to do and see in Huay Xai
+Google Maps: https://goo.gl/maps/6RDrg3iXUbfNFcqD7
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>100.412544,20.277075,0</coordinates></Point></Placemark>
+<Placemark><name>Fort Carnot</name><description>What to do and see in Huay Xai
+Google Maps: https://goo.gl/maps/AyGqG4MWsWvNCvqR8
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>100.415184,20.272326,0</coordinates></Point></Placemark>
+<Placemark><name>Chiang Rai: Terminal 2</name><description>Gibbon Experience
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=19.858155,99.821030
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>99.82103,19.858155,0</coordinates></Point></Placemark>
+<Placemark><name>Chiang Rai: Terminal 1</name><description>Gibbon Experience
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=19.904740,99.834474
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>99.834474,19.90474,0</coordinates></Point></Placemark>
+<Placemark><name>Luang Namtha: morning market</name><description>What to do and see in Luang Namtha
+Google Maps: https://goo.gl/maps/EhysaEvRwCAX6dPD7
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.405876,20.997866,0</coordinates></Point></Placemark>
+<Placemark><name>Luang Namtha: night market</name><description>What to do and see in Luang Namtha
+Google Maps: https://goo.gl/maps/v56Tg7F8Azv9CefJA
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.409157,21.002851,0</coordinates></Point></Placemark>
+<Placemark><name>Into The Wild</name><description>What to do and see in Luang Namtha
+Google Maps: https://maps.app.goo.gl/TG13edzkFX1rMEkg7
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.409492,21.002193,0</coordinates></Point></Placemark>
+<Placemark><name>Pha Yueang Waterfall</name><description>Muang Sing
+Google Maps: https://maps.app.goo.gl/ZUKPTxiynVmGzsNM9
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>101.243599,21.125928,0</coordinates></Point></Placemark>
+<Placemark><name>Luang Namtha: scooter rental</name><description>Muang Sing
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=21.002851,101.409408
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>101.409408,21.002851,0</coordinates></Point></Placemark>
+<Placemark><name>Nateuy railway station</name><description>Muang Sing
+Google Maps: https://maps.app.goo.gl/GVwySriBVMv9Wwx89
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>101.644554,21.053785,0</coordinates></Point></Placemark>
+<Placemark><name>Manychan Guesthouse</name><description>Muang Sing
+Google Maps: https://goo.gl/maps/tPaNvXWHvbXQ4NVR7
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>101.409447,21.002671,0</coordinates></Point></Placemark>
+<Placemark><name>Adounsiri Guesthouse</name><description>Muang Sing
+Google Maps: https://goo.gl/maps/Z1aHvsWSDhJ3QzDV8
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>101.408592,21.001614,0</coordinates></Point></Placemark>
+<Placemark><name>Phadeng Peak</name><description>What to do and see in Nong Khiaw
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=20.570586,102.625438
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>102.625438,20.570586,0</coordinates></Point></Placemark>
+<Placemark><name>Phadeng: first viewpoint</name><description>What to do and see in Nong Khiaw
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=20.576904,102.607542
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>102.607542,20.576904,0</coordinates></Point></Placemark>
+<Placemark><name>Phadeng: second viewpoint</name><description>What to do and see in Nong Khiaw
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=20.576711,102.609195
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>102.609195,20.576711,0</coordinates></Point></Placemark>
+<Placemark><name>Pha Kuang Cave</name><description>Pha Kuang Cave
+Google Maps: https://maps.app.goo.gl/TjFZbjxFjPTSGLwi8
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>102.591789,20.582884,0</coordinates></Point></Placemark>
+<Placemark><name>Pha Tok Cave</name><description>Pha Kuang Cave
+Google Maps: https://maps.app.goo.gl/SNn7VZFg6cwFxn5m8
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>102.629524,20.553184,0</coordinates></Point></Placemark>
+<Placemark><name>Phanoi viewpoint</name><description>What to do in Muang Ngoy
+Google Maps: https://maps.app.goo.gl/szk4Df9cpqt1Dzfr9
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>102.677956,20.715066,0</coordinates></Point></Placemark>
+<Placemark><name>Phanoi: start of the trail</name><description>What to do in Muang Ngoy
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=20.712325,102.677317
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>102.677317,20.712325,0</coordinates></Point></Placemark>
+<Placemark><name>Pha Boom: start of the trail</name><description>What to do in Muang Ngoy
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=20.704223,102.676792
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>102.676792,20.704223,0</coordinates></Point></Placemark>
+<Placemark><name>Gecko Restaurant</name><description>What to do in Muang Ngoy
+Google Maps: https://maps.app.goo.gl/xok6mijCtdcNYqxC7
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>102.674858,20.7079,0</coordinates></Point></Placemark>
+<Placemark><name>Houay Bo</name><description>What to do in Muang Ngoy
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=20.680023,102.711679
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.711679,20.680023,0</coordinates></Point></Placemark>
+<Placemark><name>Houay Sen</name><description>What to do in Muang Ngoy
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=20.714102,102.721960
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.72196,20.714102,0</coordinates></Point></Placemark>
+<Placemark><name>Ban Na</name><description>What to do in Muang Ngoy
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=20.696545,102.711934
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.711934,20.696545,0</coordinates></Point></Placemark>
+<Placemark><name>Sabaydi Guesthouse</name><description>What to do in Muang Ngoy
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=20.709818,102.673989
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>102.673989,20.709818,0</coordinates></Point></Placemark>
+<Placemark><name>Phousi Hill</name><description>What to do and see in Luang Prabang
+Google Maps: https://goo.gl/maps/5u6xmzKjy9UMgyq66
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.137016,19.890253,0</coordinates></Point></Placemark>
+<Placemark><name>Luang Prabang: quiet spot by the river</name><description>What to do and see in Luang Prabang
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=19.897022,102.141004
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.141004,19.897022,0</coordinates></Point></Placemark>
+<Placemark><name>Royal Palace of Luang Prabang</name><description>What to do and see in Luang Prabang
+Google Maps: https://goo.gl/maps/55tm56RzGoLu12jz8
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.135567,19.892179,0</coordinates></Point></Placemark>
+<Placemark><name>UXO Museum</name><description>What to do and see in Luang Prabang
+Google Maps: https://goo.gl/maps/LBDfRb315ppzahGf9
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.136452,19.881939,0</coordinates></Point></Placemark>
+<Placemark><name>Big Brother Mouse</name><description>What to do and see in Luang Prabang
+Google Maps: https://goo.gl/maps/FZ1D7NJ5KtDMxPPe8
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.140739,19.895066,0</coordinates></Point></Placemark>
+<Placemark><name>Laos Buffalo Dairy</name><description>Kuang Si Waterfall
+Google Maps: https://goo.gl/maps/QuA1dsgbPTcmL5hq7
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.986488,19.793314,0</coordinates></Point></Placemark>
+<Placemark><name>Pak Ou Caves</name><description>Pak Ou Cave
+Google Maps: https://maps.app.goo.gl/1WRbFreySyXdbA1R9
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>102.210983,20.049188,0</coordinates></Point></Placemark>
+<Placemark><name>Luang Prabang: north bus station</name><description>Pak Ou Cave
+Google Maps: https://maps.app.goo.gl/G98tMP9vziQ7KG5z9
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>102.198093,19.921065,0</coordinates></Point></Placemark>
+<Placemark><name>Luang Prabang railway station</name><description>Pak Ou Cave
+Google Maps: https://maps.app.goo.gl/yUhabRo7yt4Fjqoo6
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>102.21405,19.867603,0</coordinates></Point></Placemark>
+<Placemark><name>Vang Vieng: main bridge</name><description>What to do and see in Vang Vieng
+Google Maps: https://goo.gl/maps/QAjQwwjgQA8FJkJt8
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.444378,18.92024,0</coordinates></Point></Placemark>
+<Placemark><name>Lagoon 3: cave</name><description>What to do and see in Vang Vieng
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=18.940292,102.336862
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>102.336862,18.940292,0</coordinates></Point></Placemark>
+<Placemark><name>Blue Lagoon 3</name><description>What to do and see in Vang Vieng
+Google Maps: https://maps.app.goo.gl/Y2wSDrHhtYZV9zsm9
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>102.336914,18.942008,0</coordinates></Point></Placemark>
+<Placemark><name>Nam Xay</name><description>What to do and see in Vang Vieng
+Google Maps: https://maps.app.goo.gl/u4nr3ciodPXTJsZe6
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>102.386818,18.923696,0</coordinates></Point></Placemark>
+<Placemark><name>Pha Ngeun</name><description>What to do and see in Vang Vieng
+Google Maps: https://maps.app.goo.gl/qCyCqoVfZjmy3Z8Z9
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>102.409187,18.923568,0</coordinates></Point></Placemark>
+<Placemark><name>Wat That</name><description>What to do and see in Vang Vieng
+Google Maps: https://goo.gl/maps/xEVb2sGqo7cQ2oc3A
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.449242,18.929326,0</coordinates></Point></Placemark>
+<Placemark><name>Wat Kang</name><description>What to do and see in Vang Vieng
+Google Maps: https://goo.gl/maps/bKFJtFBAM33nzZmNA
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.44928,18.926126,0</coordinates></Point></Placemark>
+<Placemark><name>Pizzeria Il Tavolo</name><description>What to do and see in Vang Vieng
+Google Maps: https://goo.gl/maps/CcuHneFbnxDzTaaN7
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>102.447159,18.927221,0</coordinates></Point></Placemark>
+<Placemark><name>Vang Vieng railway station</name><description>What to do and see in Vang Vieng
+Google Maps: https://maps.app.goo.gl/57rwVrgZfeVEscYv7
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>102.456398,18.953897,0</coordinates></Point></Placemark>
+<Placemark><name>Pha That Luang</name><description>What to do in Vientiane
+Google Maps: https://goo.gl/maps/ErVbyUKFzqJQzF4X6
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.636536,17.975873,0</coordinates></Point></Placemark>
+<Placemark><name>Buddha Park</name><description>What to do in Vientiane
+Google Maps: https://goo.gl/maps/wtSrtGiUYi99NZLe6
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>102.764648,17.912499,0</coordinates></Point></Placemark>
+<Placemark><name>Vientiane railway station</name><description>What to do in Vientiane
+Google Maps: https://maps.app.goo.gl/3EMt7cn8tPCcUEYE7
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>102.690735,18.047051,0</coordinates></Point></Placemark>
+<Placemark><name>Plain of Jars: site 1</name><description>What to do and see in Phonsavan
+Google Maps: https://goo.gl/maps/DZGDf3ZK8ENS9od96
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>103.152534,19.431275,0</coordinates></Point></Placemark>
+<Placemark><name>Plain of Jars: site 3</name><description>What to do and see in Phonsavan
+Google Maps: https://goo.gl/maps/s9REGqX7xGkJEafE8
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>103.150429,19.293025,0</coordinates></Point></Placemark>
+<Placemark><name>MAG Visitor Centre</name><description>What to do and see in Phonsavan
+Google Maps: https://goo.gl/maps/tRTGQNREduTfvQNv8
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>103.219864,19.450187,0</coordinates></Point></Placemark>
+<Placemark><name>Paseum cave</name><description>The Thakhek Loop
+Google Maps: https://maps.app.goo.gl/agobpwEr391QyMF67
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>104.856674,17.47169,0</coordinates></Point></Placemark>
+<Placemark><name>Buddha Cave</name><description>The Thakhek Loop
+Google Maps: https://maps.app.goo.gl/tj8y6FCYdfmxEWtA7
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>104.85154,17.47659,0</coordinates></Point></Placemark>
+<Placemark><name>Tham Nang Ene</name><description>The Thakhek Loop
+Google Maps: https://maps.app.goo.gl/njJeLFUmvibWPDdVA
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>104.947815,17.443765,0</coordinates></Point></Placemark>
+<Placemark><name>Xien Liap</name><description>The Thakhek Loop
+Google Maps: https://maps.app.goo.gl/tKuFKnuZNKJGHdtq7
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>104.909142,17.45341,0</coordinates></Point></Placemark>
+<Placemark><name>Tha Falang</name><description>The Thakhek Loop
+Google Maps: https://maps.app.goo.gl/dVhDEsbSgeohPj6C7
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>104.913033,17.468212,0</coordinates></Point></Placemark>
+<Placemark><name>Thakhek Loop: viewpoint</name><description>The Thakhek Loop
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=17.734344,105.151620
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.15162,17.734344,0</coordinates></Point></Placemark>
+<Placemark><name>Sabaidee Guesthouse</name><description>The Thakhek Loop
+Google Maps: https://maps.app.goo.gl/Ygt7eb1ifuhC82DX9
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>105.05275,17.843697,0</coordinates></Point></Placemark>
+<Placemark><name>Phosy Thalang Guesthouse</name><description>The Thakhek Loop
+Google Maps: https://maps.app.goo.gl/GoaUeS9JwX7r4JdT6
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>105.052689,17.843917,0</coordinates></Point></Placemark>
+<Placemark><name>Dragon Cave</name><description>The Thakhek Loop
+Google Maps: https://maps.app.goo.gl/c6kzYWprCaNQF1DD7
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>104.812538,18.221614,0</coordinates></Point></Placemark>
+<Placemark><name>Cool Springs</name><description>The Thakhek Loop
+Google Maps: https://maps.app.goo.gl/DJ4fSafeRRYVj7W79
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>104.713898,18.275635,0</coordinates></Point></Placemark>
+<Placemark><name>Sanhak Guest House</name><description>The Thakhek Loop
+Google Maps: https://maps.app.goo.gl/Rvfuj7t1aSemvZ3x7
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>104.532158,18.208667,0</coordinates></Point></Placemark>
+<Placemark><name>Khounthavy Guest House</name><description>The Thakhek Loop
+Google Maps: https://maps.app.goo.gl/62kHG1UgsbTdt3FU7
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>104.528206,18.207802,0</coordinates></Point></Placemark>
+<Placemark><name>Limestone Peaks Lookout</name><description>The Thakhek Loop
+Google Maps: https://maps.app.goo.gl/DBSQTMLG8HtUtKE28
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>104.484055,18.178081,0</coordinates></Point></Placemark>
+<Placemark><name>Tham Nam Non Cave</name><description>The Thakhek Loop
+Google Maps: https://maps.app.goo.gl/UjdvPbr9sripTJsb8
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>104.690559,18.028474,0</coordinates></Point></Placemark>
+<Placemark><name>Thong Dam Guesthouse</name><description>The Thakhek Loop
+Google Maps: https://maps.app.goo.gl/iJLKUac4fQaG74Nb6
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>104.746529,17.962679,0</coordinates></Point></Placemark>
+<Placemark><name>Blue Lagoon (Thakhek)</name><description>The Thakhek Loop
+Google Maps: https://maps.app.goo.gl/U6wR41sWGyA5nexP6
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>104.813835,17.643163,0</coordinates></Point></Placemark>
+<Placemark><name>St. Theresa Church</name><description>Savannakhet
+Google Maps: https://goo.gl/maps/2Lt41wtsx7MEVYU27
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>104.748718,16.557126,0</coordinates></Point></Placemark>
+<Placemark><name>That Ing Hang Stupa</name><description>Savannakhet
+Google Maps: https://goo.gl/maps/XRohTjHMASHavyQo7
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>104.851509,16.608615,0</coordinates></Point></Placemark>
+<Placemark><name>Wat Luang</name><description>Pakse
+Google Maps: https://goo.gl/maps/hUA4WTN1rUcrhLPy8
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>105.797829,15.121799,0</coordinates></Point></Placemark>
+<Placemark><name>Tad Phasouam waterfall</name><description>The Pakse Loop
+Google Maps: https://maps.app.goo.gl/9nz6uq5dreuvaRYB8
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.92186,15.276267,0</coordinates></Point></Placemark>
+<Placemark><name>Mr. Vieng coffee plantation</name><description>The Pakse Loop
+Google Maps: https://maps.app.goo.gl/KJPn6JXHzsPBnNUd8
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>106.103928,15.416518,0</coordinates></Point></Placemark>
+<Placemark><name>Tad Lo Waterfall</name><description>The Pakse Loop
+Google Maps: https://maps.app.goo.gl/RJ3zAK2uVgpuGDveA
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>106.272629,15.527687,0</coordinates></Point></Placemark>
+<Placemark><name>Tad Faed waterfall</name><description>The Pakse Loop
+Google Maps: https://maps.app.goo.gl/gcDoAzQtnn1o4bT18
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>106.751572,15.243849,0</coordinates></Point></Placemark>
+<Placemark><name>Tad Tayicseua</name><description>The Pakse Loop
+Google Maps: https://maps.app.goo.gl/dKbiAAnTB6fYx3h47
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>106.5905,15.084738,0</coordinates></Point></Placemark>
+<Placemark><name>Tad Fane</name><description>The Pakse Loop
+Google Maps: https://maps.app.goo.gl/dZmKqsCi2y7qbKbp7
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>106.129623,15.180818,0</coordinates></Point></Placemark>
+<Placemark><name>Tad Gneuang Waterfall</name><description>The Pakse Loop
+Google Maps: https://maps.app.goo.gl/1ATtKmF2rhXTMVTu7
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>106.138542,15.180364,0</coordinates></Point></Placemark>
+<Placemark><name>River garden</name><description>What to do and see in Si Phan Don
+Google Maps: https://maps.app.goo.gl/2gxu6u1v9MuysV659
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>105.9235,13.966421,0</coordinates></Point></Placemark>
+<Placemark><name>Mr.ky guest house</name><description>What to do and see in Si Phan Don
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=13.985546,105.913625
+Guide: https://ilbackpacker.it/en/destinations-en/laos-en/backpacking-laos/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>105.913625,13.985546,0</coordinates></Point></Placemark>
+</Document>
+</kml>
