@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Everest Base Camp Trek – Il Backpacker</name>
+<description>The places mentioned in the guide: https://ilbackpacker.it/en/destinations-en/nepal-en/trekking-everest-base-camp/
+Positions: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Nepal Tourism Board</name><description>Permits for trekking to Everest Base Camp
+Google Maps: https://goo.gl/maps/FsbuiN7Q9nzqzcWLA
+Guide: https://ilbackpacker.it/en/destinations-en/nepal-en/trekking-everest-base-camp/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>85.317009,27.702009,0</coordinates></Point></Placemark>
+<Placemark><name>Budget lodge</name><description>Trekking itinerary to Everest Base Camp starting from Lukla in 12 days
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=27.805186,86.713204
+Guide: https://ilbackpacker.it/en/destinations-en/nepal-en/trekking-everest-base-camp/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>86.713204,27.805186,0</coordinates></Point></Placemark>
+<Placemark><name>Khangri Resort</name><description>Trekking itinerary to Everest Base Camp starting from Lukla in 12 days
+Google Maps: https://maps.app.goo.gl/vQ4HmgjYD6pGFppR8
+Guide: https://ilbackpacker.it/en/destinations-en/nepal-en/trekking-everest-base-camp/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>86.871437,27.904152,0</coordinates></Point></Placemark>
+<Placemark><name>New EBC Guesthouse</name><description>Trekking itinerary to Everest Base Camp starting from Lukla in 12 days
+Google Maps: https://maps.app.goo.gl/szFATkzJovKGiP126
+Guide: https://ilbackpacker.it/en/destinations-en/nepal-en/trekking-everest-base-camp/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>86.810474,27.947916,0</coordinates></Point></Placemark>
+<Placemark><name>Yeti Resort</name><description>Trekking itinerary to Everest Base Camp starting from Lukla in 12 days
+Google Maps: https://maps.app.goo.gl/hHc8aUeHc4FtRhFv9
+Guide: https://ilbackpacker.it/en/destinations-en/nepal-en/trekking-everest-base-camp/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>86.82946,27.981283,0</coordinates></Point></Placemark>
+<Placemark><name>Chabahil: bus stop</name><description>Trekking itinerary to Everest Base Camp starting from Salleri / Phaplu in 18 days
+Google Maps: https://goo.gl/maps/RK5Z6zQ6AY46RaRb8
+Guide: https://ilbackpacker.it/en/destinations-en/nepal-en/trekking-everest-base-camp/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>85.346657,27.717175,0</coordinates></Point></Placemark>
+<Placemark><name>Ratna Park</name><description>Trekking itinerary to Everest Base Camp starting from Jiri in 23 days
+Google Maps: https://goo.gl/maps/AnEg55VGNs2hHWQy7
+Guide: https://ilbackpacker.it/en/destinations-en/nepal-en/trekking-everest-base-camp/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>85.315228,27.706037,0</coordinates></Point></Placemark>
+</Document>
+</kml>

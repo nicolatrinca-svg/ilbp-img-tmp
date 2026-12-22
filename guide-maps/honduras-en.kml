@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Honduras – Il Backpacker</name>
+<description>The places mentioned in the guide: https://ilbackpacker.it/en/destinations-en/honduras-en/backpacking-honduras/
+Positions: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Pulhapanzak</name><description>What to do and see at Lake Yojoa
+Google Maps: https://maps.app.goo.gl/J8zpdXp4Wuq5s1c98
+Guide: https://ilbackpacker.it/en/destinations-en/honduras-en/backpacking-honduras/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-88.002174,15.024595,0</coordinates></Point></Placemark>
+<Placemark><name>Las Sepulturas</name><description>The ruins of Copan
+Google Maps: https://maps.app.goo.gl/d9xcYXKyUf5VCJqF7
+Guide: https://ilbackpacker.it/en/destinations-en/honduras-en/backpacking-honduras/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-89.135521,14.842822,0</coordinates></Point></Placemark>
+<Placemark><name>Macaw Mountain</name><description>The ruins of Copan
+Google Maps: https://maps.app.goo.gl/BWuRLXDGEe4PMAd59
+Guide: https://ilbackpacker.it/en/destinations-en/honduras-en/backpacking-honduras/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-89.154636,14.853581,0</coordinates></Point></Placemark>
+</Document>
+</kml>

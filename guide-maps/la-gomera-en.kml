@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>La Gomera – Il Backpacker</name>
+<description>The places mentioned in the guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/
+Positions: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Torre del Conde</name><description>San Sebastián de La Gomera
+Google Maps: https://goo.gl/maps/iQjoRT4jXHi9uzcu8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-17.111855,28.09062,0</coordinates></Point></Placemark>
+<Placemark><name>Playa San Sebastián</name><description>San Sebastián de La Gomera
+Google Maps: https://goo.gl/maps/F1GgskVRoePws3ES9
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-17.112884,28.087424,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador de la Hilla</name><description>San Sebastián de La Gomera
+Google Maps: https://goo.gl/maps/QmN6AGt1epwh5sjd7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-17.109076,28.090288,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador del Sombrero</name><description>San Sebastián de La Gomera
+Google Maps: https://goo.gl/maps/2RsRYL6JuyYaCrY29
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-17.151569,28.090052,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador Lomada del Camello</name><description>San Sebastián de La Gomera
+Google Maps: https://goo.gl/maps/MW1vwwjkHgfzjyyv7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-17.13675,28.085184,0</coordinates></Point></Placemark>
+<Placemark><name>Hermigua natural pool</name><description>Hermigua
+Google Maps: https://goo.gl/maps/3ayMJKD2u2VJRbta8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-17.172449,28.179193,0</coordinates></Point></Placemark>
+<Placemark><name>Ethnographic museum</name><description>Hermigua
+Google Maps: https://goo.gl/maps/o79fd3PfHZsti4RT6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-17.19844,28.160202,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de la Caleta</name><description>Hermigua
+Google Maps: https://goo.gl/maps/ibB86fTbD2oFGFha9
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-17.16661,28.173445,0</coordinates></Point></Placemark>
+<Placemark><name>Juego de Bolas visitor centre</name><description>Garajonay National Park
+Google Maps: https://goo.gl/maps/42EvjdWphvDqyNFi8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-17.213817,28.178303,0</coordinates></Point></Placemark>
+<Placemark><name>Las Creces: parking</name><description>Recommended trails in Garajonay Park
+Google Maps: https://goo.gl/maps/viJLCTcbdTff8Luv8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-17.28543,28.142998,0</coordinates></Point></Placemark>
+<Placemark><name>Hermigua (trail 37): parking</name><description>Recommended trails in Garajonay Park
+Google Maps: https://goo.gl/maps/uyVVHsqu8UzthkPo7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-17.214705,28.135923,0</coordinates></Point></Placemark>
+<Placemark><name>Alto de Garajonay: parking</name><description>Recommended trails in Garajonay Park
+Google Maps: https://goo.gl/maps/ByiLjU2Djx6joK21A
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-17.214396,28.132418,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador de los Roques</name><description>Recommended trails in Garajonay Park
+Google Maps: https://goo.gl/maps/rWEb3XmeLoRNCC76A
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-17.214624,28.108984,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador de Igualero</name><description>Recommended trails in Garajonay Park
+Google Maps: https://goo.gl/maps/Qeie6vW6rVx5jPJZA
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-17.255133,28.099338,0</coordinates></Point></Placemark>
+<Placemark><name>Camping La Vista</name><description>Recommended trails in Garajonay Park
+Google Maps: https://goo.gl/maps/haD1zfnuptDG1CGb7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>-17.215068,28.137178,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador de la Pilarica</name><description>Vallehermoso
+Google Maps: https://goo.gl/maps/ZMAc9aSgXmSECmo78
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-17.262609,28.17823,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de Vallehermoso</name><description>Vallehermoso
+Google Maps: https://goo.gl/maps/5X51CvMCBTJsLvB19
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-17.252068,28.203096,0</coordinates></Point></Placemark>
+<Placemark><name>Playa Charco del Conde</name><description>Valle Gran Rey
+Google Maps: https://goo.gl/maps/rAsQjBcELtmojazL6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-17.337283,28.085661,0</coordinates></Point></Placemark>
+<Placemark><name>Playa De Vueltas</name><description>Valle Gran Rey
+Google Maps: https://goo.gl/maps/LDRTk4xgAAWp3jKi8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-17.332308,28.082407,0</coordinates></Point></Placemark>
+<Placemark><name>Playa del Inglés</name><description>Valle Gran Rey
+Google Maps: https://goo.gl/maps/MgmWhn65qa8GhT866
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-17.34747,28.100401,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador de la Curva del Queso</name><description>Valle Gran Rey
+Google Maps: https://goo.gl/maps/QUdyC1GhSap7EXCt6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-17.321187,28.11495,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador César Manrique</name><description>Valle Gran Rey
+Google Maps: https://goo.gl/maps/8hfqk7MjtQdckeADA
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-17.315688,28.119232,0</coordinates></Point></Placemark>
+<Placemark><name>Playa Santiago</name><description>Playa Santiago
+Google Maps: https://goo.gl/maps/okMCuk5kbw4reTJn8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-17.19803,28.027792,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de Ávalo</name><description>Backpacking La Gomera: costs
+Google Maps: https://goo.gl/maps/kQQ8UQY7YWaoy5W7A
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-la-gomera/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-17.10568,28.111643,0</coordinates></Point></Placemark>
+</Document>
+</kml>

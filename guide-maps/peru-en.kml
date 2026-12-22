@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Peru – Il Backpacker</name>
+<description>The places mentioned in the guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/
+Positions: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Plaza Mayor</name><description>What to do and see in Lima
+Google Maps: https://maps.app.goo.gl/dqrhro7An3jdUFYQ8
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-77.030571,-12.045935,0</coordinates></Point></Placemark>
+<Placemark><name>Government Palace (Lima)</name><description>What to do and see in Lima
+Google Maps: https://maps.app.goo.gl/1v2nQxC7ZVLoN5Eu5
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-77.029888,-12.045139,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Kennedy</name><description>Miraflores
+Google Maps: https://maps.app.goo.gl/RVexerEpTjMyakkTA
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-77.030174,-12.121739,0</coordinates></Point></Placemark>
+<Placemark><name>Parque del Amor</name><description>Miraflores
+Google Maps: https://maps.app.goo.gl/RjSjnEBXmFtE8tGu9
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-77.036053,-12.126754,0</coordinates></Point></Placemark>
+<Placemark><name>Circuito Mágico del Agua</name><description>Miraflores
+Google Maps: https://maps.app.goo.gl/79EajneyEYeheBdr9
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-77.034546,-12.071285,0</coordinates></Point></Placemark>
+<Placemark><name>Museo Julio C. Tello</name><description>What to do and see in Paracas
+Google Maps: https://maps.app.goo.gl/mBQgupoYUTD9NytZA
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-76.273117,-13.867923,0</coordinates></Point></Placemark>
+<Placemark><name>Tambo Colorado</name><description>What to do and see in Paracas
+Google Maps: https://maps.app.goo.gl/rGMgzfZUZCpXHati6
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-75.829391,-13.705103,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza de Armas</name><description>What to do and see in Cusco
+Google Maps: https://maps.app.goo.gl/T3iZnDpZDG54mPAt8
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.978809,-13.516751,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza San Francisco</name><description>What to do and see in Cusco
+Google Maps: https://maps.app.goo.gl/6ce7d5r15RYsna4Z6
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-71.981365,-13.518505,0</coordinates></Point></Placemark>
+<Placemark><name>San Francisco Convent: museum and catacombs</name><description>What to do and see in Cusco
+Google Maps: https://maps.app.goo.gl/ZGv3BeehD3aX5Sfq6
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.981865,-13.518527,0</coordinates></Point></Placemark>
+<Placemark><name>Tambomachay</name><description>What to do and see in Cusco
+Google Maps: https://maps.app.goo.gl/xZiKdvxrYtduqHqR7
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.967426,-13.478784,0</coordinates></Point></Placemark>
+<Placemark><name>Puka Pukara</name><description>What to do and see in Cusco
+Google Maps: https://maps.app.goo.gl/UsBsYpwN7poP8sd99
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.962116,-13.483274,0</coordinates></Point></Placemark>
+<Placemark><name>Monkey Temple</name><description>What to do and see in Cusco
+Google Maps: https://maps.app.goo.gl/bymd1p1CudqN95Fg8
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.965725,-13.508391,0</coordinates></Point></Placemark>
+<Placemark><name>Q’Enqo</name><description>What to do and see in Cusco
+Google Maps: https://maps.app.goo.gl/kUTctLuiZ9w8ikbcA
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.970646,-13.508898,0</coordinates></Point></Placemark>
+<Placemark><name>Sacsayhuaman</name><description>What to do and see in Cusco
+Google Maps: https://maps.app.goo.gl/cnvQJoYB2kzqajc8A
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-71.980705,-13.506691,0</coordinates></Point></Placemark>
+<Placemark><name>Cusco: colectivos to Urubamba</name><description>Day 2 Machu Picchu -&gt; Hidroelectrica -&gt; Cusco
+Google Maps: https://maps.app.goo.gl/2whLTajowFq6MpNe6
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.977695,-13.523616,0</coordinates></Point></Placemark>
+<Placemark><name>Inka Watana</name><description>Day 2 Machu Picchu -&gt; Hidroelectrica -&gt; Cusco
+Google Maps: https://maps.app.goo.gl/xkVzvYL5kD1gSBDJA
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-72.266933,-13.255383,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza de Armas</name><description>What to do and see in Arequipa
+Google Maps: https://maps.app.goo.gl/GDtNi9u8Z4ayjnaS9
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.536972,-16.398826,0</coordinates></Point></Placemark>
+<Placemark><name>Mercado San Camilo</name><description>What to do and see in Arequipa
+Google Maps: https://maps.app.goo.gl/cLAq66uXWeW25vnA7
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.535076,-16.40298,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador de Yanahuara</name><description>What to do and see in Arequipa
+Google Maps: https://maps.app.goo.gl/RJ5pjekaSpPDeTZF7
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-71.541752,-16.387475,0</coordinates></Point></Placemark>
+<Placemark><name>Museo Santuarios Andinos</name><description>What to do and see in Arequipa
+Google Maps: https://maps.app.goo.gl/xzg2L1BiAxPCSEZk6
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.537533,-16.39969,0</coordinates></Point></Placemark>
+<Placemark><name>Convento de Santa Catalina</name><description>What to do and see in Arequipa
+Google Maps: https://maps.app.goo.gl/MhKm638A9LBQHPDN6
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.536678,-16.3957,0</coordinates></Point></Placemark>
+<Placemark><name>Cruz del Condor</name><description>Colca Canyon DIY itinerary
+Google Maps: https://maps.app.goo.gl/Z2JfBjFVW1B4qbfH9
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-71.906445,-15.61115,0</coordinates></Point></Placemark>
+<Placemark><name>Chan Chan</name><description>What to do and see in Huanchaco
+Google Maps: https://maps.app.goo.gl/mUop3RRkzRPXyN6RA
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-79.075008,-8.105995,0</coordinates></Point></Placemark>
+<Placemark><name>Huaca de la Luna</name><description>What to do and see in Huanchaco
+Google Maps: https://maps.app.goo.gl/4QN3wRbaJrSWqrqr7
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-78.991856,-8.136311,0</coordinates></Point></Placemark>
+<Placemark><name>Ventanillas de Otuzco</name><description>What to do and see in Cajamarca
+Google Maps: https://maps.app.goo.gl/ifjqCPX9hbtpPEJHA
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-78.457706,-7.12589,0</coordinates></Point></Placemark>
+<Placemark><name>Nuevo Tingo</name><description>What to do and see in Chachapoyas
+Google Maps: https://maps.app.goo.gl/JcWZ5G2m5S6VVmp97
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-77.910095,-6.373729,0</coordinates></Point></Placemark>
+<Placemark><name>Chachapoyas bus terminal</name><description>What to do and see in Chachapoyas
+Google Maps: https://maps.app.goo.gl/m9eqQMsdCoXpdDP39
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-77.862949,-6.231379,0</coordinates></Point></Placemark>
+<Placemark><name>Karajía sarcophagi</name><description>What to do and see in Chachapoyas
+Google Maps: https://maps.app.goo.gl/pYSfFtyzkEhtgWah8
+Guide: https://ilbackpacker.it/en/destinations-en/peru-en/backapacking-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-78.022362,-6.162138,0</coordinates></Point></Placemark>
+</Document>
+</kml>

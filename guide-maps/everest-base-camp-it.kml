@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Trekking Campo Base dell’Everest – Il Backpacker</name>
+<description>I luoghi citati nella guida: https://ilbackpacker.it/destinzioni/nepal/trekking-everest/
+Posizioni: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Nepal Tourism Board</name><description>Sagarmatha National Park Entry Permit
+Google Maps: https://goo.gl/maps/FsbuiN7Q9nzqzcWLA
+Guida: https://ilbackpacker.it/destinzioni/nepal/trekking-everest/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>85.317009,27.702009,0</coordinates></Point></Placemark>
+<Placemark><name>Phakding: lodge economica</name><description>Giorno 3. Namche Bazar (Giornata di riposo / acclimatazione)
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=27.805186,86.713204
+Guida: https://ilbackpacker.it/destinzioni/nepal/trekking-everest/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>86.713204,27.805186,0</coordinates></Point></Placemark>
+<Placemark><name>Khangri Resort</name><description>Possibile variante verso Chukhung
+Google Maps: https://maps.app.goo.gl/vQ4HmgjYD6pGFppR8
+Guida: https://ilbackpacker.it/destinzioni/nepal/trekking-everest/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>86.871437,27.904152,0</coordinates></Point></Placemark>
+<Placemark><name>New EBC Guesthouse</name><description>Giorno 7. Dingboche – Lobuche (4 – 6 ore, 7km)
+Google Maps: https://maps.app.goo.gl/szFATkzJovKGiP126
+Guida: https://ilbackpacker.it/destinzioni/nepal/trekking-everest/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>86.810474,27.947916,0</coordinates></Point></Placemark>
+<Placemark><name>Yeti Resort</name><description>Giorno 8. Lobuche – Gorak Shep – Campo Base Everest – Gorak Shep (5 – 8 ore, 15 km)
+Google Maps: https://maps.app.goo.gl/hHc8aUeHc4FtRhFv9
+Guida: https://ilbackpacker.it/destinzioni/nepal/trekking-everest/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>86.82946,27.981283,0</coordinates></Point></Placemark>
+<Placemark><name>Chabahil: bus per Jiri</name><description>Giorno 1. Bus/Jeep Kathmandu – Salleri (9 – 16 ore, 260km)
+Google Maps: https://goo.gl/maps/RK5Z6zQ6AY46RaRb8
+Guida: https://ilbackpacker.it/destinzioni/nepal/trekking-everest/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>85.346657,27.717175,0</coordinates></Point></Placemark>
+<Placemark><name>Ratna Park</name><description>Giorno 1. Bus Kathmandu – Jiri (7-8 ore, 190km)
+Google Maps: https://goo.gl/maps/AnEg55VGNs2hHWQy7
+Guida: https://ilbackpacker.it/destinzioni/nepal/trekking-everest/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>85.315228,27.706037,0</coordinates></Point></Placemark>
+</Document>
+</kml>

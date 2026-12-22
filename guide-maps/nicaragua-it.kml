@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Nicaragua – Il Backpacker</name>
+<description>I luoghi citati nella guida: https://ilbackpacker.it/destinzioni/nicaragua/viaggio-nicaragua/
+Posizioni: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Cristo de La Misericordia</name><description>Cosa fare e vedere a San Juan del Sur
+Google Maps: https://maps.app.goo.gl/MjTdYy6sN8CXadae6
+Guida: https://ilbackpacker.it/destinzioni/nicaragua/viaggio-nicaragua/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-85.88176,11.26189,0</coordinates></Point></Placemark>
+<Placemark><name>Ojo de Agua</name><description>Visita la Ojo de Agua
+Google Maps: https://maps.app.goo.gl/qme8QEVE35toheY19
+Guida: https://ilbackpacker.it/destinzioni/nicaragua/viaggio-nicaragua/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-85.566902,11.519129,0</coordinates></Point></Placemark>
+<Placemark><name>Chiesa La Merced</name><description>Cosa fare e vedere a Granada e dintorni
+Google Maps: https://maps.app.goo.gl/ByxDtP4frUjkP4fD6
+Guida: https://ilbackpacker.it/destinzioni/nicaragua/viaggio-nicaragua/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-85.956776,11.929294,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador de Catarina</name><description>Laguna de Apoyo
+Google Maps: https://maps.app.goo.gl/X1JNnnMDProZSsow9
+Guida: https://ilbackpacker.it/destinzioni/nicaragua/viaggio-nicaragua/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-86.069027,11.913181,0</coordinates></Point></Placemark>
+<Placemark><name>Terminal Mercado Mayoreo</name><description>Come raggiungere Managua?
+Google Maps: https://maps.app.goo.gl/f35LuF8u2sh63khe8
+Guida: https://ilbackpacker.it/destinzioni/nicaragua/viaggio-nicaragua/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-86.193386,12.134219,0</coordinates></Point></Placemark>
+<Placemark><name>Hostal Doña Vero</name><description>Dove dormire a Bluefields?
+Google Maps: https://maps.app.goo.gl/Z2mFhaPRyhwYEfj3A
+Guida: https://ilbackpacker.it/destinzioni/nicaragua/viaggio-nicaragua/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>-83.762943,12.012441,0</coordinates></Point></Placemark>
+<Placemark><name>Mercado Ivan Montenegro</name><description>Come raggiungere Bluefields?
+Google Maps: https://maps.app.goo.gl/FJxKLN4Hq7bmxHhTA
+Guida: https://ilbackpacker.it/destinzioni/nicaragua/viaggio-nicaragua/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-86.216137,12.129449,0</coordinates></Point></Placemark>
+<Placemark><name>Cattedrale di León</name><description>Cosa fare e vedere a León
+Google Maps: https://maps.app.goo.gl/fPRPir1ZCVoA6HQP7
+Guida: https://ilbackpacker.it/destinzioni/nicaragua/viaggio-nicaragua/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-86.878235,12.435044,0</coordinates></Point></Placemark>
+<Placemark><name>Vulcano Telica: dove scendere dal bus</name><description>Vulcano Telica
+Google Maps: https://maps.app.goo.gl/dzJSTaAFvcGC3FVr9
+Guida: https://ilbackpacker.it/destinzioni/nicaragua/viaggio-nicaragua/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-86.837753,12.539987,0</coordinates></Point></Placemark>
+<Placemark><name>Playa Las Peñitas</name><description>Las Peñitas e Poneloya
+Google Maps: https://maps.app.goo.gl/ivEMxa1wiXzreDAC9
+Guida: https://ilbackpacker.it/destinzioni/nicaragua/viaggio-nicaragua/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-87.026489,12.363034,0</coordinates></Point></Placemark>
+<Placemark><name>Playa Poneloya</name><description>Las Peñitas e Poneloya
+Google Maps: https://maps.app.goo.gl/nK6Fm8xNUcr2rPcY8
+Guida: https://ilbackpacker.it/destinzioni/nicaragua/viaggio-nicaragua/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-87.043121,12.377233,0</coordinates></Point></Placemark>
+<Placemark><name>Laguna Asososca</name><description>Las Peñitas e Poneloya
+Google Maps: https://maps.app.goo.gl/3qMYgaKLD5wZZPXMA
+Guida: https://ilbackpacker.it/destinzioni/nicaragua/viaggio-nicaragua/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-86.663109,12.435838,0</coordinates></Point></Placemark>
+<Placemark><name>Canyon di Somoto: dove scendere dal bus</name><description>Come visitare il Canyon di Somoto
+Google Maps: https://maps.app.goo.gl/DXczm8fNW591acDL6
+Guida: https://ilbackpacker.it/destinzioni/nicaragua/viaggio-nicaragua/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-86.692624,13.44653,0</coordinates></Point></Placemark>
+</Document>
+</kml>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Colombia – Il Backpacker</name>
+<description>The places mentioned in the guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/
+Positions: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>La Candelaria</name><description>What to do and see in Bogotá
+Google Maps: https://maps.app.goo.gl/wisebskNe4gqbAaq5
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-74.072407,4.596446,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza Bolivar</name><description>What to do and see in Bogotá
+Google Maps: https://maps.app.goo.gl/StDzbpVfaaPgMsEj8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-74.076046,4.598095,0</coordinates></Point></Placemark>
+<Placemark><name>Gold Museum</name><description>What to do and see in Bogotá
+Google Maps: https://maps.app.goo.gl/f64ch2fbbMDScm2q8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-74.072044,4.601919,0</coordinates></Point></Placemark>
+<Placemark><name>Museo Nacional</name><description>What to do and see in Bogotá
+Google Maps: https://maps.app.goo.gl/A3u1pdjkQokDdWNc9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-74.068573,4.61553,0</coordinates></Point></Placemark>
+<Placemark><name>Botero Museum</name><description>What to do and see in Bogotá
+Google Maps: https://maps.app.goo.gl/GXC3Zz6K7rmwqh8h8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-74.072964,4.596535,0</coordinates></Point></Placemark>
+<Placemark><name>Monserrate</name><description>What to do and see in Bogotá
+Google Maps: https://maps.app.goo.gl/QxWSTq13mxMQrWb18
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-74.056393,4.605518,0</coordinates></Point></Placemark>
+<Placemark><name>Guadalupe sanctuary</name><description>What to do and see in Bogotá
+Google Maps: https://maps.app.goo.gl/AhafexzTnLKLkPUBA
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-74.054226,4.591833,0</coordinates></Point></Placemark>
+<Placemark><name>Salento: main square</name><description>What to do and see in Salento, Colombia
+Google Maps: https://maps.app.goo.gl/YH63KX4qHUYnmbN18
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-75.569798,4.637301,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador Alto de la Cruz</name><description>What to do and see in Salento, Colombia
+Google Maps: https://maps.app.goo.gl/CcSwEiWuuCtyP9QA6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-75.566475,4.639654,0</coordinates></Point></Placemark>
+<Placemark><name>Old railway station (Medellín)</name><description>What to do and see in Medellin
+Google Maps: https://maps.app.goo.gl/3uSsygbUb6aDNnYb8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-75.571903,6.244746,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza of Lights</name><description>What to do and see in Medellin
+Google Maps: https://maps.app.goo.gl/MvVHeJ4z1ekKoZic8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-75.572659,6.246732,0</coordinates></Point></Placemark>
+<Placemark><name>Veracruz Church</name><description>What to do and see in Medellin
+Google Maps: https://maps.app.goo.gl/LaxrYqXy9mxZrqBY9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-75.569355,6.251153,0</coordinates></Point></Placemark>
+<Placemark><name>Botero Square</name><description>What to do and see in Medellin
+Google Maps: https://maps.app.goo.gl/ehzhPABxDYHMECwq6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-75.568199,6.251829,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Bolívar</name><description>What to do and see in Medellin
+Google Maps: https://maps.app.goo.gl/k6wdf91PtCVt9FDKA
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-75.564606,6.252922,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza San Antonio</name><description>What to do and see in Medellin
+Google Maps: https://maps.app.goo.gl/Fv9fS2N3wBJYDoq2A
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-75.568096,6.245759,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Berrío</name><description>What to do and see in Medellin
+Google Maps: https://maps.app.goo.gl/3eDRunnMV1ykwCsk9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-75.568134,6.250015,0</coordinates></Point></Placemark>
+<Placemark><name>Minorista market</name><description>What to do and see in Medellin
+Google Maps: https://maps.app.goo.gl/7P6ELsidd1wUatdT7
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-75.57349,6.25763,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Lleras</name><description>What to do and see in Medellin
+Google Maps: https://maps.app.goo.gl/f9rYL5DRajXJKSfG8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-75.567455,6.209098,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Arvi</name><description>What to do and see in Medellin
+Google Maps: https://maps.app.goo.gl/Nr8KwPmKY8VJCTHq9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-75.502651,6.280378,0</coordinates></Point></Placemark>
+<Placemark><name>Comuna 13</name><description>What to do and see in Medellin
+Google Maps: https://maps.app.goo.gl/fXbXAGLcJkoXAGD37
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-75.622044,6.247963,0</coordinates></Point></Placemark>
+<Placemark><name>Jardín Botánico de Medellín</name><description>What to do and see in Medellin
+Google Maps: https://maps.app.goo.gl/HiggimSfB2rUGtDB6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-75.564846,6.269446,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Explora</name><description>What to do and see in Medellin
+Google Maps: https://maps.app.goo.gl/5SLZSAx2UCTq29kY6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-75.565556,6.270798,0</coordinates></Point></Placemark>
+<Placemark><name>Medellín Planetarium</name><description>What to do and see in Medellin
+Google Maps: https://maps.app.goo.gl/nXx7NU76k7quXuV76
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-75.566097,6.268959,0</coordinates></Point></Placemark>
+<Placemark><name>Piedra del Peñol</name><description>Guatapé
+Google Maps: https://maps.app.goo.gl/PEbDZf8e9bN7gz8t6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-75.179428,6.220025,0</coordinates></Point></Placemark>
+<Placemark><name>Terminal del Norte (Medellín)</name><description>Guatapé
+Google Maps: https://maps.app.goo.gl/jxwYjXHCb2371qcN6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-75.571003,6.278631,0</coordinates></Point></Placemark>
+<Placemark><name>Castillo San Felipe</name><description>What to do and see in Cartagena
+Google Maps: https://maps.app.goo.gl/z2tFhouPTDuCzGdu6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-75.539425,10.422518,0</coordinates></Point></Placemark>
+<Placemark><name>Playa Blanca</name><description>What to do and see in Cartagena
+Google Maps: https://maps.app.goo.gl/Q3Lvt6Heapgr1crQ6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-75.588745,10.29519,0</coordinates></Point></Placemark>
+<Placemark><name>Ventana al Mundo</name><description>Barranquilla
+Google Maps: https://maps.app.goo.gl/d42aYjA1ujwM7hqg9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-74.831409,11.033026,0</coordinates></Point></Placemark>
+<Placemark><name>Gran Malecón del Río</name><description>Barranquilla
+Google Maps: https://maps.app.goo.gl/z4yXUUjSL23wc65z9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-74.788509,11.015109,0</coordinates></Point></Placemark>
+<Placemark><name>San Agustín Archaeological Park</name><description>What to do in San Agustin
+Google Maps: https://maps.app.goo.gl/FPJANsUNH7fqmLtR8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-76.295422,1.887211,0</coordinates></Point></Placemark>
+<Placemark><name>Estrecho del Río Magdalena</name><description>What to do in San Agustin
+Google Maps: https://maps.app.goo.gl/TVfZbTvJZkzXzVi36
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-76.298241,1.927585,0</coordinates></Point></Placemark>
+<Placemark><name>San Antonio neighbourhood (Cali)</name><description>What to do and see in Cali
+Google Maps: https://maps.app.goo.gl/bpQ2VWSukKkHXdnC8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-76.539333,3.447553,0</coordinates></Point></Placemark>
+<Placemark><name>Cerro de Las Tres Cruces</name><description>What to do and see in Cali
+Google Maps: https://maps.app.goo.gl/gwyNRoo6m2h1ZXnb9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-76.545067,3.467405,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Simon Bolivar</name><description>What to do and see in Cali
+Google Maps: https://maps.app.goo.gl/kG2ZWtLMrmy99qa57
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-76.533836,3.455571,0</coordinates></Point></Placemark>
+<Placemark><name>Santuario de Las Lajas</name><description>Ipiales
+Google Maps: https://maps.app.goo.gl/g3Gs4mtP1uTJNww56
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-colombia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-77.585598,0.805517,0</coordinates></Point></Placemark>
+</Document>
+</kml>

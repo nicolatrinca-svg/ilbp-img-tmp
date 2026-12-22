@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Vietnam – Il Backpacker</name>
+<description>I luoghi citati nella guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/
+Posizioni: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Tempio della letteratura</name><description>Quartiere storico di Hanoi
+Google Maps: https://maps.app.goo.gl/9Mv9EfdMBbNmECof7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>105.836002,21.0288,0</coordinates></Point></Placemark>
+<Placemark><name>Mausoleo di Ho Chi Minh</name><description>Quartiere storico di Hanoi
+Google Maps: https://maps.app.goo.gl/bqKmdfeQKEGpf9Dc9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>105.834663,21.036896,0</coordinates></Point></Placemark>
+<Placemark><name>Cittadella imperiale di Thang Long</name><description>Quartiere storico di Hanoi
+Google Maps: https://maps.app.goo.gl/qD7fUNbeu8d1RcX66
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>105.840446,21.036284,0</coordinates></Point></Placemark>
+<Placemark><name>Tempio Bach Ma</name><description>Quartiere storico di Hanoi
+Google Maps: https://maps.app.goo.gl/o2De2fqVYjD2p7Fg7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>105.851021,21.035766,0</coordinates></Point></Placemark>
+<Placemark><name>Tempio Ngoc Son</name><description>Quartiere storico di Hanoi
+Google Maps: https://maps.app.goo.gl/qjTkfHPUy7bpPtVy9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>105.852364,21.030718,0</coordinates></Point></Placemark>
+<Placemark><name>Lago Hoan Kiem</name><description>Quartiere storico di Hanoi
+Google Maps: https://maps.app.goo.gl/gPt9JUweoQ8HXJit8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.852371,21.028799,0</coordinates></Point></Placemark>
+<Placemark><name>Teatro delle marionette sull’acqua Thang Long</name><description>Quartiere storico di Hanoi
+Google Maps: https://maps.app.goo.gl/T433tJe6hhgwamWY7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>105.85334,21.03169,0</coordinates></Point></Placemark>
+<Placemark><name>Train Street (Hanoi)</name><description>Quartiere storico di Hanoi
+Google Maps: https://maps.app.goo.gl/w9tS4GqNhnawEoJo6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>105.843128,21.029973,0</coordinates></Point></Placemark>
+<Placemark><name>Train Street: altro punto</name><description>Quartiere storico di Hanoi
+Google Maps: https://maps.app.goo.gl/be2oVLFSAx5nTcjj9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>105.84082,21.018712,0</coordinates></Point></Placemark>
+<Placemark><name>Stazione di Long Bien</name><description>Quartiere storico di Hanoi
+Google Maps: https://maps.app.goo.gl/DVULXG5RJ78evB2b8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>105.850273,21.039721,0</coordinates></Point></Placemark>
+<Placemark><name>Mercato Đồng Xuân</name><description>Quartiere storico di Hanoi
+Google Maps: https://maps.app.goo.gl/im4h6pxvgPmVERjt9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>105.849667,21.03824,0</coordinates></Point></Placemark>
+<Placemark><name>Prigione Hoa Lo</name><description>Quartiere storico di Hanoi
+Google Maps: https://maps.app.goo.gl/pwJ3QBEUJf5xLB776
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>105.846504,21.025326,0</coordinates></Point></Placemark>
+<Placemark><name>Stazione dei bus Kim Ma</name><description>Come raggiungere Hanoi?
+Google Maps: https://maps.app.goo.gl/RoB3UVwxKKtfcq3q9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>105.829372,21.032032,0</coordinates></Point></Placemark>
+<Placemark><name>Stazione dei bus Long Bien</name><description>Come raggiungere Hanoi?
+Google Maps: https://maps.app.goo.gl/N5jXQEgf5kgCFwfh7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>105.849781,21.041131,0</coordinates></Point></Placemark>
+<Placemark><name>Metro Cat Linh</name><description>Come raggiungere Hanoi?
+Google Maps: https://maps.app.goo.gl/wrd7wJ3qbSy6Ah4TA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>105.827271,21.028379,0</coordinates></Point></Placemark>
+<Placemark><name>Passo Bac Sum</name><description>Giorno 1 Ha Giang Loop (Ha Giang – Yen Minh)
+Google Maps: https://maps.app.goo.gl/GEonNas58GHcUx1Z6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>104.930313,22.992351,0</coordinates></Point></Placemark>
+<Placemark><name>Thach Son Than: campi di fiori</name><description>Giorno 1 Ha Giang Loop (Ha Giang – Yen Minh)
+Google Maps: https://maps.app.goo.gl/qCzNSaoVFStLCn4j7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>104.97065,23.025656,0</coordinates></Point></Placemark>
+<Placemark><name>Quan Ba Heaven Gate</name><description>Giorno 1 Ha Giang Loop (Ha Giang – Yen Minh)
+Google Maps: https://maps.app.goo.gl/9xbB2MtkgRbTNWck8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>104.993027,23.049315,0</coordinates></Point></Placemark>
+<Placemark><name>Quan Ba: punto panoramico</name><description>Giorno 1 Ha Giang Loop (Ha Giang – Yen Minh)
+Google Maps: https://maps.app.goo.gl/jFxyKupbx2TYLHeCA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>104.995346,23.059663,0</coordinates></Point></Placemark>
+<Placemark><name>Grotta Lung Khuy</name><description>Giorno 1 Ha Giang Loop (Ha Giang – Yen Minh)
+Google Maps: https://maps.app.goo.gl/K3yx1huQBiUcGmtu9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.019913,23.078775,0</coordinates></Point></Placemark>
+<Placemark><name>Lonely Tree</name><description>Giorno 1 Ha Giang Loop (Ha Giang – Yen Minh)
+Google Maps: https://maps.app.goo.gl/QWp4yGCpJVEVDYpx8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>105.034317,23.099602,0</coordinates></Point></Placemark>
+<Placemark><name>Cloudy Cafe and Camping Chill Chill</name><description>Giorno 1 Ha Giang Loop (Ha Giang – Yen Minh)
+Google Maps: https://maps.app.goo.gl/UNqSivY3HkxpAjWW8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>105.080643,23.116205,0</coordinates></Point></Placemark>
+<Placemark><name>Passo Tham Ma</name><description>Giorno 2 Ha Giang Loop (Yen Minh – Dong Van)
+Google Maps: https://maps.app.goo.gl/4XrCc9pGRtd4BhVYA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.194138,23.168926,0</coordinates></Point></Placemark>
+<Placemark><name>Passo Chin Khoanh</name><description>Giorno 2 Ha Giang Loop (Yen Minh – Dong Van)
+Google Maps: https://maps.app.goo.gl/dsLsjZpzLGirrDvB7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.195168,23.209866,0</coordinates></Point></Placemark>
+<Placemark><name>Altopiano di Dong Van: punto panoramico</name><description>Giorno 2 Ha Giang Loop (Yen Minh – Dong Van)
+Google Maps: https://maps.app.goo.gl/cZea7MBSS2Ed1kqo7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.257431,23.260632,0</coordinates></Point></Placemark>
+<Placemark><name>Forte Dinh Vua Mèo</name><description>Giorno 2 Ha Giang Loop (Yen Minh – Dong Van)
+Google Maps: https://maps.app.goo.gl/GRbb1Ztsy85PVhNd8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>105.261818,23.255478,0</coordinates></Point></Placemark>
+<Placemark><name>Lung Cu Flag Point</name><description>Giorno 2 Ha Giang Loop (Yen Minh – Dong Van)
+Google Maps: https://maps.app.goo.gl/GN5uCrDyz4JEtMtAA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>105.316269,23.363543,0</coordinates></Point></Placemark>
+<Placemark><name>Punto più a nord del Vietnam</name><description>Giorno 2 Ha Giang Loop (Yen Minh – Dong Van)
+Google Maps: https://maps.app.goo.gl/r9t2y2ezifcUG2aU7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.322788,23.383349,0</coordinates></Point></Placemark>
+<Placemark><name>Forte francese di Dong Van</name><description>Giorno 2 Ha Giang Loop (Yen Minh – Dong Van)
+Google Maps: https://maps.app.goo.gl/eAdZLnJTKMU9kTyB9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.361641,23.280244,0</coordinates></Point></Placemark>
+<Placemark><name>Panorama lungo la strada</name><description>Giorno 3 Ha Giang Loop (Dong Van – Meo Vac)
+Google Maps: https://maps.app.goo.gl/prT4qH16f2XcVq1H7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.380272,23.267361,0</coordinates></Point></Placemark>
+<Placemark><name>Passo Ma Pi Leng</name><description>Giorno 3 Ha Giang Loop (Dong Van – Meo Vac)
+Google Maps: https://maps.app.goo.gl/DsfNrk3M7M1uS46K6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.399994,23.240002,0</coordinates></Point></Placemark>
+<Placemark><name>Ma Pi Leng: punto panoramico</name><description>Giorno 3 Ha Giang Loop (Dong Van – Meo Vac)
+Google Maps: https://maps.app.goo.gl/Se6R89aPQP12i7KZA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.412079,23.240621,0</coordinates></Point></Placemark>
+<Placemark><name>Ma Pi Leng Panorama</name><description>Giorno 3 Ha Giang Loop (Dong Van – Meo Vac)
+Google Maps: https://maps.app.goo.gl/bodv5UYx755nXGA17
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>105.417862,23.227112,0</coordinates></Point></Placemark>
+<Placemark><name>Geoparco di Dong Van: punto panoramico</name><description>Giorno 3 Ha Giang Loop (Dong Van – Meo Vac)
+Google Maps: https://maps.app.goo.gl/QKYRzrmEFPgmZyfT6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.41436,23.162048,0</coordinates></Point></Placemark>
+<Placemark><name>Snake Pass</name><description>Giorno 4 Ha Giang Loop (Dong Van – Du Gia)
+Google Maps: https://maps.app.goo.gl/rrCpBCMxCRfJrroE9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.260193,23.104778,0</coordinates></Point></Placemark>
+<Placemark><name>Vista sulle terrazze di riso</name><description>Giorno 4 Ha Giang Loop (Dong Van – Du Gia)
+Google Maps: https://maps.app.goo.gl/vPaEBnhPEsxCrCXs9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.203659,23.039713,0</coordinates></Point></Placemark>
+<Placemark><name>Cascata di Du Gia</name><description>Giorno 4 Ha Giang Loop (Dong Van – Du Gia)
+Google Maps: https://maps.app.goo.gl/UidTQZ2L1Nzx1dFdA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.197647,22.925474,0</coordinates></Point></Placemark>
+<Placemark><name>Cascata Seo Ho</name><description>Giorno 5 Ha Giang Loop (Du Gia – Ha Giang)
+Google Maps: https://maps.app.goo.gl/gtqF3xo1Z6XGajKNA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.040108,22.949143,0</coordinates></Point></Placemark>
+<Placemark><name>Passo Khau Coc Cha</name><description>Ha Giang Loop con variante verso la cascata Ban Gioc ed altre opzioni
+Google Maps: https://maps.app.goo.gl/bYcVnvnm4sqweDtn7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>105.783195,22.926371,0</coordinates></Point></Placemark>
+<Placemark><name>Grotta Pac Bo</name><description>Ha Giang Loop con variante verso la cascata Ban Gioc ed altre opzioni
+Google Maps: https://maps.app.goo.gl/zmmtGvs7WefDBtng8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>106.050262,22.987061,0</coordinates></Point></Placemark>
+<Placemark><name>Cascata Ban Gioc</name><description>Ha Giang Loop con variante verso la cascata Ban Gioc ed altre opzioni
+Google Maps: https://maps.app.goo.gl/F8T4wrm4GjGay4SE7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>106.723442,22.8552,0</coordinates></Point></Placemark>
+<Placemark><name>Monastero Phat Tich Truc Lam Ban Gioc</name><description>Ha Giang Loop con variante verso la cascata Ban Gioc ed altre opzioni
+Google Maps: https://maps.app.goo.gl/kZGRrfVmV1fXXovv9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>106.723137,22.850842,0</coordinates></Point></Placemark>
+<Placemark><name>Grotta Nguom Ngao</name><description>Ha Giang Loop con variante verso la cascata Ban Gioc ed altre opzioni
+Google Maps: https://maps.app.goo.gl/BaYnAq5DwDVZMNxs9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>106.705688,22.845665,0</coordinates></Point></Placemark>
+<Placemark><name>Museo di Sapa</name><description>Cosa fare e vedere a Sapa
+Google Maps: https://maps.app.goo.gl/VvFva2174hGVMQCb9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>103.840096,22.335592,0</coordinates></Point></Placemark>
+<Placemark><name>Ham Rong Mountain</name><description>Cosa fare e vedere a Sapa
+Google Maps: https://maps.app.goo.gl/aUBhMJDC7Xg8KQTg6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>103.846802,22.33363,0</coordinates></Point></Placemark>
+<Placemark><name>Cascata Quy Khach</name><description>Trekking a Sapa
+Google Maps: https://maps.app.goo.gl/u1GMgUkKf5GVUCFj9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>103.905724,22.293592,0</coordinates></Point></Placemark>
+<Placemark><name>Grotta di Ta Phin</name><description>Giro in scooter
+Google Maps: https://maps.app.goo.gl/MY2SDQigE3cFUZAj8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>103.836647,22.402735,0</coordinates></Point></Placemark>
+<Placemark><name>Passo O Quy Ho</name><description>Giro in scooter
+Google Maps: https://maps.app.goo.gl/QxcVYUeriVsPDxEq9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>103.765167,22.352564,0</coordinates></Point></Placemark>
+<Placemark><name>O Quy Ho: Lonely Tree</name><description>Giro in scooter
+Google Maps: https://maps.app.goo.gl/nFt9jAwQZchUrv7R9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>103.761337,22.356398,0</coordinates></Point></Placemark>
+<Placemark><name>Silver Waterfall</name><description>Giro in scooter
+Google Maps: https://maps.app.goo.gl/SVgCpc66vwGu7v849
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>103.778206,22.361231,0</coordinates></Point></Placemark>
+<Placemark><name>Love Waterfall</name><description>Giro in scooter
+Google Maps: https://maps.app.goo.gl/ifRbMuZi615Efx2r8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>103.772423,22.347338,0</coordinates></Point></Placemark>
+<Placemark><name>Mercato di Bac Ha</name><description>Giro in scooter
+Google Maps: https://maps.app.goo.gl/AmTZ88WvGHdH7LoY9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>104.292778,22.534937,0</coordinates></Point></Placemark>
+<Placemark><name>Stazione di Lao Cai</name><description>Come raggiungere Sapa?
+Google Maps: https://maps.app.goo.gl/PhkLmUgxkYysTTMN8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>103.978394,22.49227,0</coordinates></Point></Placemark>
+<Placemark><name>Mâm Xôi</name><description>Punti panoramici a Mu Cang Chai
+Google Maps: https://maps.app.goo.gl/nnCPiuBXWdBGTTtD7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>104.151917,21.794082,0</coordinates></Point></Placemark>
+<Placemark><name>Grotta Chieu</name><description>Cosa fare e vedere a Mai Chau
+Google Maps: https://maps.app.goo.gl/mXQUPS5mJhQChLGeA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.084435,20.65322,0</coordinates></Point></Placemark>
+<Placemark><name>Grotta Kho Muong</name><description>Cosa fare e vedere a Mai Chau
+Google Maps: https://maps.app.goo.gl/Qk5mKcxXyAW4bcnE7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.137901,20.483758,0</coordinates></Point></Placemark>
+<Placemark><name>Ristorante Culture Puluong</name><description>Cosa fare e vedere a Mai Chau
+Google Maps: https://maps.app.goo.gl/qFrsgaE89Zfv5FyA8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>105.155579,20.448289,0</coordinates></Point></Placemark>
+<Placemark><name>Mai Chau: punto panoramico</name><description>Cosa fare e vedere a Mai Chau
+Google Maps: https://maps.app.goo.gl/FwKUJK2MGhwTpzX36
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.085823,20.676807,0</coordinates></Point></Placemark>
+<Placemark><name>Moc Chau: colline del tè</name><description>Cosa fare e vedere a Mai Chau
+Google Maps: https://maps.app.goo.gl/p3auuUniKdqXGDD7A
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>104.686539,20.89087,0</coordinates></Point></Placemark>
+<Placemark><name>Ponte di vetro Bach Long</name><description>Cosa fare e vedere a Mai Chau
+Google Maps: https://maps.app.goo.gl/7319qZk6FKCWjg2r7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>104.569756,20.849384,0</coordinates></Point></Placemark>
+<Placemark><name>Thac Tat Nang</name><description>Cosa fare e vedere a Mai Chau
+Google Maps: https://maps.app.goo.gl/ZcPQ4vtw5PHc5QrZ7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>104.965424,20.76397,0</coordinates></Point></Placemark>
+<Placemark><name>Cascata Go Lao</name><description>Cosa fare e vedere a Mai Chau
+Google Maps: https://maps.app.goo.gl/GpDL1SFnph5NdLMv5
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>105.055862,20.741833,0</coordinates></Point></Placemark>
+<Placemark><name>Pagoda Bich Dong</name><description>Cosa fare e vedere a Tam Coc
+Google Maps: https://maps.app.goo.gl/UQxKAq5uwzRLTi6WA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>105.915741,20.217587,0</coordinates></Point></Placemark>
+<Placemark><name>Tam Coc: imbarco</name><description>Tour in barca
+Google Maps: https://maps.app.goo.gl/qnHHPpGGh3CfQ86B7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>105.937477,20.216399,0</coordinates></Point></Placemark>
+<Placemark><name>Trang An: imbarco</name><description>Tour in barca
+Google Maps: https://maps.app.goo.gl/8iB7UhSLdXTRVthw8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>105.919094,20.252686,0</coordinates></Point></Placemark>
+<Placemark><name>Pagoda Bai Dinh</name><description>Bai Dinh Pagoda
+Google Maps: https://maps.app.goo.gl/9w3mtiS8deR9UNum6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>105.867867,20.279849,0</coordinates></Point></Placemark>
+<Placemark><name>Porto di Tuan Chau</name><description>Baia di Ha Long fai da te
+Google Maps: https://maps.app.goo.gl/DXWws3LT8xFkTAda7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>106.990654,20.922631,0</coordinates></Point></Placemark>
+<Placemark><name>Paradise Cave (Thien Duong)</name><description>Thien Duong (Paradise Cave)
+Google Maps: https://maps.app.goo.gl/m9DgJWvrjZD1unX66
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>106.223038,17.5192,0</coordinates></Point></Placemark>
+<Placemark><name>Dark Cave (Hang Toi)</name><description>Hang Toi (Dark Cave)
+Google Maps: https://maps.app.goo.gl/5UZDhvm3knLrGKXbA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>106.254173,17.573785,0</coordinates></Point></Placemark>
+<Placemark><name>Grotta di Phong Nha</name><description>Phong Nha e Tien Son
+Google Maps: https://maps.app.goo.gl/aShMh8AEhNo7XKdi9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>106.283463,17.581687,0</coordinates></Point></Placemark>
+<Placemark><name>Phong Nha: imbarco</name><description>Phong Nha e Tien Son
+Google Maps: https://maps.app.goo.gl/dceJiu9P4DD3f8vC7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>106.305992,17.612527,0</coordinates></Point></Placemark>
+<Placemark><name>Cittadella imperiale di Hue</name><description>La cittadella imperiale di Hue
+Google Maps: https://maps.app.goo.gl/FRmMk4Hfh5WDxaWV8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>107.577431,16.469523,0</coordinates></Point></Placemark>
+<Placemark><name>Tomba di Tu Duc</name><description>Le tombe degli imperatori
+Google Maps: https://maps.app.goo.gl/RJbgKXKGMzWDzJsU8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>107.565971,16.43262,0</coordinates></Point></Placemark>
+<Placemark><name>Tomba di Minh Mang</name><description>Le tombe degli imperatori
+Google Maps: https://maps.app.goo.gl/m5PtVuMAcrptBFbo7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>107.570389,16.387584,0</coordinates></Point></Placemark>
+<Placemark><name>Tomba di Khai Dinh</name><description>Le tombe degli imperatori
+Google Maps: https://maps.app.goo.gl/Pz7KvvncP7gZedJ7A
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>107.59005,16.398717,0</coordinates></Point></Placemark>
+<Placemark><name>Tomba di Gia Long</name><description>Le tombe degli imperatori
+Google Maps: https://maps.app.goo.gl/iSLP6v5LhA9mUzEP6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>107.596115,16.361945,0</coordinates></Point></Placemark>
+<Placemark><name>Ban Co Peak</name><description>Passo Hải Vân e Ban Co Peak
+Google Maps: https://maps.app.goo.gl/aFigJKRb2KGPXNAY9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>108.272011,16.118928,0</coordinates></Point></Placemark>
+<Placemark><name>Tempio Linh Ung</name><description>Passo Hải Vân e Ban Co Peak
+Google Maps: https://maps.app.goo.gl/4zQ9fns3notfRNwm8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>108.277542,16.100505,0</coordinates></Point></Placemark>
+<Placemark><name>Golden Bridge</name><description>Le colline di Bà Nà e il Golden Bridge
+Google Maps: https://maps.app.goo.gl/AzD3wpUfmwZHP1yw5
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>107.996231,15.994924,0</coordinates></Point></Placemark>
+<Placemark><name>Marble Mountains</name><description>Le colline di Bà Nà e il Golden Bridge
+Google Maps: https://maps.app.goo.gl/nrt1HW7qk21PTHwy6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>108.263817,16.002919,0</coordinates></Point></Placemark>
+<Placemark><name>Phuoc Kien (sala delle assemblee)</name><description>Il centro storico di Hoi An
+Google Maps: https://maps.app.goo.gl/DRi7tjFyweWn3DKN6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>108.330696,15.877529,0</coordinates></Point></Placemark>
+<Placemark><name>Hai Nam (sala delle assemblee)</name><description>Il centro storico di Hoi An
+Google Maps: https://maps.app.goo.gl/w75pK5Dci7uexd9C6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>108.332062,15.877668,0</coordinates></Point></Placemark>
+<Placemark><name>Museo della cultura popolare</name><description>Il centro storico di Hoi An
+Google Maps: https://maps.app.goo.gl/F8XzozxQ8sMuFb8V6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>108.329857,15.876406,0</coordinates></Point></Placemark>
+<Placemark><name>Antica casa di Tan Ky</name><description>Il centro storico di Hoi An
+Google Maps: https://maps.app.goo.gl/gmTAEMU6Cz3v5ojV7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>108.327705,15.876411,0</coordinates></Point></Placemark>
+<Placemark><name>Spiaggia di An Bang</name><description>Le spiagge di Hoi An
+Google Maps: https://maps.app.goo.gl/8gyYVDoz8cEykhVb8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>108.340652,15.913601,0</coordinates></Point></Placemark>
+<Placemark><name>Spiaggia di Cua Dai</name><description>Le spiagge di Hoi An
+Google Maps: https://maps.app.goo.gl/HzeB3UGC6qdnasLo8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>108.360023,15.901804,0</coordinates></Point></Placemark>
+<Placemark><name>Rovine di My Son</name><description>Le rovine di Mi Son
+Google Maps: https://maps.app.goo.gl/hMRwkwyCXYXneySL7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>108.119476,15.768383,0</coordinates></Point></Placemark>
+<Placemark><name>Pagoda Long Son</name><description>Nha Trang
+Google Maps: https://maps.app.goo.gl/ggLFsdrMaiCStfGV6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>109.180138,12.250196,0</coordinates></Point></Placemark>
+<Placemark><name>Tempio Ponagar</name><description>Nha Trang
+Google Maps: https://maps.app.goo.gl/fd6vCubmQsnkHTJG6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>109.19606,12.265659,0</coordinates></Point></Placemark>
+<Placemark><name>Why Not Bar</name><description>Nha Trang
+Google Maps: https://maps.app.goo.gl/f7j3SfkWHTRpifKt7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>109.19429,12.234996,0</coordinates></Point></Placemark>
+<Placemark><name>Dune rosse di Mui Ne</name><description>Le dune rosse
+Google Maps: https://maps.app.goo.gl/ma8DoccWVvHYULv46
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>108.295933,10.949519,0</coordinates></Point></Placemark>
+<Placemark><name>Crazy House (Dalat)</name><description>Cosa fare e vedere a Dalat
+Google Maps: https://maps.app.goo.gl/A9y7FrLGHa9pRLLd6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>108.430748,11.934655,0</coordinates></Point></Placemark>
+<Placemark><name>Pongour Waterfall</name><description>Cascate
+Google Maps: https://maps.app.goo.gl/8y61TMrmAYGqr6HF8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>108.265381,11.687382,0</coordinates></Point></Placemark>
+<Placemark><name>Cascata Thac Voi (Elephant Falls)</name><description>Cascate
+Google Maps: https://maps.app.goo.gl/MHMjTuHr65VDpH3u5
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>108.334869,11.823591,0</coordinates></Point></Placemark>
+<Placemark><name>Cascata Prenn</name><description>Cascate
+Google Maps: https://maps.app.goo.gl/Et4NAxZBrssybzsE6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>108.470421,11.877111,0</coordinates></Point></Placemark>
+<Placemark><name>Monastero Truc Lam</name><description>Monastero Thien Vien Truc Lam
+Google Maps: https://maps.app.goo.gl/EUm7XyVSHQNGpNrK8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>108.435707,11.903529,0</coordinates></Point></Placemark>
+<Placemark><name>Funivia di Dalat</name><description>Monastero Thien Vien Truc Lam
+Google Maps: https://maps.app.goo.gl/MZyR4ZpYUzB6Zhia8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>108.443436,11.923039,0</coordinates></Point></Placemark>
+<Placemark><name>Palazzo della riunificazione</name><description>Cosa fare e vedere a Ho Chi Minh
+Google Maps: https://maps.app.goo.gl/BBmL1nQoT7gBC42Q7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>106.695366,10.77705,0</coordinates></Point></Placemark>
+<Placemark><name>Cu Chi Tunnels</name><description>Cosa fare e vedere a Ho Chi Minh
+Google Maps: https://maps.app.goo.gl/TXTrq1CZ2KGLUK9YA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>106.461586,11.141595,0</coordinates></Point></Placemark>
+<Placemark><name>Bui Vien</name><description>Cosa fare e vedere a Ho Chi Minh
+Google Maps: https://maps.app.goo.gl/HkXB31eRkxs1PMsDA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-vietnam/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>106.692474,10.766695,0</coordinates></Point></Placemark>
+</Document>
+</kml>

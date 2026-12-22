@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Brazil – Il Backpacker</name>
+<description>The places mentioned in the guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/
+Positions: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Parque das Aves</name><description>What to do and see in Foz do Iguaçu
+Google Maps: https://maps.app.goo.gl/98NzniP4vw62CrUWA
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-54.482563,-25.613926,0</coordinates></Point></Placemark>
+<Placemark><name>Marco das Três Fronteiras</name><description>What to do and see in Foz do Iguaçu
+Google Maps: https://maps.app.goo.gl/352CoSA8QsgjyTnU7
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-54.590229,-25.589851,0</coordinates></Point></Placemark>
+<Placemark><name>Chen Tien Buddhist temple</name><description>What to do and see in Foz do Iguaçu
+Google Maps: https://maps.app.goo.gl/SZnjXWmbzhGE6kH48
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-54.598944,-25.474895,0</coordinates></Point></Placemark>
+<Placemark><name>Vila Madalena</name><description>What to do and see in São Paulo
+Google Maps: https://maps.app.goo.gl/dgL8VPvXwdj4W3mq6
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-46.697144,-23.551132,0</coordinates></Point></Placemark>
+<Placemark><name>Avenida Paulista</name><description>What to do and see in São Paulo
+Google Maps: https://maps.app.goo.gl/RMZWwQCHLJeghX5x7
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-46.656979,-23.560526,0</coordinates></Point></Placemark>
+<Placemark><name>Tobogã</name><description>What to do and see in Paraty
+Google Maps: https://maps.app.goo.gl/QcYCY7dwegjh5CEp9
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-44.792315,-23.212547,0</coordinates></Point></Placemark>
+<Placemark><name>Paraty bus station</name><description>What to do and see in Paraty
+Google Maps: https://maps.app.goo.gl/QLhtTgNAaDacW81a6
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-44.718189,-23.221057,0</coordinates></Point></Placemark>
+<Placemark><name>Engenho D’Ouro distillery</name><description>What to do and see in Paraty
+Google Maps: https://maps.app.goo.gl/tiGoCw7bgQLoiRZo6
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-44.793064,-23.214547,0</coordinates></Point></Placemark>
+<Placemark><name>Praia do Rancho</name><description>What to do and see in Paraty
+Google Maps: https://maps.app.goo.gl/7th5HHKGXZLeEciy6
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-44.722382,-23.350655,0</coordinates></Point></Placemark>
+<Placemark><name>Praia do Meio</name><description>What to do and see in Paraty
+Google Maps: https://maps.app.goo.gl/jWB3tVkWr2qV2KPS8
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-44.726089,-23.353574,0</coordinates></Point></Placemark>
+<Placemark><name>Praia do Cachadaço</name><description>What to do and see in Paraty
+Google Maps: https://maps.app.goo.gl/iy7yuPRAQWHiuTkc8
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-44.729929,-23.356708,0</coordinates></Point></Placemark>
+<Placemark><name>Piscina natural do Cachadaço</name><description>What to do and see in Paraty
+Google Maps: https://maps.app.goo.gl/s5eSXzZCXrajQMmL8
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-44.731205,-23.362421,0</coordinates></Point></Placemark>
+<Placemark><name>Che Lagarto hostel</name><description>What to do and see in Ilha Grande
+Google Maps: https://maps.app.goo.gl/r9ENwKMzjyDVawmQ6
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>-44.161461,-23.141481,0</coordinates></Point></Placemark>
+<Placemark><name>Cachoeira da Feiticeira</name><description>What to do and see in Ilha Grande
+Google Maps: https://maps.app.goo.gl/ouGw6Z9UpphXcWUg7
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-44.188866,-23.128196,0</coordinates></Point></Placemark>
+<Placemark><name>Trem do Corcovado station</name><description>What to do and see in Rio de Janeiro
+Google Maps: https://maps.app.goo.gl/9i1JtWChTfPXFgF98
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-43.198538,-22.940632,0</coordinates></Point></Placemark>
+<Placemark><name>Vidigal</name><description>What to do and see in Rio de Janeiro
+Google Maps: https://maps.app.goo.gl/ujdceooqdjXtNszAA
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-43.234632,-22.994686,0</coordinates></Point></Placemark>
+<Placemark><name>Museu do Amanhã</name><description>What to do and see in Rio de Janeiro
+Google Maps: https://maps.app.goo.gl/kKoJLQFYPhwTm5PFA
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-43.179504,-22.894222,0</coordinates></Point></Placemark>
+<Placemark><name>Escadaria Selarón</name><description>What to do and see in Rio de Janeiro
+Google Maps: https://maps.app.goo.gl/2SWP3aJUej4jX7ZB9
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-43.179115,-22.915287,0</coordinates></Point></Placemark>
+<Placemark><name>Catedral Metropolitana de São Sebastião</name><description>What to do and see in Rio de Janeiro
+Google Maps: https://maps.app.goo.gl/QFRtfBfrKsJdcT2D6
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-43.180775,-22.910587,0</coordinates></Point></Placemark>
+<Placemark><name>Rio Botanical Garden</name><description>What to do and see in Rio de Janeiro
+Google Maps: https://maps.app.goo.gl/scmyu6cvf1n6TYVy6
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-43.225067,-22.968141,0</coordinates></Point></Placemark>
+<Placemark><name>Real Gabinete Português de Leitura</name><description>What to do and see in Rio de Janeiro
+Google Maps: https://maps.app.goo.gl/AMAwtnRBfNu3xJ6L7
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-43.182213,-22.905362,0</coordinates></Point></Placemark>
+<Placemark><name>Maracanã</name><description>What to do and see in Rio de Janeiro
+Google Maps: https://maps.app.goo.gl/z7N2QvtKHsszsWWD9
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-43.231037,-22.911598,0</coordinates></Point></Placemark>
+<Placemark><name>Cathedral of Brasília</name><description>What to do and see in Brasilia
+Google Maps: https://maps.app.goo.gl/qsmJUpiYD9JLXDZ39
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-47.875584,-15.798197,0</coordinates></Point></Placemark>
+<Placemark><name>Templo da Boa Vontade</name><description>What to do and see in Brasilia
+Google Maps: https://maps.app.goo.gl/Jjo5EwbdFns1Xvrj6
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-47.929646,-15.823646,0</coordinates></Point></Placemark>
+<Placemark><name>Santuário Dom Bosco</name><description>What to do and see in Brasilia
+Google Maps: https://maps.app.goo.gl/vPC6WCxdfkuXxV359
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-47.894745,-15.800626,0</coordinates></Point></Placemark>
+<Placemark><name>Cláudio Santoro Theater</name><description>What to do and see in Brasilia
+Google Maps: https://maps.app.goo.gl/xG7Mh7qgB6NBqQ887
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-47.881214,-15.791933,0</coordinates></Point></Placemark>
+<Placemark><name>Praça da Sé</name><description>What to do and see in Salvador
+Google Maps: https://maps.app.goo.gl/UKGbG7opyXYchB7r5
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-38.511263,-12.973395,0</coordinates></Point></Placemark>
+<Placemark><name>Terreiro de Jesus</name><description>What to do and see in Salvador
+Google Maps: https://maps.app.goo.gl/mYi19RUsVqmaXatL7
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-38.509874,-12.973166,0</coordinates></Point></Placemark>
+<Placemark><name>Elevador Lacerda</name><description>What to do and see in Salvador
+Google Maps: https://maps.app.goo.gl/Uvia4TrwtKpLcgav7
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-38.513063,-12.974384,0</coordinates></Point></Placemark>
+<Placemark><name>Praça do Marco Zero</name><description>What to do and see in Recife
+Google Maps: https://maps.app.goo.gl/YwjPH6dDrMkckcBD7
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-34.871157,-8.063172,0</coordinates></Point></Placemark>
+<Placemark><name>Boa Viagem beach</name><description>What to do and see in Recife
+Google Maps: https://maps.app.goo.gl/dHTAcaXMAJgxcMCK7
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-34.893236,-8.118071,0</coordinates></Point></Placemark>
+<Placemark><name>Porto de Galinhas natural pools</name><description>What to do and see in Recife
+Google Maps: https://maps.app.goo.gl/uCcGLpJkpmgDrLdf7
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-34.946558,-8.272316,0</coordinates></Point></Placemark>
+<Placemark><name>Avenida Beira Mar</name><description>What to do and see in Fortaleza
+Google Maps: https://maps.app.goo.gl/BPKrPCb2pugTaT9B6
+Guide: https://ilbackpacker.it/en/destinations-en/brazil-en/backpacking-brazil/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-38.512037,-3.720225,0</coordinates></Point></Placemark>
+</Document>
+</kml>

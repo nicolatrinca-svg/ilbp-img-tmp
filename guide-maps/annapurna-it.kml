@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Trekking Annapurna – Il Backpacker</name>
+<description>I luoghi citati nella guida: https://ilbackpacker.it/destinzioni/nepal/trekking-annapurna/
+Posizioni: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Nepal Tourism Board</name><description>ACAP (Annapurna Conservation Area Project)
+Google Maps: https://goo.gl/maps/FsbuiN7Q9nzqzcWLA
+Guida: https://ilbackpacker.it/destinzioni/nepal/trekking-annapurna/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>85.317009,27.702009,0</coordinates></Point></Placemark>
+<Placemark><name>Stazione degli autobus di Gongabu</name><description>Giorno 1. Bus Pokhara – Besisahar (4 ore, 108km) oppure Bus Kathmandu – Besisahar (7 ore, 184 km) / Bus Besisahar – Ngadi (1 ora, 13km) / Camminare Ngadi – Ghermu (2:45 ore, 9.3 km)
+Google Maps: https://goo.gl/maps/A9Sh26ETnepC2zDb7
+Guida: https://ilbackpacker.it/destinzioni/nepal/trekking-annapurna/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>85.307911,27.733391,0</coordinates></Point></Placemark>
+<Placemark><name>Bus turistici Kathmandu–Pokhara</name><description>Giorno 1. Bus Pokhara – Besisahar (4 ore, 108km) oppure Bus Kathmandu – Besisahar (7 ore, 184 km) / Bus Besisahar – Ngadi (1 ora, 13km) / Camminare Ngadi – Ghermu (2:45 ore, 9.3 km)
+Google Maps: https://goo.gl/maps/zQSSrxD7ZGRBQm4B7
+Guida: https://ilbackpacker.it/destinzioni/nepal/trekking-annapurna/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>85.308353,27.718622,0</coordinates></Point></Placemark>
+<Placemark><name>Pokhara: Tourist Bus Park</name><description>Giorno 1. Bus Pokhara – Besisahar (4 ore, 108km) oppure Bus Kathmandu – Besisahar (7 ore, 184 km) / Bus Besisahar – Ngadi (1 ora, 13km) / Camminare Ngadi – Ghermu (2:45 ore, 9.3 km)
+Google Maps: https://goo.gl/maps/KaEYmNAxEiq4sijdA
+Guida: https://ilbackpacker.it/destinzioni/nepal/trekking-annapurna/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>83.973038,28.200897,0</coordinates></Point></Placemark>
+<Placemark><name>Baglung Bus Park</name><description>Itinerario giorno per giorno e tappe consigliate per il Campo base dell’Annapurna
+Google Maps: https://goo.gl/maps/WTH2cjqnCJQM3nmWA
+Guida: https://ilbackpacker.it/destinzioni/nepal/trekking-annapurna/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>83.982998,28.232024,0</coordinates></Point></Placemark>
+</Document>
+</kml>

@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Mallorca – Il Backpacker</name>
+<description>The places mentioned in the guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/
+Positions: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Catedral-Basílica de Santa María de Mallorca</name><description>Palma Cathedral
+Google Maps: https://maps.app.goo.gl/B4JWL8thv1qMSJ7d9
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>2.648297,39.567429,0</coordinates></Point></Placemark>
+<Placemark><name>Palacio Real de La Almudaina</name><description>The Royal Palace of La Almudaina
+Google Maps: https://maps.app.goo.gl/9gYvzxFXZv7VDebQA
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>2.646833,39.56773,0</coordinates></Point></Placemark>
+<Placemark><name>Castell de Bellver</name><description>Bellver Castle
+Google Maps: https://maps.app.goo.gl/RdcDYmFEx1xZvwbv8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>2.619425,39.563847,0</coordinates></Point></Placemark>
+<Placemark><name>Fundación Juan March (Palma)</name><description>Museo de Arte Español Contemporáneo
+Google Maps: https://goo.gl/maps/3raM5g4HcQqQcJGc9
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>2.652025,39.572195,0</coordinates></Point></Placemark>
+<Placemark><name>Camp de Mar</name><description>Camp de Mar
+Google Maps: https://maps.app.goo.gl/4b6APkLcuq4NGppG8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>2.423203,39.537775,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador de Ricardo Roca</name><description>Torre del Verger and Mirador de Ricardo Roca
+Google Maps: https://goo.gl/maps/x1vnZqMS36Sno6vd9
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>2.451671,39.645679,0</coordinates></Point></Placemark>
+<Placemark><name>Torre del Verger</name><description>Torre del Verger and Mirador de Ricardo Roca
+Google Maps: https://maps.app.goo.gl/yoeERJan5KzfLo9S7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>2.500032,39.683701,0</coordinates></Point></Placemark>
+<Placemark><name>Cartuja de Valldemossa</name><description>Valldemossa
+Google Maps: https://maps.app.goo.gl/Rta6aSYAmj8nm9NTA
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>2.622375,39.709427,0</coordinates></Point></Placemark>
+<Placemark><name>Cala de Deià</name><description>Cala de Deià
+Google Maps: https://maps.app.goo.gl/eLuaTvuzpTBTwPQH8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>2.640932,39.760151,0</coordinates></Point></Placemark>
+<Placemark><name>Church of Sant Bartomeu</name><description>Sóller
+Google Maps: https://goo.gl/maps/quNu8xDBkMT9L4pn7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>2.715379,39.766026,0</coordinates></Point></Placemark>
+<Placemark><name>Sala Picasso y Sala Miró</name><description>Sóller
+Google Maps: https://goo.gl/maps/XEvuxpEJ5vETcaEUA
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>2.715082,39.764992,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador de Ses Barques</name><description>Sa Calobra
+Google Maps: https://goo.gl/maps/bQ713KdKfHWPEYBu7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>2.724705,39.79097,0</coordinates></Point></Placemark>
+<Placemark><name>Nus de sa Corbata</name><description>Sa Calobra
+Google Maps: https://goo.gl/maps/ka4EZXEC6D9iFE2n8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>2.815882,39.832069,0</coordinates></Point></Placemark>
+<Placemark><name>Sa Calobra</name><description>Sa Calobra
+Google Maps: https://maps.app.goo.gl/rsz7th1UPZCKy8xR8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>2.8057,39.85224,0</coordinates></Point></Placemark>
+<Placemark><name>Cala Tuent</name><description>Sa Calobra
+Google Maps: https://maps.app.goo.gl/56Pi7guqCJ2CLQYJ7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>2.776016,39.84009,0</coordinates></Point></Placemark>
+<Placemark><name>Lluc Monastery</name><description>Pollença
+Google Maps: https://maps.app.goo.gl/kA3QFb5JM8zeFfj19
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>2.884341,39.821924,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza Major</name><description>Pollença
+Google Maps: https://goo.gl/maps/WXfcfEy2HonP932E8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>3.016402,39.876926,0</coordinates></Point></Placemark>
+<Placemark><name>El Calvari</name><description>Pollença
+Google Maps: https://goo.gl/maps/wYJBNycWhEsEyjwf8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>3.011969,39.88031,0</coordinates></Point></Placemark>
+<Placemark><name>Puig de Maria</name><description>Pollença
+Google Maps: https://maps.app.goo.gl/bZ7wYZQ1kYLwB8ZK7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>3.022457,39.868973,0</coordinates></Point></Placemark>
+<Placemark><name>Bar Ristorante Romanì</name><description>Pollença
+Google Maps: https://goo.gl/maps/MNFtP7XXuL8mTYNW6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>3.018272,39.876995,0</coordinates></Point></Placemark>
+<Placemark><name>Cala Carbò</name><description>Cala Sant Vicenç
+Google Maps: https://goo.gl/maps/CvkxDSWyqDbdPfQ47
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>3.060477,39.919424,0</coordinates></Point></Placemark>
+<Placemark><name>Cala Molins</name><description>Cala Sant Vicenç
+Google Maps: https://goo.gl/maps/hxTLXApjWAtCsCPH7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>3.057679,39.919931,0</coordinates></Point></Placemark>
+<Placemark><name>Cala Barques</name><description>Cala Sant Vicenç
+Google Maps: https://goo.gl/maps/YzZuxWnXkwQiQXcw6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>3.054479,39.921534,0</coordinates></Point></Placemark>
+<Placemark><name>Cala Sant Vicenç: parking</name><description>Cala Sant Vicenç
+Google Maps: https://goo.gl/maps/ihpAdofjNTbw3isKA
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>3.056618,39.919289,0</coordinates></Point></Placemark>
+<Placemark><name>Faro de Formentor</name><description>Formentor Peninsula
+Google Maps: https://maps.app.goo.gl/Rjuju9Eshs7B5K6V9
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>3.211937,39.961315,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador d’es Colomer</name><description>Formentor Peninsula
+Google Maps: https://goo.gl/maps/dfHYVJBwJFLxs9y17
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>3.11046,39.929043,0</coordinates></Point></Placemark>
+<Placemark><name>Talaied d’Albercutx</name><description>Formentor Peninsula
+Google Maps: https://goo.gl/maps/bceHna4YWdfQWezQA
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>3.117193,39.928766,0</coordinates></Point></Placemark>
+<Placemark><name>Platja de Formentor</name><description>Formentor Peninsula
+Google Maps: https://goo.gl/maps/vDWYj6qN5fa6xjxt7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>3.138093,39.927025,0</coordinates></Point></Placemark>
+<Placemark><name>Santuari de Sant Salvador</name><description>Artà
+Google Maps: https://goo.gl/maps/uVRWCzwG1VGcYdHVA
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>3.35357,39.6964,0</coordinates></Point></Placemark>
+<Placemark><name>Transfiguració del Senyor</name><description>Artà
+Google Maps: https://goo.gl/maps/xuqg9yQJ3J2JbvvH8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>3.352548,39.695494,0</coordinates></Point></Placemark>
+<Placemark><name>Castell de Capdepera</name><description>Capdepera
+Google Maps: https://maps.app.goo.gl/CaDZUYMx5X8zZNVk7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>3.433043,39.704168,0</coordinates></Point></Placemark>
+<Placemark><name>Cala Moltó</name><description>Cala Agulla and Cala Moltó
+Google Maps: https://maps.app.goo.gl/s6RTsmUxWdAUnDSKA
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>3.452068,39.725937,0</coordinates></Point></Placemark>
+<Placemark><name>Cala Agulla</name><description>Cala Agulla and Cala Moltó
+Google Maps: https://goo.gl/maps/mjZDFXFEiEEgsUmw9
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>3.452945,39.72267,0</coordinates></Point></Placemark>
+<Placemark><name>Far de Capdepera</name><description>Cala Ratjada
+Google Maps: https://maps.app.goo.gl/r9MQiQxvSJYN4GVq6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>3.477525,39.715694,0</coordinates></Point></Placemark>
+<Placemark><name>Dragon Caves (Coves del Drac)</name><description>Coves del Drac
+Google Maps: https://maps.app.goo.gl/XSX7c4YJb1d4GWkm7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>3.330351,39.535725,0</coordinates></Point></Placemark>
+<Placemark><name>Santueri Castle</name><description>Castell de Santueri
+Google Maps: https://maps.app.goo.gl/3gjFXfP3cb1qN3aG9
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>3.187163,39.431568,0</coordinates></Point></Placemark>
+<Placemark><name>Santanyí</name><description>Santanyí and surroundings
+Google Maps: https://maps.app.goo.gl/VhCZgCNMTsK9Uw2r6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>3.12897,39.354479,0</coordinates></Point></Placemark>
+<Placemark><name>Cala Figuera</name><description>Santanyí and surroundings
+Google Maps: https://maps.app.goo.gl/E7qQ7Vc9XnRHEGCA9
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>3.167664,39.330091,0</coordinates></Point></Placemark>
+<Placemark><name>Cala Llombards</name><description>Santanyí and surroundings
+Google Maps: https://goo.gl/maps/hXbzkpCqsyf4tcHeA
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>3.141531,39.324196,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador des Pontàs</name><description>Santanyí and surroundings
+Google Maps: https://goo.gl/maps/CVJsEoqMxyvJQW2u5
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>3.144195,39.326,0</coordinates></Point></Placemark>
+<Placemark><name>Cap de ses Salines</name><description>Cap de Ses Salines
+Google Maps: https://maps.app.goo.gl/dqP9HaGYCvGSRqrBA
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>3.053077,39.264759,0</coordinates></Point></Placemark>
+<Placemark><name>Platja Es Caragol</name><description>Cap de Ses Salines
+Google Maps: https://maps.app.goo.gl/kcSYyHfRqFAsZdmaA
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>3.043675,39.278296,0</coordinates></Point></Placemark>
+<Placemark><name>Platja de Cala Pi</name><description>Platja de Cala Pi
+Google Maps: https://maps.app.goo.gl/krYf9D9ssL1qzoxk6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/majorca-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>2.836231,39.364349,0</coordinates></Point></Placemark>
+</Document>
+</kml>

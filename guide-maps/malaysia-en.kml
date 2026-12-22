@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Malaysia – Il Backpacker</name>
+<description>The places mentioned in the guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/
+Positions: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>City Gallery</name><description>Explore the city and its architecture
+Google Maps: https://www.google.pt/maps/place/Kuala+Lumpur+City+Gallery/@3.147227,101.6910463,17z/data=!3m1!4b1!4m5!3m4!1s0x31cc49cd118d15db:0xf4df5dbee3a1702e!8m2!3d3.147227!4d101.693235
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.693726,3.14736,0</coordinates></Point></Placemark>
+<Placemark><name>Old Kuala Lumpur railway station</name><description>Explore the city and its architecture
+Google Maps: https://goo.gl/maps/49e5UqdZgfoYuNqK6
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>101.693768,3.140774,0</coordinates></Point></Placemark>
+<Placemark><name>Royal Selangor Club</name><description>Explore the city and its architecture
+Google Maps: https://goo.gl/maps/12uBPMkyvLfSKS898
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.693024,3.149025,0</coordinates></Point></Placemark>
+<Placemark><name>Masjid Jamek</name><description>Explore the city and its architecture
+Google Maps: https://goo.gl/maps/NXzouXfsmpMrzs9i8
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.695793,3.148837,0</coordinates></Point></Placemark>
+<Placemark><name>National Mosque of Malaysia</name><description>Explore the city and its architecture
+Google Maps: https://goo.gl/maps/SVtQZPqtjMnPKp3ZA
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.691772,3.141999,0</coordinates></Point></Placemark>
+<Placemark><name>Perdana Botanical Gardens</name><description>Explore the city and its architecture
+Google Maps: https://goo.gl/maps/y3iFUpyBtpNfqvVK8
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>101.684341,3.143805,0</coordinates></Point></Placemark>
+<Placemark><name>Kampong Bharu station</name><description>Explore the city and its architecture
+Google Maps: https://goo.gl/maps/3FPqHn3HLLGKpoze6
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>101.706631,3.161338,0</coordinates></Point></Placemark>
+<Placemark><name>Nasi Lemak Wanjo Kg Baru</name><description>Explore the city and its architecture
+Google Maps: https://goo.gl/maps/SYRakZVCgKLJF7e19
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>101.704468,3.162323,0</coordinates></Point></Placemark>
+<Placemark><name>Petaling Street</name><description>Explore the city and its architecture
+Google Maps: https://goo.gl/maps/umS2QaXsUUVzr6wz7
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.69762,3.143867,0</coordinates></Point></Placemark>
+<Placemark><name>Batu Caves</name><description>Batu Caves
+Google Maps: https://maps.app.goo.gl/uentbiHmRTiWZiPd9
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>101.683899,3.2374,0</coordinates></Point></Placemark>
+<Placemark><name>Thean Hou Temple</name><description>Batu Caves
+Google Maps: https://maps.app.goo.gl/QFetq17KzxxV1XfA9
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.687744,3.12194,0</coordinates></Point></Placemark>
+<Placemark><name>Jonker Street</name><description>What to Do and See in Melaka
+Google Maps: https://maps.app.goo.gl/vMD6KhCgSKacKoki8
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.246796,2.19646,0</coordinates></Point></Placemark>
+<Placemark><name>Heeren Street</name><description>What to Do and See in Melaka
+Google Maps: https://maps.app.goo.gl/zgMTWSgLMT5EXCUD8
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.245415,2.196055,0</coordinates></Point></Placemark>
+<Placemark><name>Cheng Hoon Teng</name><description>What to Do and See in Melaka
+Google Maps: https://goo.gl/maps/g9JRhb9eFGFbNA5X8
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.247036,2.197562,0</coordinates></Point></Placemark>
+<Placemark><name>St. Paul’s Church</name><description>What to Do and See in Melaka
+Google Maps: https://goo.gl/maps/yoJsJxUvRX78xXK17
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.24958,2.192579,0</coordinates></Point></Placemark>
+<Placemark><name>Stadthuys</name><description>What to Do and See in Melaka
+Google Maps: https://goo.gl/maps/aP7NLHVvYbJeeRtYA
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.249146,2.194081,0</coordinates></Point></Placemark>
+<Placemark><name>Clock tower (Melaka)</name><description>What to Do and See in Melaka
+Google Maps: https://goo.gl/maps/wzirXwVUd6DSyM1V7
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.248672,2.194265,0</coordinates></Point></Placemark>
+<Placemark><name>Porta de Santiago</name><description>What to Do and See in Melaka
+Google Maps: https://goo.gl/maps/rRBJMuJcN28cGXa67
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.250336,2.191824,0</coordinates></Point></Placemark>
+<Placemark><name>Proclamation of Independence Memorial</name><description>What to Do and See in Melaka
+Google Maps: https://goo.gl/maps/bNft2cA8vZBMJkEf7
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.250885,2.1919,0</coordinates></Point></Placemark>
+<Placemark><name>Poh San Teng Temple</name><description>What to Do and See in Melaka
+Google Maps: https://goo.gl/maps/zXka8FsvVbNEp5P7A
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.255508,2.195993,0</coordinates></Point></Placemark>
+<Placemark><name>Villa Sentosa</name><description>What to Do and See in Melaka
+Google Maps: https://goo.gl/maps/LHxSvgCefUgZiZ1NA
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.251511,2.202607,0</coordinates></Point></Placemark>
+<Placemark><name>Masjid Selat Melaka</name><description>What to Do and See in Melaka
+Google Maps: https://goo.gl/maps/d2nD4ro5q6Up9R328
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.249405,2.179393,0</coordinates></Point></Placemark>
+<Placemark><name>Melaka: public swimming pool</name><description>What to Do and See in Melaka
+Google Maps: https://goo.gl/maps/STYgyd1QcMJjUn4J6
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>102.247871,2.191881,0</coordinates></Point></Placemark>
+<Placemark><name>Terminal Bersepadu Selatan (TBS)</name><description>What to Do and See in Melaka
+Google Maps: https://goo.gl/maps/wpNu87RyZJ4ATb9y7
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>101.711102,3.078033,0</coordinates></Point></Placemark>
+<Placemark><name>Canopy Walk</name><description>Independent Trekking
+Google Maps: https://maps.app.goo.gl/yTfHJiWrwouMrTgc7
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>102.411129,4.393819,0</coordinates></Point></Placemark>
+<Placemark><name>Taman Negara: headquarters</name><description>Independent Trekking
+Google Maps: https://maps.app.goo.gl/ebsB1HjuT3Lqixsz9
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>102.40052,4.384743,0</coordinates></Point></Placemark>
+<Placemark><name>Lata Berkoh</name><description>Other Tours in the Park
+Google Maps: https://maps.app.goo.gl/FutvYnfMT1Yeew7V8
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>102.384857,4.44328,0</coordinates></Point></Placemark>
+<Placemark><name>Teras Waterfall</name><description>Other Tours in the Park
+Google Maps: https://maps.app.goo.gl/sCUhkNXUG4T8LLp5A
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>102.429688,4.407838,0</coordinates></Point></Placemark>
+<Placemark><name>Jerantut bus terminal</name><description>Other Tours in the Park
+Google Maps: https://maps.app.goo.gl/j2mLmFwhxEsSxmXD7
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>102.357735,3.939796,0</coordinates></Point></Placemark>
+<Placemark><name>Paper Plane mural</name><description>What to Do and See in Ipoh
+Google Maps: https://maps.app.goo.gl/BfhNskPZiZPwxVAB6
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.076241,4.598069,0</coordinates></Point></Placemark>
+<Placemark><name>Hummingbird mural</name><description>What to Do and See in Ipoh
+Google Maps: https://maps.app.goo.gl/LTWpnWPT49tuWH599
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.078445,4.596727,0</coordinates></Point></Placemark>
+<Placemark><name>Evolution mural</name><description>What to Do and See in Ipoh
+Google Maps: https://maps.app.goo.gl/WM3L2pB8pZevJwdK8
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.079102,4.596134,0</coordinates></Point></Placemark>
+<Placemark><name>Trishaw mural</name><description>What to Do and See in Ipoh
+Google Maps: https://maps.app.goo.gl/xnVY1i7DXyyXtnfr7
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.07856,4.59531,0</coordinates></Point></Placemark>
+<Placemark><name>Little India</name><description>What to Do and See in Ipoh
+Google Maps: https://maps.app.goo.gl/9P3BxA189H2MUEiM9
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.075989,4.593373,0</coordinates></Point></Placemark>
+<Placemark><name>Mural Art’s Lane</name><description>What to Do and See in Ipoh
+Google Maps: https://maps.app.goo.gl/gLhzTWFWB7GYgU9u5
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.081703,4.593672,0</coordinates></Point></Placemark>
+<Placemark><name>Restaurant Haji Yahya</name><description>What to Do and See in Ipoh
+Google Maps: https://maps.app.goo.gl/Q7EgGeTEVqNeRHUY9
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>101.082489,4.594322,0</coordinates></Point></Placemark>
+<Placemark><name>Perak Tong</name><description>Temples
+Google Maps: https://maps.app.goo.gl/Fhi4uvVGf3XxTs8T9
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>101.099396,4.644163,0</coordinates></Point></Placemark>
+<Placemark><name>Kek Look Tong</name><description>Temples
+Google Maps: https://maps.app.goo.gl/8UwusP55qs9rDZBW9
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.129204,4.558835,0</coordinates></Point></Placemark>
+<Placemark><name>Sam Poh Tong Temple</name><description>Temples
+Google Maps: https://maps.app.goo.gl/gBxpTXLPpnD5X47t7
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.115303,4.563797,0</coordinates></Point></Placemark>
+<Placemark><name>Perak Guanyin Cave</name><description>Temples
+Google Maps: https://maps.app.goo.gl/eip64pK5HUuFF1q66
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>101.113411,4.558558,0</coordinates></Point></Placemark>
+<Placemark><name>Ling Sen Tong Temple</name><description>Temples
+Google Maps: https://maps.app.goo.gl/DhyziVwLDE4DRCGb6
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.114082,4.566306,0</coordinates></Point></Placemark>
+<Placemark><name>Kellie’s Castle</name><description>Kellie’s Castle
+Google Maps: https://maps.app.goo.gl/xQNeaXXwB1s9ZDCf9
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.087341,4.475172,0</coordinates></Point></Placemark>
+<Placemark><name>Kledang Hill</name><description>Kellie’s Castle
+Google Maps: https://maps.app.goo.gl/kSR1DKdMNJsL2ifL9
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.014793,4.593734,0</coordinates></Point></Placemark>
+<Placemark><name>Ipoh railway station</name><description>Kellie’s Castle
+Google Maps: https://maps.app.goo.gl/KkXF7XZndnH6cpxx5
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>101.073383,4.598149,0</coordinates></Point></Placemark>
+<Placemark><name>Ipoh: Amanjaya terminal</name><description>Kellie’s Castle
+Google Maps: https://maps.app.goo.gl/EBrVhRpKw7f2hdUS9
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>101.073456,4.66973,0</coordinates></Point></Placemark>
+<Placemark><name>Mossy Forest</name><description>Other Attractions
+Google Maps: https://maps.app.goo.gl/uQHr6dfG3Y1JTf33A
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>101.381874,4.524228,0</coordinates></Point></Placemark>
+<Placemark><name>Butterfly farm</name><description>Other Attractions
+Google Maps: https://maps.app.goo.gl/QMGDYhSQNfBnJmDG7
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>101.407265,4.507498,0</coordinates></Point></Placemark>
+<Placemark><name>Tanah Rata bus station</name><description>Other Attractions
+Google Maps: https://maps.app.goo.gl/rAwE4ZZ1TjZ6VnKJ9
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>101.378975,4.470882,0</coordinates></Point></Placemark>
+<Placemark><name>Cheong Fatt Tze Mansion</name><description>What to Do and See in Penang
+Google Maps: https://goo.gl/maps/4DpGqNDHePjj6zt19
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>100.334946,5.421377,0</coordinates></Point></Placemark>
+<Placemark><name>Pinang Peranakan Mansion</name><description>What to Do and See in Penang
+Google Maps: https://maps.app.goo.gl/3qNQKU56qeMVUJEz7
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>100.341118,5.417927,0</coordinates></Point></Placemark>
+<Placemark><name>Kek Lok Si</name><description>Kek Lok Si Temple
+Google Maps: https://maps.app.goo.gl/6gdbv7rz5io8DWdq9
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>100.273643,5.399639,0</coordinates></Point></Placemark>
+<Placemark><name>Monkey Beach</name><description>Penang National Park
+Google Maps: https://maps.app.goo.gl/kXmE2c8jGT9RWSHC8
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>100.18811,5.470863,0</coordinates></Point></Placemark>
+<Placemark><name>Pantai Kerachut</name><description>Penang National Park
+Google Maps: https://maps.app.goo.gl/Tx2U89754TC6zgQz7
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>100.183056,5.451188,0</coordinates></Point></Placemark>
+<Placemark><name>Upside Down Museum</name><description>Penang National Park
+Google Maps: https://goo.gl/maps/ZYvSTnXBrMz
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>100.333565,5.415843,0</coordinates></Point></Placemark>
+<Placemark><name>Penang Sentral (Butterworth)</name><description>Penang National Park
+Google Maps: https://maps.app.goo.gl/NxW3dYmDxeoKzias5
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>100.366577,5.393362,0</coordinates></Point></Placemark>
+<Placemark><name>Butterworth ferry terminal</name><description>Penang National Park
+Google Maps: https://maps.app.goo.gl/mdRWohioyDteRSPX8
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>100.364246,5.394701,0</coordinates></Point></Placemark>
+<Placemark><name>Hat Yai bus terminal</name><description>Penang National Park
+Google Maps: https://goo.gl/maps/sfmqDB4DERdnZ94R8
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>100.481918,6.994698,0</coordinates></Point></Placemark>
+<Placemark><name>Langkawi: cable car to the Sky Bridge</name><description>Sky Bridge (Suspension Bridge)
+Google Maps: https://maps.app.goo.gl/ePReCDaF8PaVYkMR8
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>99.671684,6.371105,0</coordinates></Point></Placemark>
+<Placemark><name>Seven Wells Waterfall</name><description>Sky Bridge (Suspension Bridge)
+Google Maps: https://maps.app.goo.gl/QyrMJQkPWt9Uo9Zb8
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>99.672882,6.381772,0</coordinates></Point></Placemark>
+<Placemark><name>Pantai Cenang</name><description>Beaches
+Google Maps: https://maps.app.goo.gl/SgQnPe259ZM8Hb918
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>99.723339,6.295358,0</coordinates></Point></Placemark>
+<Placemark><name>Tanjung Rhu</name><description>Beaches
+Google Maps: https://maps.app.goo.gl/Zjhwhufp9Z6xNTsP7
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>99.822895,6.453942,0</coordinates></Point></Placemark>
+<Placemark><name>Pasir Tengkorak</name><description>Beaches
+Google Maps: https://maps.app.goo.gl/xRw96jG7SYdDMu549
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>99.726124,6.430749,0</coordinates></Point></Placemark>
+<Placemark><name>Pantai Pasir Hitam</name><description>Beaches
+Google Maps: https://maps.app.goo.gl/hFfjXZh1jzX3t5sn9
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>99.794895,6.427739,0</coordinates></Point></Placemark>
+<Placemark><name>Kuala Besut Jetty</name><description>What to Do and See in the Perhentian Islands
+Google Maps: https://maps.app.goo.gl/zKFPuAm15dnsS4JG6
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>102.558258,5.830706,0</coordinates></Point></Placemark>
+<Placemark><name>Kuching Waterfront</name><description>What to Do and See in Kuching
+Google Maps: https://maps.app.goo.gl/cFh1ioY63vFRWTdLA
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>110.345871,1.559887,0</coordinates></Point></Placemark>
+<Placemark><name>Darul Hana Bridge</name><description>What to Do and See in Kuching
+Google Maps: https://maps.app.goo.gl/KWX9i21oXg7jNhx98
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>110.345951,1.561403,0</coordinates></Point></Placemark>
+<Placemark><name>Orchid Garden</name><description>What to Do and See in Kuching
+Google Maps: https://maps.app.goo.gl/gwrqSTk84JDfGPro7
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>110.34803,1.566294,0</coordinates></Point></Placemark>
+<Placemark><name>Borneo Cultures Museum</name><description>What to Do and See in Kuching
+Google Maps: https://maps.app.goo.gl/DcKWmS4bkwLCSzZ17
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>110.342361,1.555409,0</coordinates></Point></Placemark>
+<Placemark><name>Sarawak Cultural Village</name><description>Mount Santubong and Sarawak Cultural Village
+Google Maps: https://maps.app.goo.gl/NSFDj7mRYB54xoJc7
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>110.315987,1.749983,0</coordinates></Point></Placemark>
+<Placemark><name>Grand Margherita Hotel</name><description>Mount Santubong and Sarawak Cultural Village
+Google Maps: https://maps.app.goo.gl/23in7BiBVqFPYq169
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>110.352882,1.558078,0</coordinates></Point></Placemark>
+<Placemark><name>Gunung Gading National Park</name><description>Gunung Gading National Park
+Google Maps: https://maps.app.goo.gl/gcUqj2mXAZjFSNqaA
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>109.845833,1.690527,0</coordinates></Point></Placemark>
+<Placemark><name>The Grand Old Lady</name><description>What to Do and See in Miri
+Google Maps: https://maps.app.goo.gl/zN3K48LNqBKM5kNC8
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>113.994972,4.389311,0</coordinates></Point></Placemark>
+<Placemark><name>Petroleum Museum</name><description>What to Do and See in Miri
+Google Maps: https://maps.app.goo.gl/BxooGdkivqyuuXyk6
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>113.99498,4.389169,0</coordinates></Point></Placemark>
+<Placemark><name>City Hall</name><description>What to Do and See in Miri
+Google Maps: https://maps.app.goo.gl/aGZSewosadhbngiV7
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>113.973717,4.388039,0</coordinates></Point></Placemark>
+<Placemark><name>Lian Hua San San Ching Temple</name><description>What to Do and See in Miri
+Google Maps: https://maps.app.goo.gl/CByRszyhGpbBiPaQ8
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.002953,4.422839,0</coordinates></Point></Placemark>
+<Placemark><name>The Empire Brunei (hotel)</name><description>How to Reach Miri?
+Google Maps: https://maps.app.goo.gl/6SvmuxSSeoTCDnJK7
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>114.853447,4.968348,0</coordinates></Point></Placemark>
+<Placemark><name>Billionth Barrel Monument</name><description>How to Reach Miri?
+Google Maps: https://maps.app.goo.gl/jTRkKsHJ155RCwzJA
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.317177,4.616758,0</coordinates></Point></Placemark>
+<Placemark><name>Kota Kinabalu floating mosque</name><description>What to Do and See in Kota Kinabalu
+Google Maps: https://maps.app.goo.gl/3JjX3CPn8HbAbBfg9
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>116.108047,5.995562,0</coordinates></Point></Placemark>
+<Placemark><name>Kiansom Waterfall</name><description>What to Do and See in Kota Kinabalu
+Google Maps: https://maps.app.goo.gl/HBhYeBtxLCC5Tx4g8
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>116.206535,5.973671,0</coordinates></Point></Placemark>
+<Placemark><name>Mari Mari Cultural Village</name><description>What to Do and See in Kota Kinabalu
+Google Maps: https://maps.app.goo.gl/g5HdnVs3EDAqFejFA
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>116.203575,5.97382,0</coordinates></Point></Placemark>
+<Placemark><name>Swallow House Cafe</name><description>What to Do and See in Kota Kinabalu
+Google Maps: https://maps.app.goo.gl/mbwEoqJGAkrudLR77
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>116.219025,5.978249,0</coordinates></Point></Placemark>
+<Placemark><name>Jesselton Point ferry terminal</name><description>Tunku Abdul Rahman Marine Park
+Google Maps: https://maps.app.goo.gl/tB7v8vdYosN1bh9dA
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>116.079063,5.990203,0</coordinates></Point></Placemark>
+<Placemark><name>Scooter Rabbit rental</name><description>Tip of Borneo Loop
+Google Maps: https://maps.app.goo.gl/aqqJffKL4CBuZfYW9
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>116.076759,5.985958,0</coordinates></Point></Placemark>
+<Placemark><name>Kinabalu National Park</name><description>Kundasang and Ranau
+Google Maps: https://maps.app.goo.gl/TqSr4auxuq3SuwHJ9
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>116.542152,6.005654,0</coordinates></Point></Placemark>
+<Placemark><name>Poring Hot Spring</name><description>Kundasang and Ranau
+Google Maps: https://maps.app.goo.gl/yHvgAtLuxztMPXTJ8
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>116.703415,6.045747,0</coordinates></Point></Placemark>
+<Placemark><name>Poring Treetop Canopy Walkway</name><description>Kundasang and Ranau
+Google Maps: https://maps.app.goo.gl/at7YTsTiqSqF8auTA
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>116.699497,6.048676,0</coordinates></Point></Placemark>
+<Placemark><name>Sosodikon Hill Kundasang</name><description>Viewpoints
+Google Maps: https://maps.app.goo.gl/S52EqpqucSUKqSrD9
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>116.594009,6.000782,0</coordinates></Point></Placemark>
+<Placemark><name>Kokob Rafflesia Conservation Garden</name><description>Viewpoints
+Google Maps: https://maps.app.goo.gl/xY5vyTPU2JWCTriBA
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>116.704163,5.975391,0</coordinates></Point></Placemark>
+<Placemark><name>Kelambu Beach</name><description>Tip of Borneo (Kudat)
+Google Maps: https://maps.app.goo.gl/FBKodhRd6EL2S4FL6
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>116.723,6.987791,0</coordinates></Point></Placemark>
+<Placemark><name>Secret Place Cafe &amp; Camping</name><description>Tip of Borneo (Kudat)
+Google Maps: https://maps.app.goo.gl/gLwMikj4cufH8j6r9
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>116.730011,6.997217,0</coordinates></Point></Placemark>
+<Placemark><name>Tip of Borneo</name><description>Tip of Borneo (Kudat)
+Google Maps: https://maps.app.goo.gl/X87mdy4356qhxJss6
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>116.742477,7.036717,0</coordinates></Point></Placemark>
+<Placemark><name>Turtle Islands National Park</name><description>Sandakan
+Google Maps: https://maps.app.goo.gl/qznGvajYaKaucm9A7
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>118.082172,6.162739,0</coordinates></Point></Placemark>
+<Placemark><name>Sepilok Orangutan sanctuary</name><description>Sandakan
+Google Maps: https://maps.app.goo.gl/gqwjFE5rqRHZMrZHA
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>117.949257,5.865504,0</coordinates></Point></Placemark>
+<Placemark><name>Bornean Sun Bear Conservation Centre</name><description>Sandakan
+Google Maps: https://maps.app.goo.gl/XvXJpEeF1ajFTDMv9
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>117.949707,5.864738,0</coordinates></Point></Placemark>
+<Placemark><name>Rainforest Discovery Centre</name><description>Sandakan
+Google Maps: https://maps.app.goo.gl/iiwJTBeyUuJTVt4B6
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>117.944489,5.876195,0</coordinates></Point></Placemark>
+<Placemark><name>Mango Garden Restaurant</name><description>Sandakan
+Google Maps: https://maps.app.goo.gl/r5EyE6iqdjaUy4xf7
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>117.949944,5.875783,0</coordinates></Point></Placemark>
+<Placemark><name>White House Bistro</name><description>Sandakan
+Google Maps: https://maps.app.goo.gl/fbPKPRHeihHL74nNA
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>117.946671,5.87562,0</coordinates></Point></Placemark>
+<Placemark><name>Mabul Water Bungalows</name><description>Semporna
+Google Maps: https://maps.app.goo.gl/tYfU1KRvbGKjKFsu6
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>118.636635,4.246721,0</coordinates></Point></Placemark>
+<Placemark><name>Mabul Backpackers</name><description>Semporna
+Google Maps: https://maps.app.goo.gl/MNWaQmMjuW95MsAy7
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>118.631316,4.243242,0</coordinates></Point></Placemark>
+<Placemark><name>Bohey Dulang Island</name><description>Island hopping tour
+Google Maps: https://maps.app.goo.gl/Sa8TYeifCB9wQRV1A
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>118.786987,4.599308,0</coordinates></Point></Placemark>
+<Placemark><name>Mantabuan</name><description>Island hopping tour
+Google Maps: https://maps.app.goo.gl/1aV1TdVgyqSBMbdc7
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>118.793133,4.635146,0</coordinates></Point></Placemark>
+<Placemark><name>Mataking Island</name><description>Island hopping tour
+Google Maps: https://maps.app.goo.gl/VXr62Tk9FKyKeSWKA
+Guide: https://ilbackpacker.it/en/destinations-en/malaysia-travel-guide/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>118.94899,4.576288,0</coordinates></Point></Placemark>
+</Document>
+</kml>

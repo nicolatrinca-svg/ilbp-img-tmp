@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Messico – Il Backpacker</name>
+<description>I luoghi citati nella guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/
+Posizioni: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Zócalo (Città del Messico)</name><description>Cosa fare e vedere a Città del Messico
+Google Maps: https://maps.app.goo.gl/r4P8xgEKTE89FfJc7
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-99.133186,19.432637,0</coordinates></Point></Placemark>
+<Placemark><name>Museo Nacional de Antropología</name><description>Cosa fare e vedere a Città del Messico
+Google Maps: https://maps.app.goo.gl/h68gv9bDU9CzC1CZ8
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-99.186203,19.426039,0</coordinates></Point></Placemark>
+<Placemark><name>Museo Frida Kahlo</name><description>Cosa fare e vedere a Città del Messico
+Google Maps: https://maps.app.goo.gl/6kXMPidumjZZjPxg9
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-99.162422,19.355113,0</coordinates></Point></Placemark>
+<Placemark><name>Lagunilla</name><description>Cosa fare e vedere a Città del Messico
+Google Maps: https://maps.app.goo.gl/JTAcRhHjcNjvGaFBA
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-99.134827,19.444278,0</coordinates></Point></Placemark>
+<Placemark><name>Piramidi di Teotihuacan</name><description>Piramidi di Teotihuacan
+Google Maps: https://maps.app.goo.gl/VLfdaEubENRfsWSU9
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-98.846634,19.689438,0</coordinates></Point></Placemark>
+<Placemark><name>Terminal nord dei bus (Città del Messico)</name><description>Piramidi di Teotihuacan
+Google Maps: https://maps.app.goo.gl/RxeiDhbfUHcZcNmV8
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-99.139477,19.479326,0</coordinates></Point></Placemark>
+<Placemark><name>Zócalo di Puebla</name><description>Cosa fare e vedere a Puebla
+Google Maps: https://maps.app.goo.gl/wq7XKNnLzxXAF9nS9
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-98.19809,19.043683,0</coordinates></Point></Placemark>
+<Placemark><name>Zona Histórica de los Fuertes</name><description>Cosa fare e vedere a Puebla
+Google Maps: https://maps.app.goo.gl/v7g4Nwy6HLnRmUAy6
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-98.18346,19.056377,0</coordinates></Point></Placemark>
+<Placemark><name>Museo di Cholula</name><description>Cholula
+Google Maps: https://maps.app.goo.gl/8CMbYSNJKqGEkNM76
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-98.300056,19.058712,0</coordinates></Point></Placemark>
+<Placemark><name>Puebla: bus per Cholula</name><description>Cholula
+Google Maps: https://goo.gl/maps/6ZPZCVnGTbB2
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-98.205887,19.051279,0</coordinates></Point></Placemark>
+<Placemark><name>Cuexcomate</name><description>Cuexcomate
+Google Maps: https://maps.app.goo.gl/Yxnt7RjWZa8nEEB77
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-98.235054,19.070644,0</coordinates></Point></Placemark>
+<Placemark><name>Terminal TAPO (Città del Messico)</name><description>Come raggiungere Puebla?
+Google Maps: https://maps.app.goo.gl/wZJyCwewpwWFrK2y9
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-99.112282,19.430083,0</coordinates></Point></Placemark>
+<Placemark><name>Zócalo di Oaxaca</name><description>Cosa fare e vedere a Oaxaca
+Google Maps: https://maps.app.goo.gl/meUo4VbRUj3nQk7N7
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-96.725338,17.060596,0</coordinates></Point></Placemark>
+<Placemark><name>Mercado Benito Juarez</name><description>Cosa fare e vedere a Oaxaca
+Google Maps: https://maps.app.goo.gl/YGS68QDEFhnrzndJA
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-96.7267,17.059043,0</coordinates></Point></Placemark>
+<Placemark><name>Ex Convento de Santo Domingo</name><description>Cosa fare e vedere a Oaxaca
+Google Maps: https://maps.app.goo.gl/ALf9yvM25ujhJLBS6
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-96.723244,17.065743,0</coordinates></Point></Placemark>
+<Placemark><name>Monte Albán</name><description>Monte Alban
+Google Maps: https://maps.app.goo.gl/Ns3xgVqyjBdz99NMA
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-96.765869,17.04659,0</coordinates></Point></Placemark>
+<Placemark><name>Hotel Riviera de Angel</name><description>Monte Alban
+Google Maps: https://maps.app.goo.gl/4WiXTfqcaUGSgAeQA
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>-96.729919,17.058169,0</coordinates></Point></Placemark>
+<Placemark><name>Stadio di baseball: bus per Hierve el Agua</name><description>Hierve el Agua
+Google Maps: https://goo.gl/maps/qVLZQUCgLr82
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-96.712917,17.069616,0</coordinates></Point></Placemark>
+<Placemark><name>Iglesia de Guadalupe</name><description>Cosa fare e vedere a San Cristóbal de las Casas
+Google Maps: https://goo.gl/maps/iS96bNRrLV82
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-92.625648,16.738166,0</coordinates></Point></Placemark>
+<Placemark><name>Iglesia de San Juan Chamula</name><description>San Juan Chamula
+Google Maps: https://maps.app.goo.gl/uga84a4pTrCaXbJr7
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-92.689598,16.788014,0</coordinates></Point></Placemark>
+<Placemark><name>El Chiflon</name><description>El Chiflón
+Google Maps: https://maps.app.goo.gl/Y13feJWhqfryMn988
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-92.27335,16.189431,0</coordinates></Point></Placemark>
+<Placemark><name>Terminal di Comitán</name><description>El Chiflón
+Google Maps: https://maps.app.goo.gl/4UqfHWy7L96uFRsH9
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-92.139099,16.24388,0</coordinates></Point></Placemark>
+<Placemark><name>Yaxchilán</name><description>Agua Azul
+Google Maps: https://maps.app.goo.gl/p4KNeddpLtyyWWNP8
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-90.965702,16.898779,0</coordinates></Point></Placemark>
+<Placemark><name>Punta Sam: traghetto</name><description>Come raggiungere Isla Mujeres?
+Google Maps: https://maps.app.goo.gl/2jYXh5FQ9bYXJFCd6
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-86.801144,21.233671,0</coordinates></Point></Placemark>
+<Placemark><name>Colectivos per Playa del Carmen</name><description>Come raggiungere Playa del Carmen?
+Google Maps: https://maps.app.goo.gl/dQENGnVn8NU49XbD6
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-86.826839,21.164624,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Dos Aguas</name><description>Cosa fare e vedere a Tulum
+Google Maps: https://goo.gl/maps/tLcymnwEaW82
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-87.463116,20.210017,0</coordinates></Point></Placemark>
+<Placemark><name>Antojitos</name><description>Cosa fare e vedere a Tulum
+Google Maps: https://goo.gl/maps/WWrxddHNWVK2
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>-87.466888,20.209887,0</coordinates></Point></Placemark>
+<Placemark><name>Playa Akumal</name><description>Akumal
+Google Maps: https://maps.app.goo.gl/Hw15Uf59U6WqRGFf6
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-87.313885,20.396206,0</coordinates></Point></Placemark>
+<Placemark><name>Dos Ojos</name><description>I cenotes
+Google Maps: https://maps.app.goo.gl/XkVakZtSwYQdVcob6
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-87.391396,20.324439,0</coordinates></Point></Placemark>
+<Placemark><name>Cenote Calavera</name><description>I cenotes
+Google Maps: https://maps.app.goo.gl/UbzbgKCwWUX8XQUS9
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-87.456703,20.228429,0</coordinates></Point></Placemark>
+<Placemark><name>Gran Cenote</name><description>I cenotes
+Google Maps: https://maps.app.goo.gl/5eQNzuvPCRgHhDB17
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-87.464111,20.246557,0</coordinates></Point></Placemark>
+<Placemark><name>Cenote Hacienda Oxmán</name><description>Cenote a Hacienda San Lorenzo Oxman
+Google Maps: https://maps.app.goo.gl/BzxH2ZnPU6D39FqP7
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-88.229904,20.667952,0</coordinates></Point></Placemark>
+<Placemark><name>Cenote Zaci</name><description>Cenote a Hacienda San Lorenzo Oxman
+Google Maps: https://maps.app.goo.gl/hpSXcaK7Vv9ZkXFp6
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-88.197369,20.691675,0</coordinates></Point></Placemark>
+<Placemark><name>Terminal di Valladolid</name><description>Come raggiungere Valladolid?
+Google Maps: https://maps.app.goo.gl/JWogM5XrpdHWaRzg6
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-88.204777,20.690893,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza Grande (Mérida)</name><description>Merida
+Google Maps: https://maps.app.goo.gl/QCdzoRvcgQb4qXm76
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-89.623745,20.967077,0</coordinates></Point></Placemark>
+<Placemark><name>Palacio del Gobierno</name><description>Merida
+Google Maps: https://maps.app.goo.gl/cnQQYMnes1mwF6bi9
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-89.623146,20.967697,0</coordinates></Point></Placemark>
+<Placemark><name>Terminal di Mérida</name><description>Come raggiungere Merida?
+Google Maps: https://maps.app.goo.gl/f7RQpQj3z4PWbUxx5
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-89.630016,20.962578,0</coordinates></Point></Placemark>
+<Placemark><name>Forte di San Felipe (Bacalar)</name><description>Cosa fare e vedere a Bacalar
+Google Maps: https://maps.app.goo.gl/dgSeuC1H8LoAVaeh9
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-88.388611,18.677037,0</coordinates></Point></Placemark>
+<Placemark><name>Bacalar: molo municipale</name><description>Cosa fare e vedere a Bacalar
+Google Maps: https://goo.gl/maps/eEHiYMh1vQx
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-88.387472,18.678612,0</coordinates></Point></Placemark>
+<Placemark><name>Intersezione dove scendere (Palenque–Flores)</name><description>Palenque -&gt; Flores
+Google Maps: https://goo.gl/maps/w7RhARdaKCR2
+Guida: https://ilbackpacker.it/destinzioni/messico/viaggio-messico/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-91.007854,16.76168,0</coordinates></Point></Placemark>
+</Document>
+</kml>

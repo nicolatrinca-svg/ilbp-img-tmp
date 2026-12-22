@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Fuerteventura – Il Backpacker</name>
+<description>The places mentioned in the guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/
+Positions: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Playa de Corralejo Viejo</name><description>What to do and see in Corralejo
+Google Maps: https://goo.gl/maps/fNKAaw9qUbSRUnHFA
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.867737,28.735786,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de los Veriliotos</name><description>What to do and see in Corralejo
+Google Maps: https://goo.gl/maps/ynTR39WUPCkgvJ7o6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.866419,28.733429,0</coordinates></Point></Placemark>
+<Placemark><name>Playa del Pozo</name><description>What to do and see in Corralejo
+Google Maps: https://goo.gl/maps/eq84mc9kALoonjhH7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.844081,28.724405,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de los Matos</name><description>What to do and see in Corralejo
+Google Maps: https://goo.gl/maps/g4kdAbVygR5s3n9W7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.83467,28.694668,0</coordinates></Point></Placemark>
+<Placemark><name>Playa El Majanicho</name><description>What to do and see in Corralejo
+Google Maps: https://goo.gl/maps/QEiQNim9dXVzr8h48
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.937324,28.739078,0</coordinates></Point></Placemark>
+<Placemark><name>Tostón Lighthouse</name><description>What to do and see in Corralejo
+Google Maps: https://goo.gl/maps/mhTcz6nU5Nvy69zq9
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-14.013861,28.715261,0</coordinates></Point></Placemark>
+<Placemark><name>El Puertito</name><description>What to do and see in Corralejo
+Google Maps: https://goo.gl/maps/iAGtZXKub28pi6RC6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-13.818345,28.738047,0</coordinates></Point></Placemark>
+<Placemark><name>Punta Martiño Lighthouse</name><description>What to do and see in Corralejo
+Google Maps: https://goo.gl/maps/bJDmN83BjTfJ9tnB6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-13.815004,28.764879,0</coordinates></Point></Placemark>
+<Placemark><name>Montaña la Caldera</name><description>What to do and see in Corralejo
+Google Maps: https://goo.gl/maps/bPog3ry9wQCGpEqL7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.830333,28.75172,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de la Concha</name><description>What to do and see in Corralejo
+Google Maps: https://goo.gl/maps/22LGaxf7n7pQXVzp6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.826941,28.741962,0</coordinates></Point></Placemark>
+<Placemark><name>Torre del Tostón</name><description>El Cotillo
+Google Maps: https://goo.gl/maps/FaR9thCcAP29C7YH6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-14.010448,28.680014,0</coordinates></Point></Placemark>
+<Placemark><name>Playa del Muellito</name><description>El Cotillo
+Google Maps: https://goo.gl/maps/wPuPdHrRmgaYtr5e7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-14.011268,28.683611,0</coordinates></Point></Placemark>
+<Placemark><name>Playa La Concha</name><description>El Cotillo
+Google Maps: https://goo.gl/maps/TNdwcQyvghtPLX4bA
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-14.016293,28.693879,0</coordinates></Point></Placemark>
+<Placemark><name>Playa del Castillo</name><description>El Cotillo
+Google Maps: https://goo.gl/maps/xvdoD5KTUH46wjPEA
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-14.00796,28.674429,0</coordinates></Point></Placemark>
+<Placemark><name>Playa del Valle</name><description>Aguas Verdes
+Google Maps: https://goo.gl/maps/Y93fdHCZPUpk4vaj9
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-14.094558,28.485228,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador Corrales de Guize</name><description>Betancuria
+Google Maps: https://goo.gl/maps/SLbRPExkvDChndLZA
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-14.05618,28.440845,0</coordinates></Point></Placemark>
+<Placemark><name>Betancuria: parking</name><description>Betancuria
+Google Maps: https://goo.gl/maps/odoW8LqW4hDNMBzr9
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-14.057685,28.423214,0</coordinates></Point></Placemark>
+<Placemark><name>Iglesia de Santa Maria</name><description>Betancuria
+Google Maps: https://goo.gl/maps/NcLETa4rhkn8q89i7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-14.05725,28.424942,0</coordinates></Point></Placemark>
+<Placemark><name>Iglesia de Nuestra Señora de Regla</name><description>Pájara
+Google Maps: https://goo.gl/maps/NN1FLJG9eT28uhQY8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-14.107329,28.35086,0</coordinates></Point></Placemark>
+<Placemark><name>Faro de La Entallada</name><description>Gran Tarajal
+Google Maps: https://goo.gl/maps/WTUZYMJDGuvxvYGa9
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-13.948535,28.230286,0</coordinates></Point></Placemark>
+<Placemark><name>Oasis Wildlife Fuerteventura</name><description>Costa Calma and Laguna de Sotavento
+Google Maps: https://goo.gl/maps/9Lj8WVJZh8fXiNpq6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-14.157315,28.187378,0</coordinates></Point></Placemark>
+<Placemark><name>Risco del Paso</name><description>Costa Calma and Laguna de Sotavento
+Google Maps: https://goo.gl/maps/4NSjydBohS2BwFnj8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-14.263817,28.110779,0</coordinates></Point></Placemark>
+<Placemark><name>Playa del Matorral</name><description>Morro Jable
+Google Maps: https://goo.gl/maps/frmBpm5uUKivUDpw8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-14.335186,28.044613,0</coordinates></Point></Placemark>
+<Placemark><name>Pico de la Zarza</name><description>Cofete
+Google Maps: https://goo.gl/maps/zGA5EqwLo8K1eiSCA
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-14.355539,28.101839,0</coordinates></Point></Placemark>
+<Placemark><name>Punta Pesebre Lighthouse</name><description>Faro de Jandía
+Google Maps: https://goo.gl/maps/Vw7sqdGNejr8nFGn7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-14.490862,28.109692,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de los Ojos</name><description>Faro de Jandía
+Google Maps: https://goo.gl/maps/nyitrAo6bAHhoGrF7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-14.492642,28.083789,0</coordinates></Point></Placemark>
+<Placemark><name>Playa del Castillo</name><description>Caleta de Fuste
+Google Maps: https://goo.gl/maps/iKwoTamrmryFkjTg6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.857896,28.39415,0</coordinates></Point></Placemark>
+<Placemark><name>Playa Blanca</name><description>Puerto del Rosario
+Google Maps: https://goo.gl/maps/YW57CneemqdP1Mzz8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.867092,28.476681,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de los Pozos (Playa Chica)</name><description>Puerto del Rosario
+Google Maps: https://goo.gl/maps/TD8wiHtSc5jeVsHu5
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-fuerteventura/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.862503,28.494026,0</coordinates></Point></Placemark>
+</Document>
+</kml>

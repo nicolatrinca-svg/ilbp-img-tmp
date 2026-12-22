@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Gran Canaria – Il Backpacker</name>
+<description>I luoghi citati nella guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/
+Posizioni: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Catedral de Santa Ana</name><description>Las Palmas
+Google Maps: https://goo.gl/maps/NQtq2UJdXfm1K2iZ8
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-15.414863,28.100346,0</coordinates></Point></Placemark>
+<Placemark><name>Museo Canario</name><description>Las Palmas
+Google Maps: https://goo.gl/maps/sZ1VS2JdXA7ENa9dA
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-15.415223,28.099844,0</coordinates></Point></Placemark>
+<Placemark><name>Playa Las Canteras</name><description>Las Palmas
+Google Maps: https://goo.gl/maps/V2Q8NdCP8bZd3VxY9
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.433921,28.142202,0</coordinates></Point></Placemark>
+<Placemark><name>Playa El Confital</name><description>Las Palmas
+Google Maps: https://goo.gl/maps/fJJqpjCdkrro7mhe7
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.43598,28.159486,0</coordinates></Point></Placemark>
+<Placemark><name>Jardín Botánico Canario Viera y Clavijo</name><description>Las Palmas
+Google Maps: https://goo.gl/maps/KCsT3JubShdzJuad7
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.462221,28.064274,0</coordinates></Point></Placemark>
+<Placemark><name>Acquario Poema del Mar</name><description>Las Palmas
+Google Maps: https://goo.gl/maps/JY1tAt9Hkq9EvHJCA
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-15.428211,28.144648,0</coordinates></Point></Placemark>
+<Placemark><name>Pico de Bandama</name><description>Caldera de Bandama
+Google Maps: https://goo.gl/maps/FFN51Way9d756Vdg7
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.45785,28.037516,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza de San Juan</name><description>Arucas
+Google Maps: https://goo.gl/maps/Tunf2j9orX8g1w5y8
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-15.52286,28.119021,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza de la Constitución</name><description>Arucas
+Google Maps: https://goo.gl/maps/tA2qPtQXhuGGyBrx9
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-15.524779,28.11906,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Municipal</name><description>Arucas
+Google Maps: https://goo.gl/maps/YMJ1NVRfaDtUyN6ZA
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-15.526277,28.119389,0</coordinates></Point></Placemark>
+<Placemark><name>Parque de Las Flores</name><description>Arucas
+Google Maps: https://goo.gl/maps/bZQ9KAAG2uz4mC1X6
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.525149,28.119658,0</coordinates></Point></Placemark>
+<Placemark><name>Jardín de la Marquesa</name><description>Arucas
+Google Maps: https://goo.gl/maps/Z8o9Y58Np4bpYUei6
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.528569,28.123865,0</coordinates></Point></Placemark>
+<Placemark><name>Distilleria Arehucas</name><description>Arucas
+Google Maps: https://goo.gl/maps/6us8mKYSSaTdtiLF6
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-15.529466,28.119795,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador de Arucas</name><description>Arucas
+Google Maps: https://goo.gl/maps/wALuchPbXJp6ofsh6
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.523217,28.125408,0</coordinates></Point></Placemark>
+<Placemark><name>Basílica de Nuestra Señora del Pino</name><description>Teror
+Google Maps: https://goo.gl/maps/U1Jfp9qxXLuUK2o6A
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-15.547846,28.059353,0</coordinates></Point></Placemark>
+<Placemark><name>El Paseo de Canarias</name><description>Firgas
+Google Maps: https://goo.gl/maps/zN2FNeXac3gmm1Do8
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-15.563127,28.107088,0</coordinates></Point></Placemark>
+<Placemark><name>Iglesia de San Roque</name><description>Firgas
+Google Maps: https://goo.gl/maps/B4tQ29wQrLgBuA4KA
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-15.563057,28.107649,0</coordinates></Point></Placemark>
+<Placemark><name>Calle Capitan Quesada</name><description>Gáldar
+Google Maps: https://goo.gl/maps/ibn4kEbey39pJTUT6
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-15.654075,28.145422,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza de Santiago</name><description>Gáldar
+Google Maps: https://goo.gl/maps/Fn6kGiPU4Qz7CFwD6
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-15.655445,28.145001,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de Sardina del Norte</name><description>Sardina del Norte
+Google Maps: https://goo.gl/maps/MV9iYxYmjeRHh8M69
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.696272,28.151682,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de las Nieves</name><description>Agaete
+Google Maps: https://goo.gl/maps/AXvLNdvvWV8T2zTE6
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.709663,28.100568,0</coordinates></Point></Placemark>
+<Placemark><name>Piscine naturali di Agaete</name><description>Agaete
+Google Maps: https://goo.gl/maps/F8G7VKvF7nrRa1e17
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.710863,28.106419,0</coordinates></Point></Placemark>
+<Placemark><name>Playa Guayedra</name><description>Agaete
+Google Maps: https://goo.gl/maps/4N8BeVJS1N9Jk9BE7
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.70897,28.08735,0</coordinates></Point></Placemark>
+<Placemark><name>Iglesia Matriz de Nuestra Señora de la Concepción</name><description>Agaete
+Google Maps: https://goo.gl/maps/op1v9gmXz1Gq8z9h6
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-15.700746,28.100126,0</coordinates></Point></Placemark>
+<Placemark><name>Montaña Blanca</name><description>Parque natural de Tamadaba
+Google Maps: https://goo.gl/maps/FFZSLYmFXXbkTRDt5
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.766428,28.028368,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador del Balcón</name><description>Parque natural de Tamadaba
+Google Maps: https://goo.gl/maps/hyN5GFURyY4Z7oVw7
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.785255,28.019415,0</coordinates></Point></Placemark>
+<Placemark><name>Charco Azul</name><description>Charco Azul
+Google Maps: https://goo.gl/maps/V1azeuPo6zFfT8x19
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.721679,28.040033,0</coordinates></Point></Placemark>
+<Placemark><name>El Risco</name><description>Charco Azul
+Google Maps: https://goo.gl/maps/hzNsZ6ba9UEiX1uU8
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-15.726384,28.046749,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador Llanos de La Mimbre</name><description>Roque Faneque
+Google Maps: https://goo.gl/maps/SXdkhv5gxhGeA5Fn7
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.696639,28.060955,0</coordinates></Point></Placemark>
+<Placemark><name>Maspalomas: camel safari</name><description>Maspalomas
+Google Maps: https://goo.gl/maps/GL4JUzsiL1QLoHVcA
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-15.595918,27.742941,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de Maspalomas</name><description>Maspalomas
+Google Maps: https://goo.gl/maps/h2hDpYQgvSj1kv1q9
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.593977,27.736017,0</coordinates></Point></Placemark>
+<Placemark><name>Playa del Inglés</name><description>Maspalomas
+Google Maps: https://goo.gl/maps/1dM71ks6dzAQyAry8
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.567416,27.755781,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de Amadores</name><description>Spiagge lungo la costa sud
+Google Maps: https://goo.gl/maps/svY1DFoV4TRqspnU7
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.724996,27.789881,0</coordinates></Point></Placemark>
+<Placemark><name>Playa Anfi del Mar</name><description>Spiagge lungo la costa sud
+Google Maps: https://goo.gl/maps/45DgxVTHHKhofksA9
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.695846,27.772685,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de Mogán</name><description>Spiagge lungo la costa sud
+Google Maps: https://goo.gl/maps/chdurB5ifVtH9f94A
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.768199,27.818075,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de Puerto Rico</name><description>Spiagge lungo la costa sud
+Google Maps: https://goo.gl/maps/x17v1T9RLMiyRE9f7
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.712489,27.782188,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de Pasito Blanco</name><description>Spiagge lungo la costa sud
+Google Maps: https://goo.gl/maps/NfHqNhKJKzcRbubA7
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.621397,27.748983,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de Patalavaca</name><description>Spiagge lungo la costa sud
+Google Maps: https://goo.gl/maps/yQXEh5bLTiiSupVT8
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.688693,27.770151,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de San Agustín</name><description>Spiagge lungo la costa sud
+Google Maps: https://goo.gl/maps/8X9rhmicV6JwoiFB9
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.541284,27.768909,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de Tufia</name><description>Spiagge lungo la costa sud
+Google Maps: https://goo.gl/maps/Pur6fXTv6Mqmzrcj9
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.379911,27.962488,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de Güigüí</name><description>Spiagge lungo la costa sud
+Google Maps: https://goo.gl/maps/U1Z59cBk9CqFbBoi7
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.827921,27.948608,0</coordinates></Point></Placemark>
+<Placemark><name>Piscina comunale di Tejeda</name><description>Tejeda
+Google Maps: https://goo.gl/maps/nqapCbKqYjvHDhLs7
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.61567,27.99626,0</coordinates></Point></Placemark>
+<Placemark><name>Tejeda: parcheggio</name><description>Tejeda
+Google Maps: https://goo.gl/maps/JaYzb9ukCoUCq15Z8
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-15.614998,27.995293,0</coordinates></Point></Placemark>
+<Placemark><name>Roque Nublo: inizio del sentiero</name><description>Roque Nublo
+Google Maps: https://goo.gl/maps/GBjQzEgBavX6pHxg9
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-15.601692,27.96578,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador de Degollada Becerra</name><description>Roque Nublo
+Google Maps: https://goo.gl/maps/988XWc9QdtVtKmEg6
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.593176,27.98885,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de Aguadulce</name><description>Viaggio a Gran Canaria: costi
+Google Maps: https://goo.gl/maps/Pm2RmkZ3z95xNkpLA
+Guida: https://ilbackpacker.it/destinzioni/spagna/viaggio-gran-canaria/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-15.381779,27.963767,0</coordinates></Point></Placemark>
+</Document>
+</kml>

@@ -1,0 +1,678 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Australia – Il Backpacker</name>
+<description>I luoghi citati nella guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/
+Posizioni: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Flinders Street Station</name><description>Cosa fare e vedere a Melbourne
+Google Maps: https://maps.app.goo.gl/HcHNtGPGP3kJedP6A
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>144.966484,-37.818415,0</coordinates></Point></Placemark>
+<Placemark><name>St. Paul’s Cathedral</name><description>Cosa fare e vedere a Melbourne
+Google Maps: https://maps.app.goo.gl/1V9ePxe87CvgSBtZ8
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>144.967674,-37.817019,0</coordinates></Point></Placemark>
+<Placemark><name>Federation Square</name><description>Cosa fare e vedere a Melbourne
+Google Maps: https://maps.app.goo.gl/AE9Pdgq6nF5ZKnUp7
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>144.969315,-37.817764,0</coordinates></Point></Placemark>
+<Placemark><name>National Gallery of Victoria</name><description>Cosa fare e vedere a Melbourne
+Google Maps: https://goo.gl/maps/UVSLPkkpJZ12
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>144.96891,-37.822685,0</coordinates></Point></Placemark>
+<Placemark><name>Shrine of Remembrance</name><description>Cosa fare e vedere a Melbourne
+Google Maps: https://goo.gl/maps/erZbwRhgDGn
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>144.973381,-37.830557,0</coordinates></Point></Placemark>
+<Placemark><name>Woolamai Beach</name><description>Phillip Island
+Google Maps: https://maps.app.goo.gl/3XkZwqPzu6NYtNyT9
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>145.339882,-38.544449,0</coordinates></Point></Placemark>
+<Placemark><name>Cape Woolamai: The Pinnacles</name><description>Phillip Island
+Google Maps: https://goo.gl/maps/YTMxH2UHtjR2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>145.342087,-38.55896,0</coordinates></Point></Placemark>
+<Placemark><name>Koala Conservation Reserve</name><description>Phillip Island
+Google Maps: https://maps.app.goo.gl/PG5P4LQStGdBSGG7A
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>145.262421,-38.484823,0</coordinates></Point></Placemark>
+<Placemark><name>Nobbies Antarctic Centre</name><description>Phillip Island
+Google Maps: https://maps.app.goo.gl/1dTCBvqnV5j4YwrT9
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>145.118004,-38.517403,0</coordinates></Point></Placemark>
+<Placemark><name>London Bridge</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/b3hA5K1yLSE2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>142.931847,-38.622477,0</coordinates></Point></Placemark>
+<Placemark><name>Bay of Islands Coastal Park</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/uVd5HLVZJWx
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>142.825737,-38.585125,0</coordinates></Point></Placemark>
+<Placemark><name>The Grotto</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/4H8XNcSqiPB2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>142.914467,-38.618376,0</coordinates></Point></Placemark>
+<Placemark><name>Loch Ard Gorge</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/4ZDhjUiMT392
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>143.07061,-38.646427,0</coordinates></Point></Placemark>
+<Placemark><name>Tom and Eva Lookout</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/WZPik4Gvco92
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>143.072624,-38.647928,0</coordinates></Point></Placemark>
+<Placemark><name>The Razorback</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/5wWaBxX7oCz
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>143.072632,-38.649864,0</coordinates></Point></Placemark>
+<Placemark><name>Dodici Apostoli</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/MyGwBcEf8ky
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>143.105095,-38.662151,0</coordinates></Point></Placemark>
+<Placemark><name>Gibson Steps</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/JgZJS9umULv
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>143.112099,-38.668627,0</coordinates></Point></Placemark>
+<Placemark><name>Teddy’s lookout</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/AFWdLRXf2KF2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>143.978958,-38.554241,0</coordinates></Point></Placemark>
+<Placemark><name>Split Point lighthouse</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/Um1z2KQpj2E2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>144.104378,-38.467804,0</coordinates></Point></Placemark>
+<Placemark><name>Boroka Lookout</name><description>Grampians National Park
+Google Maps: https://goo.gl/maps/ZAQSnkyJBSo
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>142.502632,-37.122786,0</coordinates></Point></Placemark>
+<Placemark><name>Reed Lookout</name><description>Grampians National Park
+Google Maps: https://goo.gl/maps/SgKFVXS99ts
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>142.44796,-37.147982,0</coordinates></Point></Placemark>
+<Placemark><name>The Balconies</name><description>Grampians National Park
+Google Maps: https://goo.gl/maps/BRwe17LzsjK2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>142.458778,-37.149538,0</coordinates></Point></Placemark>
+<Placemark><name>MacKenzie falls</name><description>Grampians National Park
+Google Maps: https://goo.gl/maps/xDjCR7LzYoT2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>142.409172,-37.11096,0</coordinates></Point></Placemark>
+<Placemark><name>The Pinnacle Lookout</name><description>Grampians National Park
+Google Maps: https://goo.gl/maps/DmpdgsWpgot
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>142.515297,-37.160122,0</coordinates></Point></Placemark>
+<Placemark><name>Wonderland Grand Canyon</name><description>Grampians National Park
+Google Maps: https://goo.gl/maps/GaZcMkHBsJq
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>142.502777,-37.150526,0</coordinates></Point></Placemark>
+<Placemark><name>Darling Harbour</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/dJgxbfS4fbD2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>151.200539,-33.875204,0</coordinates></Point></Placemark>
+<Placemark><name>Giardino cinese</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/o2V9Adr8fqM2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>151.202614,-33.876484,0</coordinates></Point></Placemark>
+<Placemark><name>Acquario di Sydney</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/UQ9JYrT4CyL2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>151.202156,-33.86945,0</coordinates></Point></Placemark>
+<Placemark><name>Zoo di Sydney (WILD LIFE)</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/j5dLsrkgP5D2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>151.20192,-33.869301,0</coordinates></Point></Placemark>
+<Placemark><name>Hyde Park</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/Dc8w69j7z5x
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>151.21125,-33.873343,0</coordinates></Point></Placemark>
+<Placemark><name>St. Mary’s Cathedral</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/UPBdt3f4gLD2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>151.213333,-33.871191,0</coordinates></Point></Placemark>
+<Placemark><name>Opera House</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/bwd1GQZ93XC2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>151.214973,-33.857195,0</coordinates></Point></Placemark>
+<Placemark><name>Pylon Lookout</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/TthmFS5aiAG2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>151.20948,-33.854647,0</coordinates></Point></Placemark>
+<Placemark><name>Circular Quay</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/ssXQqepsq9k
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>151.210716,-33.861361,0</coordinates></Point></Placemark>
+<Placemark><name>Spiaggia di Manly</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/LcvBu9aha5n
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>151.287651,-33.793139,0</coordinates></Point></Placemark>
+<Placemark><name>North Head Sanctuary</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/47P2F4RMcAz
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>151.296036,-33.817659,0</coordinates></Point></Placemark>
+<Placemark><name>Bondi Beach</name><description>Giorno 2
+Google Maps: https://maps.app.goo.gl/8q7NQFtKoVLRg5Az9
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>151.276535,-33.890728,0</coordinates></Point></Placemark>
+<Placemark><name>Bondi to Bronte Walk: inizio</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/zXo8dAC4tB32
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>151.274666,-33.895967,0</coordinates></Point></Placemark>
+<Placemark><name>Coogee Beach: fine della camminata</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/SA4VNVq1wNA2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>151.258568,-33.92083,0</coordinates></Point></Placemark>
+<Placemark><name>Wolli Creek Station</name><description>Come spostarsi a Sydney?
+Google Maps: https://goo.gl/maps/Rfx488GcHPL2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>151.153984,-33.928522,0</coordinates></Point></Placemark>
+<Placemark><name>Mascot Station</name><description>Come spostarsi a Sydney?
+Google Maps: https://goo.gl/maps/vD5JSUmK6Xm
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>151.187256,-33.923193,0</coordinates></Point></Placemark>
+<Placemark><name>Echo Point</name><description>Blue Mountains
+Google Maps: https://goo.gl/maps/SR58o8QyGiv
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>150.311569,-33.731096,0</coordinates></Point></Placemark>
+<Placemark><name>Gordon Falls</name><description>Blue Mountains
+Google Maps: https://goo.gl/maps/iVii6f1XPJL2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>150.332497,-33.726591,0</coordinates></Point></Placemark>
+<Placemark><name>Govett’s Leap</name><description>Blue Mountains
+Google Maps: https://goo.gl/maps/rhLMgrowKwD2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>150.311516,-33.627935,0</coordinates></Point></Placemark>
+<Placemark><name>Hyams Beach</name><description>Jervis Bay
+Google Maps: https://maps.app.goo.gl/sQU7qoT4bJQKkGVt7
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>150.698624,-35.113325,0</coordinates></Point></Placemark>
+<Placemark><name>Faro di Byron Bay</name><description>Byron Bay
+Google Maps: https://maps.app.goo.gl/17YsVkyQ4LMANzQD9
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>153.636253,-28.638508,0</coordinates></Point></Placemark>
+<Placemark><name>Punto più a est dell’Australia</name><description>Byron Bay
+Google Maps: https://www.google.com/maps/place/Most+Easterly+Point+of+the+Australian+Mainland/@-28.6403297,153.6302151,16z/data=!4m5!3m4!1s0x6b9063d73bf41779:0xada4837384079892!8m2!3d-28.6360615!4d153.6386825?shorturl=1
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>153.638214,-28.636175,0</coordinates></Point></Placemark>
+<Placemark><name>Mount Warning National Park</name><description>Byron Bay
+Google Maps: https://goo.gl/maps/sa2zxwuowMw
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>153.281868,-28.399307,0</coordinates></Point></Placemark>
+<Placemark><name>Minyon Falls</name><description>Byron Bay
+Google Maps: https://goo.gl/maps/FjSDWP83saB2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>153.390205,-28.612627,0</coordinates></Point></Placemark>
+<Placemark><name>Protester Falls</name><description>Byron Bay
+Google Maps: https://goo.gl/maps/q1jcscWa4Vq
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>153.31041,-28.570068,0</coordinates></Point></Placemark>
+<Placemark><name>Museum of Brisbane</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/9Dn2uHb77NR2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>153.023506,-27.468964,0</coordinates></Point></Placemark>
+<Placemark><name>Giardino botanico di Brisbane</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/uPpMmXrSaF82
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>153.02964,-27.475938,0</coordinates></Point></Placemark>
+<Placemark><name>Goodwill Bridge</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/s5qj1W1kjuH2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>153.027016,-27.480484,0</coordinates></Point></Placemark>
+<Placemark><name>Gallery of Modern Art (Brisbane)</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/t67ej4qNi9G2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>153.017143,-27.470665,0</coordinates></Point></Placemark>
+<Placemark><name>Museo del Queensland</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/bXkwwxZdAwN2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>153.018135,-27.473042,0</coordinates></Point></Placemark>
+<Placemark><name>South Bank Parklands</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/VLQqhxUCeB82
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>153.023064,-27.477563,0</coordinates></Point></Placemark>
+<Placemark><name>Fortitude Valley: stazione</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/wudgZZXqX9T2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>153.033943,-27.455894,0</coordinates></Point></Placemark>
+<Placemark><name>New Farm</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/3NXzRGzdpU42
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>153.046806,-27.467482,0</coordinates></Point></Placemark>
+<Placemark><name>Mercato di New Farm</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/Xi4MKq4Aq1T2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>153.054077,-27.467844,0</coordinates></Point></Placemark>
+<Placemark><name>New Farm: traghetto</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/Q73gzce31mQ2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>153.052597,-27.471727,0</coordinates></Point></Placemark>
+<Placemark><name>Mount Coot-tha</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/p79FbM5xKa52
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>152.95919,-27.484861,0</coordinates></Point></Placemark>
+<Placemark><name>Lago McKenzie</name><description>Alcune info per il tour fai da te a K’gari (Fraser Island)
+Google Maps: https://goo.gl/maps/6foi1HP1bpk
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>153.057442,-25.445217,0</coordinates></Point></Placemark>
+<Placemark><name>Relitto Maheno</name><description>Alcune info per il tour fai da te a K’gari (Fraser Island)
+Google Maps: https://goo.gl/maps/JucGFnttPEo
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>153.238327,-25.266907,0</coordinates></Point></Placemark>
+<Placemark><name>Champagne pools</name><description>Alcune info per il tour fai da te a K’gari (Fraser Island)
+Google Maps: https://goo.gl/maps/XkFtUXc8sM92
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>153.351845,-24.989138,0</coordinates></Point></Placemark>
+<Placemark><name>Carlo Sandblow</name><description>Alcune info per il tour fai da te a K’gari (Fraser Island)
+Google Maps: https://goo.gl/maps/cX72MfpCewr
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>153.09922,-25.915186,0</coordinates></Point></Placemark>
+<Placemark><name>Wave Lookout</name><description>Agnes Water/ 1770
+Google Maps: https://goo.gl/maps/LZbqjpurthG2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>151.886337,-24.151314,0</coordinates></Point></Placemark>
+<Placemark><name>Dreamtime Cultural Centre</name><description>Agnes Water/ 1770
+Google Maps: https://goo.gl/maps/nht9eaBRUDp
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>150.51461,-23.316059,0</coordinates></Point></Placemark>
+<Placemark><name>Laguna artificiale di Airlie Beach</name><description>Airlie Beach e Whitsundays Islands
+Google Maps: https://goo.gl/maps/BHULQkcQDvk
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>148.717575,-20.267224,0</coordinates></Point></Placemark>
+<Placemark><name>Museum of Tropical Queensland</name><description>Townsville / Magnetic Island
+Google Maps: https://goo.gl/maps/A3qUZe8jqBM2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>146.822403,-19.257246,0</coordinates></Point></Placemark>
+<Placemark><name>Museo marittimo di Townsville</name><description>Townsville / Magnetic Island
+Google Maps: https://goo.gl/maps/7tbuBdXQ6bz
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>146.823212,-19.259429,0</coordinates></Point></Placemark>
+<Placemark><name>Riverway</name><description>Townsville / Magnetic Island
+Google Maps: https://goo.gl/maps/hZcUywja1Sy
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>146.732162,-19.318242,0</coordinates></Point></Placemark>
+<Placemark><name>Forts Walk</name><description>Townsville / Magnetic Island
+Google Maps: https://goo.gl/maps/sxwUkTD7sMD2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>146.871315,-19.123699,0</coordinates></Point></Placemark>
+<Placemark><name>Radical Bay</name><description>Townsville / Magnetic Island
+Google Maps: https://goo.gl/maps/wLRjthoPVf52
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>146.875084,-19.112954,0</coordinates></Point></Placemark>
+<Placemark><name>Balding Bay</name><description>Townsville / Magnetic Island
+Google Maps: https://goo.gl/maps/vv9Cfyv1CP82
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>146.870018,-19.110227,0</coordinates></Point></Placemark>
+<Placemark><name>Nelly Bay: traghetto</name><description>Come raggiungere Magnetic Island?
+Google Maps: https://goo.gl/maps/ucGdgNDUPK12
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>146.855362,-19.159016,0</coordinates></Point></Placemark>
+<Placemark><name>Wallaman Falls</name><description>Cairns
+Google Maps: https://goo.gl/maps/tanHfBSDL8y
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>145.80159,-18.592126,0</coordinates></Point></Placemark>
+<Placemark><name>Josephine Falls</name><description>Cairns
+Google Maps: https://goo.gl/maps/wSyvkeE1knS2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>145.859505,-17.432208,0</coordinates></Point></Placemark>
+<Placemark><name>Cairns Esplanade</name><description>Cosa fare e vedere a Cairns
+Google Maps: https://goo.gl/maps/yZEztMnmAcw
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>145.777985,-16.919661,0</coordinates></Point></Placemark>
+<Placemark><name>Barron Falls</name><description>Atherton Tablelands
+Google Maps: https://goo.gl/maps/qbAWRwGYNZJ2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>145.643028,-16.833156,0</coordinates></Point></Placemark>
+<Placemark><name>Mareeba Heritage Museum</name><description>Atherton Tablelands
+Google Maps: https://goo.gl/maps/1MSwHzzU2Vy
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>145.425331,-17.011189,0</coordinates></Point></Placemark>
+<Placemark><name>Emerald Creek Falls</name><description>Atherton Tablelands
+Google Maps: https://goo.gl/maps/T2zFbswGCFC2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>145.54689,-17.057374,0</coordinates></Point></Placemark>
+<Placemark><name>Parco per mountain bike (Atherton)</name><description>Atherton Tablelands
+Google Maps: https://goo.gl/maps/mvgbFHrMiy72
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>145.456261,-17.271279,0</coordinates></Point></Placemark>
+<Placemark><name>Yungaburra: avvistamento ornitorinchi</name><description>Atherton Tablelands
+Google Maps: https://goo.gl/maps/vHQ974rvX1z
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>145.580971,-17.274513,0</coordinates></Point></Placemark>
+<Placemark><name>Curtain Fig Tree (fico gigante)</name><description>Atherton Tablelands
+Google Maps: https://goo.gl/maps/ePXMSSAKo1F2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>145.57399,-17.286033,0</coordinates></Point></Placemark>
+<Placemark><name>Mount Hypipamee national park</name><description>Atherton Tablelands
+Google Maps: https://goo.gl/maps/LUVWETZTk4J2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>145.485367,-17.425745,0</coordinates></Point></Placemark>
+<Placemark><name>Milla Milla Falls</name><description>Atherton Tablelands
+Google Maps: https://goo.gl/maps/KX8x2X2vnzJ2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>145.610588,-17.495785,0</coordinates></Point></Placemark>
+<Placemark><name>Zillie falls</name><description>Atherton Tablelands
+Google Maps: https://goo.gl/maps/g3VdHNV5FDn
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>145.656441,-17.474891,0</coordinates></Point></Placemark>
+<Placemark><name>Mossman Gorge</name><description>Daintree forest
+Google Maps: https://goo.gl/maps/6hVEERQbVWz
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>145.331383,-16.472209,0</coordinates></Point></Placemark>
+<Placemark><name>Marrdja Walk</name><description>Daintree forest
+Google Maps: https://goo.gl/maps/9igp4iiNxKz
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>145.440437,-16.138515,0</coordinates></Point></Placemark>
+<Placemark><name>Noah Beach Campground</name><description>Daintree forest
+Google Maps: https://goo.gl/maps/NhW6ewQt9z42
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>145.452072,-16.134164,0</coordinates></Point></Placemark>
+<Placemark><name>Cape Tribulation</name><description>Daintree forest
+Google Maps: https://goo.gl/maps/Kus231fe2kC2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>145.470741,-16.077188,0</coordinates></Point></Placemark>
+<Placemark><name>Cape York</name><description>Daintree forest
+Google Maps: https://goo.gl/maps/KCyRkRKJt8r
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>142.531563,-10.687148,0</coordinates></Point></Placemark>
+<Placemark><name>Giardino botanico di Darwin</name><description>Darwin
+Google Maps: https://goo.gl/maps/NDp1b5Ve75G2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>130.836258,-12.444356,0</coordinates></Point></Placemark>
+<Placemark><name>Darwin Waterfront</name><description>Darwin
+Google Maps: https://goo.gl/maps/nTFFfe8z6FB2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>130.846184,-12.466767,0</coordinates></Point></Placemark>
+<Placemark><name>Berry Springs</name><description>Darwin
+Google Maps: https://goo.gl/maps/HfZBcyb6r2P2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>130.998024,-12.702085,0</coordinates></Point></Placemark>
+<Placemark><name>Ubirr</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/2tNamoGUZwo
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>132.957558,-12.411562,0</coordinates></Point></Placemark>
+<Placemark><name>Nadab Lookout</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/qehtGhCBvty
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>132.95388,-12.408606,0</coordinates></Point></Placemark>
+<Placemark><name>Garnamarr Campground</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/dE4L7BYSfp52
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>132.816109,-13.217779,0</coordinates></Point></Placemark>
+<Placemark><name>Jim Jim Falls</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/SqRN3jeZCzN2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>132.839928,-13.272628,0</coordinates></Point></Placemark>
+<Placemark><name>Nourlangie (Burrungkuy)</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/cYbtp585cco
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>132.811401,-12.866614,0</coordinates></Point></Placemark>
+<Placemark><name>Nawurlandja Lookout</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/tkze9EhEBws
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>132.792793,-12.860496,0</coordinates></Point></Placemark>
+<Placemark><name>Bubba Walk</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/SoWPPKp34mJ2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>132.752693,-12.853094,0</coordinates></Point></Placemark>
+<Placemark><name>Mirrai Lookout</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/HjBcUsAVV8N2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>132.70475,-12.864849,0</coordinates></Point></Placemark>
+<Placemark><name>Maguk Campground</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/PTuQRSuRPSP2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>132.429192,-13.304203,0</coordinates></Point></Placemark>
+<Placemark><name>Warradjan Cultural Centre</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/bZ8YbN1mY3m
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>132.526588,-12.898368,0</coordinates></Point></Placemark>
+<Placemark><name>Maguk Waterfalls</name><description>Giorno 3
+Google Maps: https://goo.gl/maps/eYxx2DPw4gR2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>132.438164,-13.319062,0</coordinates></Point></Placemark>
+<Placemark><name>Gunlom Waterfall</name><description>Giorno 4
+Google Maps: https://goo.gl/maps/YGNuygNwtuK2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>132.417671,-13.431403,0</coordinates></Point></Placemark>
+<Placemark><name>Magnetic Termite Mounds</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/xHs635HAPfD2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>130.844658,-13.102968,0</coordinates></Point></Placemark>
+<Placemark><name>The Lost City</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/4KUJAfYd1oq
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>130.735542,-13.217142,0</coordinates></Point></Placemark>
+<Placemark><name>Buley Rockhole</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/yobJd1nEELs
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>130.785789,-13.112834,0</coordinates></Point></Placemark>
+<Placemark><name>Florence Falls: campeggio 2WD</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/8bP6TvGmvN22
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>130.784584,-13.096822,0</coordinates></Point></Placemark>
+<Placemark><name>Florence Falls: campeggio 4×4</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/JzMMY7y7HgE2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>130.78466,-13.092983,0</coordinates></Point></Placemark>
+<Placemark><name>Florence Falls</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/mKEXhnDveeL2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>130.783546,-13.099145,0</coordinates></Point></Placemark>
+<Placemark><name>Tolmer Falls</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/atwM65pLuZ62
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>130.713776,-13.202454,0</coordinates></Point></Placemark>
+<Placemark><name>Tjaynera Falls</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/v7Z4wkh5ih32
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>130.745094,-13.251599,0</coordinates></Point></Placemark>
+<Placemark><name>Surprise Creek Falls</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/3GrUvGPjQjq
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>130.783669,-13.404331,0</coordinates></Point></Placemark>
+<Placemark><name>Wangi Falls</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/T3u6kS1a3fz
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>130.684929,-13.163878,0</coordinates></Point></Placemark>
+<Placemark><name>Edith Falls</name><description>Edith Falls
+Google Maps: https://goo.gl/maps/sfiruA1pBPT2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>132.190865,-14.18108,0</coordinates></Point></Placemark>
+<Placemark><name>Katherine Gorge</name><description>Katherine Gorge
+Google Maps: https://goo.gl/maps/RUBrxqqvVHJ2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>132.420906,-14.315562,0</coordinates></Point></Placemark>
+<Placemark><name>Bitter Springs Campground</name><description>Elsey National Park (Mataranka)
+Google Maps: https://goo.gl/maps/Lchzqt5TgtF2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>133.083488,-14.910773,0</coordinates></Point></Placemark>
+<Placemark><name>Mataranka Thermal Pool</name><description>Elsey National Park (Mataranka)
+Google Maps: https://goo.gl/maps/F3S316PDSG22
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>133.132988,-14.922378,0</coordinates></Point></Placemark>
+<Placemark><name>Mataranka Falls</name><description>Elsey National Park (Mataranka)
+Google Maps: https://goo.gl/maps/AWBhvp3ezU22
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>133.250893,-14.957836,0</coordinates></Point></Placemark>
+<Placemark><name>Anzac Hill</name><description>Alice Springs
+Google Maps: https://goo.gl/maps/qnLUZMroNWB2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>133.882103,-23.694729,0</coordinates></Point></Placemark>
+<Placemark><name>Olive Pink Botanic Garden (Alice Springs)</name><description>Alice Springs
+Google Maps: https://goo.gl/maps/xf28WsXVAzt
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>133.884331,-23.706262,0</coordinates></Point></Placemark>
+<Placemark><name>Simpson Gap</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/DxEzVViNz5D2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>133.716667,-23.716671,0</coordinates></Point></Placemark>
+<Placemark><name>Standley Chasm</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/nz7UB72A1Kv
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>133.469955,-23.721573,0</coordinates></Point></Placemark>
+<Placemark><name>Ellery Creek</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/kmP6vtSuAPk
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>133.073402,-23.77689,0</coordinates></Point></Placemark>
+<Placemark><name>Serpentine Gorge</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/E3WSN2EMNC82
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>132.978615,-23.751743,0</coordinates></Point></Placemark>
+<Placemark><name>Ochre Pits</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/UtaxC9ZRdRo
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>132.868004,-23.734819,0</coordinates></Point></Placemark>
+<Placemark><name>Ormiston Gorge</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/GH8texNwFNy
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>132.727226,-23.632557,0</coordinates></Point></Placemark>
+<Placemark><name>Glen Helen Gorge</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/cXrBCUdooVJ2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>132.67646,-23.688501,0</coordinates></Point></Placemark>
+<Placemark><name>Kings Canyon Resort</name><description>Watarrka National Park (Kings Canyon)
+Google Maps: https://goo.gl/maps/b9MEi7SpvRN2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>131.511391,-24.250969,0</coordinates></Point></Placemark>
+<Placemark><name>Kings Canyon: inizio dei sentieri</name><description>Watarrka National Park (Kings Canyon)
+Google Maps: https://goo.gl/maps/45RStuE3B7z
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>131.569557,-24.255041,0</coordinates></Point></Placemark>
+<Placemark><name>Uluru: alba</name><description>Ayers Rock (Uluru) e Kata Tjuta National Park
+Google Maps: https://goo.gl/maps/DqsgTmpFjb92
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>131.063972,-25.36746,0</coordinates></Point></Placemark>
+<Placemark><name>Kata Tjuta Dunes Viewing Area</name><description>Ayers Rock (Uluru) e Kata Tjuta National Park
+Google Maps: https://goo.gl/maps/KCL4bfTHT8L2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>130.786827,-25.351002,0</coordinates></Point></Placemark>
+<Placemark><name>Uluru: tramonto</name><description>Ayers Rock (Uluru) e Kata Tjuta National Park
+Google Maps: https://goo.gl/maps/88iCLSozzyC2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>131.004845,-25.336157,0</coordinates></Point></Placemark>
+<Placemark><name>Perth Cultural Centre</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/WiFgbGvf3zr
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>115.860596,-31.949818,0</coordinates></Point></Placemark>
+<Placemark><name>Government House</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/LcyiuzVraQr
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>115.861755,-31.956964,0</coordinates></Point></Placemark>
+<Placemark><name>Corte Suprema (Perth)</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/tnekvxQAusj
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>115.860008,-31.957394,0</coordinates></Point></Placemark>
+<Placemark><name>Kings Park</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/AyCAX16HWby
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>115.832092,-31.962285,0</coordinates></Point></Placemark>
+<Placemark><name>Prigione di Fremantle</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/H6YmcdYKtcx
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>115.753426,-32.05501,0</coordinates></Point></Placemark>
+<Placemark><name>WA Maritime Museum</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/pHbjWTz52262
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>115.739395,-32.05475,0</coordinates></Point></Placemark>
+<Placemark><name>Fremantle</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/qpK6Gu33hNU2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>115.743896,-32.056944,0</coordinates></Point></Placemark>
+<Placemark><name>Mercato di Fremantle</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/ouVr3s9z7ko
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>115.749092,-32.056269,0</coordinates></Point></Placemark>
+<Placemark><name>Rottnest: laghi rosa</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/37vrFKdEXpB2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>115.511395,-32.000424,0</coordinates></Point></Placemark>
+<Placemark><name>Little Parakeet Bay</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/QnHzNq3BdJS2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>115.516342,-31.989643,0</coordinates></Point></Placemark>
+<Placemark><name>Parker Point</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/b2xAJjVQsLL2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>115.528297,-32.023016,0</coordinates></Point></Placemark>
+<Placemark><name>Smiths Beach</name><description>Margaret River
+Google Maps: https://goo.gl/maps/MVThD9Xe2YH2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>115.02047,-33.654688,0</coordinates></Point></Placemark>
+<Placemark><name>Gloucester Tree</name><description>Albany
+Google Maps: https://goo.gl/maps/X2r1xPRMzp52
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>116.057335,-34.447725,0</coordinates></Point></Placemark>
+<Placemark><name>Green Pools</name><description>Albany
+Google Maps: https://goo.gl/maps/fTLshvUQWF22
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>117.234093,-35.024101,0</coordinates></Point></Placemark>
+<Placemark><name>Elephant cove</name><description>Albany
+Google Maps: https://goo.gl/maps/iwvV74z1iGP2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>117.238014,-35.025267,0</coordinates></Point></Placemark>
+<Placemark><name>Emu Point</name><description>Albany
+Google Maps: https://goo.gl/maps/fkqaG3dyiJu
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>117.94603,-34.999582,0</coordinates></Point></Placemark>
+<Placemark><name>Little Beach</name><description>Albany
+Google Maps: https://goo.gl/maps/Yakpk2JSHYr
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>118.194656,-34.972826,0</coordinates></Point></Placemark>
+<Placemark><name>War Memorial</name><description>Albany
+Google Maps: https://goo.gl/maps/wC8s62SUj652
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>117.894173,-35.025274,0</coordinates></Point></Placemark>
+<Placemark><name>Princess Royal Fortress</name><description>Albany
+Google Maps: https://goo.gl/maps/F9uGmSTPqkN2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>117.912895,-35.03076,0</coordinates></Point></Placemark>
+<Placemark><name>Torndirrup National Park</name><description>Albany
+Google Maps: https://goo.gl/maps/DS28BXZdugL2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>117.898972,-35.102831,0</coordinates></Point></Placemark>
+<Placemark><name>Natural Bridge, The Gap</name><description>Albany
+Google Maps: https://goo.gl/maps/vLicoTQCoNz
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>117.89365,-35.117687,0</coordinates></Point></Placemark>
+<Placemark><name>Blossoms Beach</name><description>Esperance
+Google Maps: https://goo.gl/maps/WqBenh81CNE2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>119.365124,-34.459784,0</coordinates></Point></Placemark>
+<Placemark><name>Twilight Beach</name><description>Esperance
+Google Maps: https://goo.gl/maps/PjLHaMAWVvR2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>121.825119,-33.890944,0</coordinates></Point></Placemark>
+<Placemark><name>Pink Lake</name><description>Esperance
+Google Maps: https://goo.gl/maps/pRLR4Jzpqi22
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>121.825817,-33.840736,0</coordinates></Point></Placemark>
+<Placemark><name>Lucky Bay</name><description>Esperance
+Google Maps: https://goo.gl/maps/CGPaUu7Xeo32
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>122.232601,-33.99147,0</coordinates></Point></Placemark>
+<Placemark><name>Wharton Beach</name><description>Esperance
+Google Maps: https://goo.gl/maps/PMmqVVxk7812
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>122.542831,-33.940023,0</coordinates></Point></Placemark>
+<Placemark><name>Cape Le Grand National Park</name><description>Esperance
+Google Maps: https://goo.gl/maps/hi5KvvQiprq
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>122.195869,-33.924932,0</coordinates></Point></Placemark>
+<Placemark><name>Wave Rock</name><description>Esperance
+Google Maps: https://goo.gl/maps/wTBLY99doQ92
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>118.898514,-32.442404,0</coordinates></Point></Placemark>
+<Placemark><name>Pinnacles Desert Discovery Centre</name><description>Nambung National Park
+Google Maps: https://goo.gl/maps/YWsZ3YbsLWy
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>115.15538,-30.603697,0</coordinates></Point></Placemark>
+<Placemark><name>Eagle Gorge</name><description>Kalbarri National Park
+Google Maps: https://goo.gl/maps/KnKKmrGpXBu
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.129257,-27.768108,0</coordinates></Point></Placemark>
+<Placemark><name>Pot Alley</name><description>Kalbarri National Park
+Google Maps: https://goo.gl/maps/fnrTZ2QQSkR2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.133507,-27.762295,0</coordinates></Point></Placemark>
+<Placemark><name>Mushroom Rock</name><description>Kalbarri National Park
+Google Maps: https://goo.gl/maps/CZEpkLV95892
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>114.140656,-27.752261,0</coordinates></Point></Placemark>
+<Placemark><name>Red Bluff</name><description>Kalbarri National Park
+Google Maps: https://goo.gl/maps/q4TsfZnSkHs
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.139725,-27.7458,0</coordinates></Point></Placemark>
+<Placemark><name>Blue Holes</name><description>Kalbarri National Park
+Google Maps: https://goo.gl/maps/XWPqqr5nhY62
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.155258,-27.717941,0</coordinates></Point></Placemark>
+<Placemark><name>Nature’s Window</name><description>Kalbarri National Park
+Google Maps: https://goo.gl/maps/MgrtyQmkBcD2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.446068,-27.553019,0</coordinates></Point></Placemark>
+<Placemark><name>Z Bend Lookout</name><description>Kalbarri National Park
+Google Maps: https://goo.gl/maps/e59pMk9pnM62
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.456688,-27.653538,0</coordinates></Point></Placemark>
+<Placemark><name>Hawks Head Lookout</name><description>Kalbarri National Park
+Google Maps: https://goo.gl/maps/vaL7Z9zjPW72
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.4692,-27.789066,0</coordinates></Point></Placemark>
+<Placemark><name>Ross Graham Lookout</name><description>Kalbarri National Park
+Google Maps: https://goo.gl/maps/mbZzc8kPfX22
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.47245,-27.811659,0</coordinates></Point></Placemark>
+<Placemark><name>Murchison River Caravan Park</name><description>Kalbarri National Park
+Google Maps: https://goo.gl/maps/zdaVK4zgXG32
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.168373,-27.707983,0</coordinates></Point></Placemark>
+<Placemark><name>Shell Beach</name><description>Shell Beach
+Google Maps: https://maps.app.goo.gl/sLwi6grPvNTD5RK46
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>113.773369,-26.214006,0</coordinates></Point></Placemark>
+<Placemark><name>Eagle Bluff</name><description>Eagle Bluff
+Google Maps: https://goo.gl/maps/NBQhZT81QcG2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>113.580521,-26.092227,0</coordinates></Point></Placemark>
+<Placemark><name>Big Lagoon</name><description>Francois Peron National Park
+Google Maps: https://goo.gl/maps/KKSify8XnMx
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>113.475784,-25.77453,0</coordinates></Point></Placemark>
+<Placemark><name>Cape Peron</name><description>Francois Peron National Park
+Google Maps: https://goo.gl/maps/DgkXa8CfFYq
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>113.509781,-25.504681,0</coordinates></Point></Placemark>
+<Placemark><name>Skipjack Point</name><description>Francois Peron National Park
+Google Maps: https://goo.gl/maps/Cgk89SQVUK52
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>113.516632,-25.5137,0</coordinates></Point></Placemark>
+<Placemark><name>Steep Point</name><description>Steep Point (Edel Land National Park)
+Google Maps: https://goo.gl/maps/BYAmkoKKQio
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>113.159096,-26.144608,0</coordinates></Point></Placemark>
+<Placemark><name>Turquoise Bay</name><description>Exmouth, Cape Range National Park e Ningaloo Reef
+Google Maps: https://goo.gl/maps/b9B8ohtWnck
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>113.88945,-22.096382,0</coordinates></Point></Placemark>
+<Placemark><name>Oyster Stacks</name><description>Exmouth, Cape Range National Park e Ningaloo Reef
+Google Maps: https://goo.gl/maps/tWS926MStXG2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>113.877281,-22.132236,0</coordinates></Point></Placemark>
+<Placemark><name>Dales Gorge Campground</name><description>Karijini National Park
+Google Maps: https://goo.gl/maps/5Y8KDLwTBmE2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>118.551281,-22.469633,0</coordinates></Point></Placemark>
+<Placemark><name>Hamersley Gorge</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/BckYgPpNgDD2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>117.986229,-22.257343,0</coordinates></Point></Placemark>
+<Placemark><name>Mount Bruce</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/7aVQXBmLkD32
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>118.140602,-22.606279,0</coordinates></Point></Placemark>
+<Placemark><name>Weano Gorge</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/AAn54XzaumJ2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>118.287262,-22.35622,0</coordinates></Point></Placemark>
+<Placemark><name>Handrail Pool</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/KXfCR6D2xXU2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>118.289082,-22.35953,0</coordinates></Point></Placemark>
+<Placemark><name>Kermits Pool</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/28gCKLv5SA32
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>118.287083,-22.360387,0</coordinates></Point></Placemark>
+<Placemark><name>Circular pool</name><description>Giorno 3
+Google Maps: https://goo.gl/maps/HLmye9Pho9y
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>118.562103,-22.475155,0</coordinates></Point></Placemark>
+<Placemark><name>Fortescue Falls</name><description>Giorno 3
+Google Maps: https://goo.gl/maps/wq2KdUfRFcA2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>118.550682,-22.47768,0</coordinates></Point></Placemark>
+<Placemark><name>Fern Pool</name><description>Giorno 3
+Google Maps: https://goo.gl/maps/5Md2416U5hS2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>118.547935,-22.477463,0</coordinates></Point></Placemark>
+<Placemark><name>Eighty Mile Beach Caravan Park</name><description>Eighty Mile Beach
+Google Maps: https://goo.gl/maps/GByg8rou2GD2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>120.671188,-19.755873,0</coordinates></Point></Placemark>
+<Placemark><name>Boab Prison Tree</name><description>Broome -&gt; Derby
+Google Maps: https://goo.gl/maps/fur1NbHAhX52
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>123.669922,-17.350718,0</coordinates></Point></Placemark>
+<Placemark><name>Derby: Kimberley Entrance Caravan Park</name><description>Broome -&gt; Derby
+Google Maps: https://goo.gl/maps/WT7tZEHC36L2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>123.629295,-17.307076,0</coordinates></Point></Placemark>
+<Placemark><name>Tunnel Creek</name><description>Derby -&gt; Tunnel Creek -&gt; Windjana Gorge
+Google Maps: https://goo.gl/maps/hHgjJ5zNzRr
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>125.145699,-17.606189,0</coordinates></Point></Placemark>
+<Placemark><name>Windjana Gorge National Park</name><description>Derby -&gt; Tunnel Creek -&gt; Windjana Gorge
+Google Maps: https://goo.gl/maps/jHAbV5ANi7U2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>124.943459,-17.411452,0</coordinates></Point></Placemark>
+<Placemark><name>Galvans Gorge</name><description>Bell Gorge -&gt; Galvans Gorge -&gt; Mt Barnett Roadhouse -&gt; Manning Gorge
+Google Maps: https://goo.gl/maps/pSBAAHeMcEq
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>125.84433,-16.801195,0</coordinates></Point></Placemark>
+<Placemark><name>Mt Barnett Roadhouse</name><description>Bell Gorge -&gt; Galvans Gorge -&gt; Mt Barnett Roadhouse -&gt; Manning Gorge
+Google Maps: https://goo.gl/maps/bfqRu2HBXK12
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>125.927345,-16.716844,0</coordinates></Point></Placemark>
+<Placemark><name>El Questro Station</name><description>Manning Gorge -&gt; El Questro Wilderness Park
+Google Maps: https://goo.gl/maps/qoAFCLxPfGK2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>127.980675,-16.008134,0</coordinates></Point></Placemark>
+<Placemark><name>The Grotto</name><description>El Questro Station -&gt; Emma Gorge -&gt; Kununurra
+Google Maps: https://goo.gl/maps/FbzJM9EqwdN2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>128.256508,-15.714864,0</coordinates></Point></Placemark>
+<Placemark><name>Five Rivers Lookout</name><description>El Questro Station -&gt; Emma Gorge -&gt; Kununurra
+Google Maps: https://goo.gl/maps/Ue359DQww4F2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>128.119194,-15.450648,0</coordinates></Point></Placemark>
+<Placemark><name>Lake Argyle Caravan Park</name><description>El Questro Station -&gt; Emma Gorge -&gt; Kununurra
+Google Maps: https://goo.gl/maps/q4XqYp4ZwRz
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>128.740593,-16.112733,0</coordinates></Point></Placemark>
+<Placemark><name>China Wall</name><description>The Great Northern Highway
+Google Maps: https://goo.gl/maps/MCKCoYH12DT2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>127.724304,-18.249425,0</coordinates></Point></Placemark>
+<Placemark><name>Sawpit Gorge</name><description>The Great Northern Highway
+Google Maps: https://goo.gl/maps/kwNsrRK4cTo
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>127.820763,-18.424614,0</coordinates></Point></Placemark>
+<Placemark><name>Wolf Creek Crater</name><description>The Great Northern Highway
+Google Maps: https://goo.gl/maps/HsjgZ15UtPL2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>127.795563,-19.172223,0</coordinates></Point></Placemark>
+<Placemark><name>Halls Creek: centro visitatori</name><description>The Great Northern Highway
+Google Maps: https://goo.gl/maps/f9WfJEygPSs
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>127.667732,-18.225051,0</coordinates></Point></Placemark>
+<Placemark><name>Victoria Square</name><description>Cosa fare e vedere ad Adelaide
+Google Maps: https://goo.gl/maps/Y4La26BZTZ32
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>138.599922,-34.92819,0</coordinates></Point></Placemark>
+<Placemark><name>Adelaide Central Market</name><description>Cosa fare e vedere ad Adelaide
+Google Maps: https://goo.gl/maps/rSoAMytqJj42
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>138.597435,-34.929394,0</coordinates></Point></Placemark>
+<Placemark><name>Rundle Mall</name><description>Cosa fare e vedere ad Adelaide
+Google Maps: https://goo.gl/maps/w5KWMguYUHM2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>138.601738,-34.922743,0</coordinates></Point></Placemark>
+<Placemark><name>Giardini botanici di Adelaide</name><description>Cosa fare e vedere ad Adelaide
+Google Maps: https://goo.gl/maps/zSADo1LL7NU2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>138.611359,-34.918406,0</coordinates></Point></Placemark>
+<Placemark><name>Cape Jervis</name><description>Kangaroo Island
+Google Maps: https://goo.gl/maps/9YWLfdjB4Gt
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>138.094353,-35.606314,0</coordinates></Point></Placemark>
+<Placemark><name>Faro di Cape Borda</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/JUWRV1YotmT2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>136.593407,-35.752798,0</coordinates></Point></Placemark>
+<Placemark><name>Harveys Return</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/yYqbHHbpzAy
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>136.637711,-35.751148,0</coordinates></Point></Placemark>
+<Placemark><name>West Bay Beach</name><description>Giorno 1
+Google Maps: https://goo.gl/maps/gRbQkGt23gL2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>136.552803,-35.888124,0</coordinates></Point></Placemark>
+<Placemark><name>Platypus Water Holes</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/oGs3DWbwz222
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>136.7304,-35.936817,0</coordinates></Point></Placemark>
+<Placemark><name>Admirals Arch</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/BqqEATDFtMP2
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>136.704735,-36.063206,0</coordinates></Point></Placemark>
+<Placemark><name>Remarkable Rocks</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/TWjDrY3zcqt
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>136.757164,-36.048189,0</coordinates></Point></Placemark>
+<Placemark><name>Vivonne Bay Campground</name><description>Giorno 2
+Google Maps: https://goo.gl/maps/GqgDA4fD8dy
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>137.176842,-35.9844,0</coordinates></Point></Placemark>
+<Placemark><name>Mount Thisby</name><description>Giorno 3
+Google Maps: https://goo.gl/maps/33hRpJon5f42
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>137.745224,-35.842985,0</coordinates></Point></Placemark>
+<Placemark><name>Ethel Beach</name><description>Yorke Peninsula
+Google Maps: https://goo.gl/maps/aitHUHJp6k22
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>136.845421,-35.268538,0</coordinates></Point></Placemark>
+<Placemark><name>Cape Spencer Lighthouse</name><description>Yorke Peninsula
+Google Maps: https://goo.gl/maps/4HDUQTyist32
+Guida: https://ilbackpacker.it/destinzioni/australia/viaggio-australia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>136.882561,-35.299082,0</coordinates></Point></Placemark>
+</Document>
+</kml>

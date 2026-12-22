@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Patagonia – Il Backpacker</name>
+<description>The places mentioned in the guide: https://ilbackpacker.it/en/destinations-en/backpacking-patagonia/
+Positions: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Futaleufú: main square</name><description>Futaleufu
+Google Maps: https://maps.app.goo.gl/ef2mptevENLz4jES8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-patagonia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-71.866695,-43.185766,0</coordinates></Point></Placemark>
+<Placemark><name>Capillas de Mármol</name><description>Puerto Rio Tranquilo
+Google Maps: https://maps.app.goo.gl/sPiM7mJEx6uNNpPz9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-patagonia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-72.626019,-46.65831,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador Cerro Vigía</name><description>Caleta Tortel
+Google Maps: https://maps.app.goo.gl/j5veMk9DUi3nmXeh6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-patagonia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-73.53714,-47.79425,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador Lago Moreno</name><description>What to do and see in Bariloche
+Google Maps: https://maps.app.goo.gl/pFr31VHaEADJ1Z4q6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-patagonia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-71.556286,-41.055504,0</coordinates></Point></Placemark>
+<Placemark><name>Laguna Escondida</name><description>What to do and see in Bariloche
+Google Maps: https://maps.app.goo.gl/pPme8Y9RPDtCgveQ7
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-patagonia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-71.566326,-41.060394,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador del Cerro Llao Llao</name><description>What to do and see in Bariloche
+Google Maps: https://maps.app.goo.gl/ujLK78LE3nkumjeF9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-patagonia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-71.555325,-41.045975,0</coordinates></Point></Placemark>
+<Placemark><name>Cerro Campanario</name><description>What to do and see in Bariloche
+Google Maps: https://maps.app.goo.gl/zCF4DDNVJZXmYQeB7
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-patagonia/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.474426,-41.070641,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador Las Águilas</name><description>What to do and see in El Chalten
+Google Maps: https://maps.app.goo.gl/Tt4kB6VimBupXzscA
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-patagonia/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-72.870991,-49.350334,0</coordinates></Point></Placemark>
+</Document>
+</kml>

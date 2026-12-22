@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Paraguay – Il Backpacker</name>
+<description>I luoghi citati nella guida: https://ilbackpacker.it/destinzioni/paraguay/viaggio-paraguay/
+Posizioni: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Diga Itaipu</name><description>Diga Itaipu
+Google Maps: https://maps.app.goo.gl/gP5uPhB9msATHwCA9
+Guida: https://ilbackpacker.it/destinzioni/paraguay/viaggio-paraguay/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-54.595098,-25.410182,0</coordinates></Point></Placemark>
+<Placemark><name>Diga Itaipu: centro visitatori</name><description>Diga Itaipu
+Google Maps: https://maps.app.goo.gl/5KWpkVvFxWTwFG3L6
+Guida: https://ilbackpacker.it/destinzioni/paraguay/viaggio-paraguay/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-54.636929,-25.42865,0</coordinates></Point></Placemark>
+<Placemark><name>Ciudad del Este: terminal urbano</name><description>Diga Itaipu
+Google Maps: https://maps.app.goo.gl/WX145iTKdSmBW1PK6
+Guida: https://ilbackpacker.it/destinzioni/paraguay/viaggio-paraguay/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-54.616398,-25.510204,0</coordinates></Point></Placemark>
+<Placemark><name>Saltos del Monday</name><description>Saltos del Monday
+Google Maps: https://maps.app.goo.gl/po6hgjXztyUWnp236
+Guida: https://ilbackpacker.it/destinzioni/paraguay/viaggio-paraguay/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-54.63295,-25.561598,0</coordinates></Point></Placemark>
+<Placemark><name>Terminal di Ciudad del Este</name><description>Come raggiungere Ciudad del Este?
+Google Maps: https://maps.app.goo.gl/5rNAdW4pXTmyM8CS6
+Guida: https://ilbackpacker.it/destinzioni/paraguay/viaggio-paraguay/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-54.614851,-25.526981,0</coordinates></Point></Placemark>
+<Placemark><name>Jesús de Tavarangue</name><description>Trinidad
+Google Maps: https://maps.app.goo.gl/ErmCWddmq82ghMCYA
+Guida: https://ilbackpacker.it/destinzioni/paraguay/viaggio-paraguay/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-55.753101,-27.055971,0</coordinates></Point></Placemark>
+<Placemark><name>Hotel a Las Ruinas</name><description>Dove dormire a Trinidad?
+Google Maps: https://maps.app.goo.gl/N7PqEHaM5wAWD1Kg9
+Guida: https://ilbackpacker.it/destinzioni/paraguay/viaggio-paraguay/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>-55.701645,-27.129478,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza de Armas</name><description>Cosa fare e vedere a Encarnación
+Google Maps: https://maps.app.goo.gl/FGc2HYuzKHniWxz87
+Guida: https://ilbackpacker.it/destinzioni/paraguay/viaggio-paraguay/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-55.865623,-27.332261,0</coordinates></Point></Placemark>
+<Placemark><name>Playa San José</name><description>Cosa fare e vedere a Encarnación
+Google Maps: https://maps.app.goo.gl/Dm2EPXkbGiK2HfL77
+Guida: https://ilbackpacker.it/destinzioni/paraguay/viaggio-paraguay/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-55.874313,-27.336849,0</coordinates></Point></Placemark>
+<Placemark><name>Terminal di Encarnación</name><description>Come raggiungere Encarnación?
+Google Maps: https://maps.app.goo.gl/H5tKfLdwHUbmbvQE9
+Guida: https://ilbackpacker.it/destinzioni/paraguay/viaggio-paraguay/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-55.864855,-27.339911,0</coordinates></Point></Placemark>
+<Placemark><name>Panteón de los Héroes</name><description>Cosa fare e vedere a Asunción
+Google Maps: https://maps.app.goo.gl/bS8WPfGZ6Q1WiTRLA
+Guida: https://ilbackpacker.it/destinzioni/paraguay/viaggio-paraguay/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-57.635098,-25.282265,0</coordinates></Point></Placemark>
+<Placemark><name>Palacio de López</name><description>Cosa fare e vedere a Asunción
+Google Maps: https://maps.app.goo.gl/Rev6rP4xRqZ77gdU7
+Guida: https://ilbackpacker.it/destinzioni/paraguay/viaggio-paraguay/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-57.637245,-25.277298,0</coordinates></Point></Placemark>
+<Placemark><name>Cementerio de la Recoleta</name><description>Cosa fare e vedere a Asunción
+Google Maps: https://maps.app.goo.gl/utWfK5KmrgPaZvpFA
+Guida: https://ilbackpacker.it/destinzioni/paraguay/viaggio-paraguay/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-57.589668,-25.292377,0</coordinates></Point></Placemark>
+<Placemark><name>Terminal di Asunción</name><description>Come raggiungere Asunción?
+Google Maps: https://maps.app.goo.gl/yDwhVCCkZMi7m3rq7
+Guida: https://ilbackpacker.it/destinzioni/paraguay/viaggio-paraguay/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-57.596048,-25.325979,0</coordinates></Point></Placemark>
+<Placemark><name>Salto Suizo</name><description>Concepción, Filadelfia e Independencia, alcune mete davvero poco turistiche
+Google Maps: https://maps.app.goo.gl/ZYLsTtKYTEocqeN26
+Guida: https://ilbackpacker.it/destinzioni/paraguay/viaggio-paraguay/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-56.228775,-25.773674,0</coordinates></Point></Placemark>
+</Document>
+</kml>

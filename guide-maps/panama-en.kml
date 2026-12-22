@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Panama – Il Backpacker</name>
+<description>The places mentioned in the guide: https://ilbackpacker.it/en/destinations-en/panama-en/backpacking-panama/
+Positions: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Miraflores Visitor Center</name><description>The Panama Canal
+Google Maps: https://maps.app.goo.gl/byC8TCJvZHNXpo359
+Guide: https://ilbackpacker.it/en/destinations-en/panama-en/backpacking-panama/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-79.59137,8.997272,0</coordinates></Point></Placemark>
+<Placemark><name>Albrook bus terminal</name><description>The Panama Canal
+Google Maps: https://maps.app.goo.gl/cWDSFvuUNPUyqCeR9
+Guide: https://ilbackpacker.it/en/destinations-en/panama-en/backpacking-panama/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-79.551235,8.97433,0</coordinates></Point></Placemark>
+<Placemark><name>Amador Causeway</name><description>Amador Causeway
+Google Maps: https://maps.app.goo.gl/Qd94EPhDbMDn3SiU7
+Guide: https://ilbackpacker.it/en/destinations-en/panama-en/backpacking-panama/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-79.526936,8.91491,0</coordinates></Point></Placemark>
+<Placemark><name>Biomuseo</name><description>Amador Causeway
+Google Maps: https://maps.app.goo.gl/5rwD7G8ApZc1wfGDA
+Guide: https://ilbackpacker.it/en/destinations-en/panama-en/backpacking-panama/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-79.544636,8.93225,0</coordinates></Point></Placemark>
+<Placemark><name>Casco Viejo</name><description>Amador Causeway
+Google Maps: https://maps.app.goo.gl/XBqdZBDQSznEpeDs9
+Guide: https://ilbackpacker.it/en/destinations-en/panama-en/backpacking-panama/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-79.537251,8.952629,0</coordinates></Point></Placemark>
+<Placemark><name>El Macho waterfall</name><description>What to do and see in El Valle de Antón
+Google Maps: https://maps.app.goo.gl/nPr7HAD68yzDt98s5
+Guide: https://ilbackpacker.it/en/destinations-en/panama-en/backpacking-panama/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-80.139256,8.62621,0</coordinates></Point></Placemark>
+<Placemark><name>El Serpentario</name><description>What to do and see in El Valle de Antón
+Google Maps: https://maps.app.goo.gl/2TsAni3jDv2uEDkbA
+Guide: https://ilbackpacker.it/en/destinations-en/panama-en/backpacking-panama/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-80.115116,8.601552,0</coordinates></Point></Placemark>
+<Placemark><name>El Níspero Zoo</name><description>What to do and see in El Valle de Antón
+Google Maps: https://maps.app.goo.gl/tfSsooJEWSXSQwWU8
+Guide: https://ilbackpacker.it/en/destinations-en/panama-en/backpacking-panama/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-80.125668,8.611793,0</coordinates></Point></Placemark>
+<Placemark><name>Caldera hot springs</name><description>Caldera Hot Springs
+Google Maps: https://maps.app.goo.gl/WTzddE4rxreEuv4DA
+Guide: https://ilbackpacker.it/en/destinations-en/panama-en/backpacking-panama/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-82.349129,8.666091,0</coordinates></Point></Placemark>
+</Document>
+</kml>

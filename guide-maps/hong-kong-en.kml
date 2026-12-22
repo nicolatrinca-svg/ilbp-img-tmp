@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Hong Kong and Macau – Il Backpacker</name>
+<description>The places mentioned in the guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/
+Positions: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Central Market</name><description>Hong Kong
+Google Maps: https://maps.app.goo.gl/PDyaeZKFTg3pcUDk8
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.155384,22.284025,0</coordinates></Point></Placemark>
+<Placemark><name>Central–Mid-Levels Escalators</name><description>Hong Kong
+Google Maps: https://maps.app.goo.gl/D46NHwA1hoCqo1RR9
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.154999,22.283889,0</coordinates></Point></Placemark>
+<Placemark><name>Tai Kwun</name><description>Hong Kong
+Google Maps: https://maps.app.goo.gl/zWwMkyRGGL4tArmt9
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.154076,22.281332,0</coordinates></Point></Placemark>
+<Placemark><name>JC Contemporary</name><description>Hong Kong
+Google Maps: https://maps.app.goo.gl/qqKRwU64Uni2NKELA
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.153625,22.281183,0</coordinates></Point></Placemark>
+<Placemark><name>Former Victoria Prison</name><description>Hong Kong
+Google Maps: https://maps.app.goo.gl/yZ8Vx1JBzQ6P3nrz5
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.153694,22.280954,0</coordinates></Point></Placemark>
+<Placemark><name>Dr. Sun Yat-sen Museum</name><description>Hong Kong
+Google Maps: https://maps.app.goo.gl/iP64BcsKA8NbveBE7
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.150887,22.282033,0</coordinates></Point></Placemark>
+<Placemark><name>PMQ</name><description>Hong Kong
+Google Maps: https://maps.app.goo.gl/hYxAT7nz33xzvdDd7
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.151863,22.283372,0</coordinates></Point></Placemark>
+<Placemark><name>Man Mo Temple</name><description>Hong Kong
+Google Maps: https://maps.app.goo.gl/RobvizV3J7TGXM72A
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.150085,22.283913,0</coordinates></Point></Placemark>
+<Placemark><name>IFC Mall</name><description>Hong Kong
+Google Maps: https://maps.app.goo.gl/dJ9LJGHzNrM2ktGA7
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.158127,22.285887,0</coordinates></Point></Placemark>
+<Placemark><name>Art Lane</name><description>Hong Kong
+Google Maps: https://maps.app.goo.gl/Wyi1LZic9ngnJPpe7
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.141083,22.287563,0</coordinates></Point></Placemark>
+<Placemark><name>The Peak</name><description>Victoria peak
+Google Maps: https://maps.app.goo.gl/ehHKAWuMdyUpzGLZ9
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>114.150146,22.271122,0</coordinates></Point></Placemark>
+<Placemark><name>Victoria Peak</name><description>Victoria peak
+Google Maps: https://maps.app.goo.gl/ocHKXrqdbzXgWPG18
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.145462,22.276037,0</coordinates></Point></Placemark>
+<Placemark><name>Victoria Peak Garden</name><description>Victoria peak
+Google Maps: https://maps.app.goo.gl/hnRA45TfpVWBi4wG7
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.144268,22.273848,0</coordinates></Point></Placemark>
+<Placemark><name>Lugard Road Lookout</name><description>Victoria peak
+Google Maps: https://maps.app.goo.gl/hheH3kSfm76wzxMg8
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.146805,22.27817,0</coordinates></Point></Placemark>
+<Placemark><name>Peak Tower</name><description>Victoria peak
+Google Maps: https://maps.app.goo.gl/9oYzQiesaHTYj3go9
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.149971,22.271227,0</coordinates></Point></Placemark>
+<Placemark><name>Peak Tram: lower station</name><description>Victoria peak
+Google Maps: https://maps.app.goo.gl/TUcmNecrx3B82wk1A
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>114.159508,22.277686,0</coordinates></Point></Placemark>
+<Placemark><name>Monster Building</name><description>Monster Building
+Google Maps: https://maps.app.goo.gl/z4Sqrt44FUUFWxs98
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.212326,22.284199,0</coordinates></Point></Placemark>
+<Placemark><name>Red Incense Burner Summit</name><description>Red Incense Burner Summit and Jardine’s Lookout
+Google Maps: https://maps.app.goo.gl/sFmVtpPosVTvivJJ8
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.196892,22.282179,0</coordinates></Point></Placemark>
+<Placemark><name>Braemar Hill: bus stop</name><description>Red Incense Burner Summit and Jardine’s Lookout
+Google Maps: https://maps.app.goo.gl/anATBq42aXuA73dU6
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>114.198856,22.283419,0</coordinates></Point></Placemark>
+<Placemark><name>Jardine’s Lookout</name><description>Red Incense Burner Summit and Jardine’s Lookout
+Google Maps: https://maps.app.goo.gl/boYoRxLdpd8CMcnv5
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.198326,22.266357,0</coordinates></Point></Placemark>
+<Placemark><name>Quarry Bay: MTR station</name><description>Red Incense Burner Summit and Jardine’s Lookout
+Google Maps: https://maps.app.goo.gl/h1z5L5UU8HCg4Hr39
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>114.209816,22.287954,0</coordinates></Point></Placemark>
+<Placemark><name>Mount Butler</name><description>Red Incense Burner Summit and Jardine’s Lookout
+Google Maps: https://maps.app.goo.gl/j65CVLGDRT1QFP956
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.211113,22.267666,0</coordinates></Point></Placemark>
+<Placemark><name>Chai Wan</name><description>Dragon’s Back
+Google Maps: https://maps.app.goo.gl/2sowEjgybeBbeRcs7
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>114.237038,22.264452,0</coordinates></Point></Placemark>
+<Placemark><name>Big Wave Bay</name><description>Dragon’s Back
+Google Maps: https://maps.app.goo.gl/JeJBtdhUtXMryV6Q7
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.247261,22.246432,0</coordinates></Point></Placemark>
+<Placemark><name>Deep Water Bay</name><description>Dragon’s Back
+Google Maps: https://maps.app.goo.gl/isymnGsgSDk4z9sDA
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.188049,22.243919,0</coordinates></Point></Placemark>
+<Placemark><name>Repulse Bay</name><description>Dragon’s Back
+Google Maps: https://maps.app.goo.gl/9zuSV21BCi8VyfZs5
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.196175,22.236451,0</coordinates></Point></Placemark>
+<Placemark><name>Stanley</name><description>Dragon’s Back
+Google Maps: https://maps.app.goo.gl/fbfNNHvM5s5SQhZJ7
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.214596,22.22055,0</coordinates></Point></Placemark>
+<Placemark><name>Tsim Sha Tsui</name><description>Kowloon
+Google Maps: https://maps.app.goo.gl/BQYL5MYi7TNJR5fP8
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.172173,22.297558,0</coordinates></Point></Placemark>
+<Placemark><name>Tsim Sha Tsui Waterfront</name><description>Kowloon
+Google Maps: https://maps.app.goo.gl/8hL9aDEjfpv6ABKB6
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.178062,22.297009,0</coordinates></Point></Placemark>
+<Placemark><name>Avenue of Stars</name><description>Kowloon
+Google Maps: https://maps.app.goo.gl/aNXMBVnmi8GrXSPR9
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.17511,22.293571,0</coordinates></Point></Placemark>
+<Placemark><name>Hong Kong Cultural Centre</name><description>Kowloon
+Google Maps: https://maps.app.goo.gl/QSeHRVm2kwfdgg4D9
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.170494,22.293648,0</coordinates></Point></Placemark>
+<Placemark><name>Kowloon Park</name><description>Kowloon
+Google Maps: https://maps.app.goo.gl/6zehbYzzKU8FgZsB9
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.17012,22.300587,0</coordinates></Point></Placemark>
+<Placemark><name>Hong Kong Heritage Discovery Centre</name><description>Kowloon
+Google Maps: https://maps.app.goo.gl/Hv4qKfgRYcgpJG4W8
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.169853,22.299308,0</coordinates></Point></Placemark>
+<Placemark><name>Hong Kong Museum of History</name><description>Kowloon
+Google Maps: https://maps.app.goo.gl/1do6qUfrjMRfEAmN8
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.177361,22.302029,0</coordinates></Point></Placemark>
+<Placemark><name>Hong Kong Science Museum</name><description>Kowloon
+Google Maps: https://maps.app.goo.gl/SKiafdPne7gC75Fv6
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.177612,22.301058,0</coordinates></Point></Placemark>
+<Placemark><name>Flower Market Rd</name><description>Kowloon
+Google Maps: https://maps.app.goo.gl/2U3iNNoRZnYtbMNU6
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.171875,22.324859,0</coordinates></Point></Placemark>
+<Placemark><name>Bird Market</name><description>Kowloon
+Google Maps: https://maps.app.goo.gl/WkEw1H8FsHr2zNpR6
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.173546,22.325608,0</coordinates></Point></Placemark>
+<Placemark><name>Dragon Centre</name><description>Kowloon
+Google Maps: https://maps.app.goo.gl/8y62wdbB5nWTMVeTA
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.159859,22.331005,0</coordinates></Point></Placemark>
+<Placemark><name>Garden Hill</name><description>Kowloon
+Google Maps: https://maps.app.goo.gl/dq4dKGo3tH86ZLAA9
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.164024,22.334871,0</coordinates></Point></Placemark>
+<Placemark><name>Choi Hung Estate</name><description>Kowloon
+Google Maps: https://maps.app.goo.gl/E3x9BAJgPFgQ8PhV6
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.207359,22.334595,0</coordinates></Point></Placemark>
+<Placemark><name>Lion Rock</name><description>Lion rock
+Google Maps: https://maps.app.goo.gl/9xHbMZo38jteNpHJ8
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.187019,22.352262,0</coordinates></Point></Placemark>
+<Placemark><name>Wong Tai Sin: MTR station</name><description>Lion rock
+Google Maps: https://maps.app.goo.gl/k6uQixMg43AYsPL88
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>114.194008,22.341572,0</coordinates></Point></Placemark>
+<Placemark><name>Sik Sik Yuen Wong Tai Sin Temple</name><description>Lion rock
+Google Maps: https://maps.app.goo.gl/pQvcJNQ2WEUPqgTv5
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.193661,22.342835,0</coordinates></Point></Placemark>
+<Placemark><name>Suicide Cliff</name><description>Suicide cliff
+Google Maps: https://maps.app.goo.gl/UNJsT49P2WHDSTdQA
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.223061,22.338151,0</coordinates></Point></Placemark>
+<Placemark><name>Bus 26 stop (Suicide Cliff)</name><description>Suicide cliff
+Google Maps: https://maps.app.goo.gl/kMrTkv43hRp5qzGGA
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>114.221741,22.332127,0</coordinates></Point></Placemark>
+<Placemark><name>Kowloon Peak Viewing Point</name><description>Suicide cliff
+Google Maps: https://maps.app.goo.gl/Nrw4zRb6aaw55Cct9
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.221458,22.35308,0</coordinates></Point></Placemark>
+<Placemark><name>Tian Tan Buddha</name><description>Big Buddha and Po Lin Monastery
+Google Maps: https://maps.app.goo.gl/wid3YimBnnDtuSeG9
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>113.905151,22.254107,0</coordinates></Point></Placemark>
+<Placemark><name>Po Lin Monastery</name><description>Big Buddha and Po Lin Monastery
+Google Maps: https://maps.app.goo.gl/Fcgy3qGeT3RGJ1Ae9
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>113.90802,22.255497,0</coordinates></Point></Placemark>
+<Placemark><name>Tung Chung</name><description>Big Buddha and Po Lin Monastery
+Google Maps: https://maps.app.goo.gl/APSi5StBbhnwNxWu9
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>113.941368,22.289244,0</coordinates></Point></Placemark>
+<Placemark><name>Tung Chung: Ngong Ping 360 cable car</name><description>Big Buddha and Po Lin Monastery
+Google Maps: https://maps.app.goo.gl/eB8513frjitpXW1o9
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>113.938515,22.290277,0</coordinates></Point></Placemark>
+<Placemark><name>Tai O</name><description>Big Buddha and Po Lin Monastery
+Google Maps: https://maps.app.goo.gl/h1VMmNDCh4VfhzTh8
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>113.867069,22.252101,0</coordinates></Point></Placemark>
+<Placemark><name>Hong Kong Disneyland</name><description>Hong Kong Disneyland
+Google Maps: https://maps.app.goo.gl/o9mdmUDhQNFw9poy5
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.041363,22.313081,0</coordinates></Point></Placemark>
+<Placemark><name>Hong Kong</name><description>How to Get to Hong Kong
+Google Maps: https://maps.app.goo.gl/VHRSPwHhQdvByQ1w5
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>114.158073,22.284717,0</coordinates></Point></Placemark>
+<Placemark><name>Taipa Houses</name><description>Taipa
+Google Maps: https://maps.app.goo.gl/QSoByyVXefdAEy159
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>113.559586,22.153793,0</coordinates></Point></Placemark>
+<Placemark><name>Miradouro da Colina da Taipa Grande</name><description>Taipa
+Google Maps: https://maps.app.goo.gl/efeHZeCqACrEnKZt8
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>113.561504,22.15553,0</coordinates></Point></Placemark>
+<Placemark><name>Lord Stow’s</name><description>Taipa
+Google Maps: https://maps.app.goo.gl/skbcrpZ2DLxWyPXp7
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>113.55706,22.153467,0</coordinates></Point></Placemark>
+<Placemark><name>Sands Macao</name><description>Taipa
+Google Maps: https://maps.app.goo.gl/X5cEDzbSxpmYsq2s9
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>113.554909,22.190943,0</coordinates></Point></Placemark>
+<Placemark><name>Museu Do Grande Premio</name><description>Macau
+Google Maps: https://maps.app.goo.gl/BJFuLaNPw8tnjgtW9
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>113.552994,22.194899,0</coordinates></Point></Placemark>
+<Placemark><name>Fortaleza do Monte</name><description>Macau
+Google Maps: https://maps.app.goo.gl/KsVC81yAJKpzPUMS6
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>113.542137,22.196998,0</coordinates></Point></Placemark>
+<Placemark><name>Ruins of St. Paul’s</name><description>Macau
+Google Maps: https://maps.app.goo.gl/szthpYvJ4ak3aLtH7
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>113.540855,22.197456,0</coordinates></Point></Placemark>
+<Placemark><name>St. Dominic’s Church</name><description>Macau
+Google Maps: https://maps.app.goo.gl/yqUkiFPjwtMQi8qQ7
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>113.540413,22.194664,0</coordinates></Point></Placemark>
+<Placemark><name>Senado Square</name><description>Macau
+Google Maps: https://maps.app.goo.gl/PRD85WeM9EqvXiiu9
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>113.53978,22.193547,0</coordinates></Point></Placemark>
+<Placemark><name>St. Augustine’s Church</name><description>Macau
+Google Maps: https://maps.app.goo.gl/uRKLSCdo5KmneYVP9
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>113.538376,22.192242,0</coordinates></Point></Placemark>
+<Placemark><name>St. Lawrence’s Church</name><description>Macau
+Google Maps: https://maps.app.goo.gl/pPN4Q2snTpvyKrxt8
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>113.536736,22.190606,0</coordinates></Point></Placemark>
+<Placemark><name>Mandarin’s House</name><description>Macau
+Google Maps: https://maps.app.goo.gl/zy9jhLZZEMkd1nev8
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>113.534882,22.188704,0</coordinates></Point></Placemark>
+<Placemark><name>Moorish Barracks</name><description>Macau
+Google Maps: https://maps.app.goo.gl/pnQ3ZxD8ampMVYy16
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>113.532616,22.187412,0</coordinates></Point></Placemark>
+<Placemark><name>Macau Tower</name><description>Macau
+Google Maps: https://maps.app.goo.gl/dpu2PbK4vKZruFEr6
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>113.536789,22.179812,0</coordinates></Point></Placemark>
+<Placemark><name>City of Dreams</name><description>Macau
+Google Maps: https://maps.app.goo.gl/M5Mumqk5uw1sEgoA7
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>113.566509,22.149169,0</coordinates></Point></Placemark>
+<Placemark><name>Cheoc Van</name><description>Coloane
+Google Maps: https://maps.app.goo.gl/SBX7yqHNQtUqfpV67
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>113.559975,22.112932,0</coordinates></Point></Placemark>
+<Placemark><name>Hac Sa</name><description>Coloane
+Google Maps: https://maps.app.goo.gl/7nZ2zi7R5nCxmCve9
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>113.570904,22.121445,0</coordinates></Point></Placemark>
+<Placemark><name>Hong Kong-Macau Ferry Terminal</name><description>How to Get to Macau
+Google Maps: https://maps.app.goo.gl/NUdt368tJoykF7818
+Guide: https://ilbackpacker.it/en/destinations-en/hong-kong/hong-kong/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>114.152069,22.288724,0</coordinates></Point></Placemark>
+</Document>
+</kml>

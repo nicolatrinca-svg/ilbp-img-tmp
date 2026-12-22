@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Morocco – Il Backpacker</name>
+<description>The places mentioned in the guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/
+Positions: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Kasbah des Oudaias</name><description>Kasbah des Oudaias and Andalusian Gardens
+Google Maps: https://goo.gl/maps/d1L86bijCLoZGsRs9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-6.835848,34.031656,0</coordinates></Point></Placemark>
+<Placemark><name>Plateforme du Sémaphore</name><description>Kasbah des Oudaias and Andalusian Gardens
+Google Maps: https://maps.app.goo.gl/CAvmiCuiXyQoZ9BZ8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-6.83534,34.033117,0</coordinates></Point></Placemark>
+<Placemark><name>Andalusian Gardens</name><description>Kasbah des Oudaias and Andalusian Gardens
+Google Maps: https://goo.gl/maps/g4na7Fmzy9oWDZPG7
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-6.835378,34.030052,0</coordinates></Point></Placemark>
+<Placemark><name>Hassan Tower</name><description>Hassan Tower and Mausoleum of Mohammed V
+Google Maps: https://goo.gl/maps/1c4uvD7EUuQjwzA69
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-6.822789,34.024136,0</coordinates></Point></Placemark>
+<Placemark><name>Mausoleum of Mohammed V</name><description>Hassan Tower and Mausoleum of Mohammed V
+Google Maps: https://goo.gl/maps/r8Ayz2w46UPnnYL8A
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-6.821453,34.022635,0</coordinates></Point></Placemark>
+<Placemark><name>Chellah</name><description>Chellah
+Google Maps: https://goo.gl/maps/7AawXBrgxskyn6Sg8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-6.820509,34.006639,0</coordinates></Point></Placemark>
+<Placemark><name>Quai de Bouregreg</name><description>Salé
+Google Maps: https://goo.gl/maps/TcTEkdgr923uqhmo8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-6.831553,34.028116,0</coordinates></Point></Placemark>
+<Placemark><name>Salé Medersa</name><description>Salé
+Google Maps: https://goo.gl/maps/1Bkt6TQPpGXA462q9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-6.827254,34.039965,0</coordinates></Point></Placemark>
+<Placemark><name>Bouknadel Exotic Gardens</name><description>Salé
+Google Maps: https://goo.gl/maps/yJAcS6hSqx3qPe966
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-6.764915,34.093889,0</coordinates></Point></Placemark>
+<Placemark><name>Rabat Zoo</name><description>Salé
+Google Maps: https://goo.gl/maps/TcFT3viGVjhzk5p27
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-6.896257,33.954021,0</coordinates></Point></Placemark>
+<Placemark><name>Rabat Ville station</name><description>Salé
+Google Maps: https://goo.gl/maps/yH5qAKfymD5g8CdJA
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-6.837054,34.016001,0</coordinates></Point></Placemark>
+<Placemark><name>Rabat Agdal station</name><description>Salé
+Google Maps: https://goo.gl/maps/NQfUyQZSZEeJFTcw8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-6.85754,34.001072,0</coordinates></Point></Placemark>
+<Placemark><name>Petit Socco</name><description>Medina
+Google Maps: https://goo.gl/maps/xd11FLY6dcgwUWC7A
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.810578,35.785526,0</coordinates></Point></Placemark>
+<Placemark><name>Tomb of Ibn Battuta</name><description>Medina
+Google Maps: https://goo.gl/maps/RHehAJmWBcNYtRVK6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.814402,35.787367,0</coordinates></Point></Placemark>
+<Placemark><name>Bab Al Bahr</name><description>Kasbah
+Google Maps: https://goo.gl/maps/KHaCySeyGUoXcWfW9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-5.812021,35.788973,0</coordinates></Point></Placemark>
+<Placemark><name>Sidi Bou Abib mosque</name><description>Place du 9 Avril 1947 (Grand Socco)
+Google Maps: https://goo.gl/maps/LLgMuZFqEFXXx4wM9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-5.81416,35.78404,0</coordinates></Point></Placemark>
+<Placemark><name>Cinema Rif</name><description>Place du 9 Avril 1947 (Grand Socco)
+Google Maps: https://goo.gl/maps/6APwobwBbYrz1rsf8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.813085,35.78396,0</coordinates></Point></Placemark>
+<Placemark><name>St. Andrew’s Church</name><description>Place du 9 Avril 1947 (Grand Socco)
+Google Maps: https://goo.gl/maps/aWxGps9sD7SaoB9TA
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.814565,35.783516,0</coordinates></Point></Placemark>
+<Placemark><name>Mendoubia Gardens</name><description>Place du 9 Avril 1947 (Grand Socco)
+Google Maps: https://goo.gl/maps/Boutk5BXYv7eS6fm8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-5.814451,35.785139,0</coordinates></Point></Placemark>
+<Placemark><name>Cafe Hafa</name><description>Phoenician Tombs and Cafe Hafa
+Google Maps: https://maps.app.goo.gl/2Vf7yA13heAwCfnk6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>-5.82183,35.791346,0</coordinates></Point></Placemark>
+<Placemark><name>American Legation</name><description>American Legation
+Google Maps: https://goo.gl/maps/t5mtoDCW8o2RW6kW8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.810697,35.783861,0</coordinates></Point></Placemark>
+<Placemark><name>Musée de la Fondation Lorin</name><description>Fondation Lorin
+Google Maps: https://goo.gl/maps/tVEJ7GGexSzoZ8raA
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.811877,35.784487,0</coordinates></Point></Placemark>
+<Placemark><name>Cervantes Grand Theater</name><description>Sour Al Maâgazine
+Google Maps: https://goo.gl/maps/c1yAMDaor9w6giUT9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.81078,35.782007,0</coordinates></Point></Placemark>
+<Placemark><name>Caves of Hercules</name><description>Caves of Hercules and Cape Spartel
+Google Maps: https://goo.gl/maps/EittXKx6FPtsf8WY6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-5.939143,35.759809,0</coordinates></Point></Placemark>
+<Placemark><name>Al Kamra Tower</name><description>Asilah
+Google Maps: https://maps.app.goo.gl/L45tPmv8VPHaWYUa6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-6.037789,35.466248,0</coordinates></Point></Placemark>
+<Placemark><name>Cap Malabata</name><description>Asilah
+Google Maps: https://goo.gl/maps/bjKdDtQQnokU6HeQ7
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.74807,35.816742,0</coordinates></Point></Placemark>
+<Placemark><name>Tangier railway station</name><description>Asilah
+Google Maps: https://goo.gl/maps/vQG3qSFsR2hw5ys36
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-5.785353,35.770042,0</coordinates></Point></Placemark>
+<Placemark><name>Royal Palace of Tétouan</name><description>Royal Palace and Mohammed V Street
+Google Maps: https://goo.gl/maps/yrPPNogbZCUiibV39
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.369312,35.570694,0</coordinates></Point></Placemark>
+<Placemark><name>Chefchaouen: blue gate</name><description>Medina
+Google Maps: https://goo.gl/maps/ZhAE1NZyHdmvP9Xr7
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.264145,35.169602,0</coordinates></Point></Placemark>
+<Placemark><name>Chefchaouen Kasbah</name><description>Kasbah
+Google Maps: https://goo.gl/maps/gCD3rL7DTX4FAucB7
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.261974,35.168531,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza Uta el Hammam</name><description>Kasbah
+Google Maps: https://goo.gl/maps/zS1yTAPy76Tgwn9b6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.262229,35.168785,0</coordinates></Point></Placemark>
+<Placemark><name>Jemaa Bouzafar mosque</name><description>Spanish Mosque
+Google Maps: https://goo.gl/maps/dH9YHQaniGTuCDab9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.255587,35.165663,0</coordinates></Point></Placemark>
+<Placemark><name>Bab El Onsar</name><description>Spanish Mosque
+Google Maps: https://goo.gl/maps/FVB8ERkQnzK9pqY78
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.257481,35.170767,0</coordinates></Point></Placemark>
+<Placemark><name>Ras El Ma spring</name><description>Spanish Mosque
+Google Maps: https://goo.gl/maps/2jGfSmsd2kGXDdkn9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-5.25536,35.172419,0</coordinates></Point></Placemark>
+<Placemark><name>God’s Bridge</name><description>Akchour
+Google Maps: https://goo.gl/maps/zYvuS6EJ5QdmZbfx5
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.175626,35.228359,0</coordinates></Point></Placemark>
+<Placemark><name>Grand Cascade</name><description>Akchour
+Google Maps: https://goo.gl/maps/BVgAcFMZRtsiUy366
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-5.138443,35.218271,0</coordinates></Point></Placemark>
+<Placemark><name>Restaurant Bab Ssour</name><description>Jebel El-Kelaa
+Google Maps: https://goo.gl/maps/A1PibcE4Jw6QozD6A
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>-5.263279,35.167162,0</coordinates></Point></Placemark>
+<Placemark><name>Qarawiyyin Mosque</name><description>Medina
+Google Maps: https://goo.gl/maps/exneNDaVLrshNDmE6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-4.973364,34.064932,0</coordinates></Point></Placemark>
+<Placemark><name>Mausoleum of Moulay Idriss II</name><description>Medina
+Google Maps: https://goo.gl/maps/Ambb9fGRnPfCrcN8A
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-4.974729,34.064848,0</coordinates></Point></Placemark>
+<Placemark><name>Bab Boujloud (Blue Gate)</name><description>Medina
+Google Maps: https://goo.gl/maps/RcEFv7A51MsUS5dh8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-4.984056,34.061647,0</coordinates></Point></Placemark>
+<Placemark><name>Bab Ftouh</name><description>Medina
+Google Maps: https://goo.gl/maps/yJaij5nuzxS1AcyK8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-4.965318,34.059904,0</coordinates></Point></Placemark>
+<Placemark><name>Al Attarine Madrasa</name><description>Al Attarine Madrasa
+Google Maps: https://goo.gl/maps/K9hk9ddUPNTQCxJ97
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-4.973642,34.065218,0</coordinates></Point></Placemark>
+<Placemark><name>Bou Inania Madrasa</name><description>Bou Inania Madrasa
+Google Maps: https://goo.gl/maps/e5KpGGwfibjV4sMW8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-4.982785,34.062222,0</coordinates></Point></Placemark>
+<Placemark><name>Sidi Moussa Tannery</name><description>Tanneries
+Google Maps: https://goo.gl/maps/hPzPAEfgCXXSKBch7
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-4.975915,34.064245,0</coordinates></Point></Placemark>
+<Placemark><name>Chouara Tannery</name><description>Tanneries
+Google Maps: https://goo.gl/maps/VVAS1exWcRxdiP4v5
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-4.970934,34.065935,0</coordinates></Point></Placemark>
+<Placemark><name>Sidi Moussa: terrace with a view</name><description>Tanneries
+Google Maps: https://goo.gl/maps/Kq1DmYL8ANqZNAbY6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-4.975835,34.063915,0</coordinates></Point></Placemark>
+<Placemark><name>Chouara: terrace with a view</name><description>Tanneries
+Google Maps: https://goo.gl/maps/Afza6Rrsct5Q6Fsq8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-4.97102,34.066155,0</coordinates></Point></Placemark>
+<Placemark><name>Dar Batha Museum</name><description>Dar Batha Museum
+Google Maps: https://goo.gl/maps/QTSeYPtJchcfzZt16
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-4.982955,34.06027,0</coordinates></Point></Placemark>
+<Placemark><name>Borj Sud</name><description>Borj Sud and Borj Nord
+Google Maps: https://goo.gl/maps/qz9pJUtCefLsF7Z9A
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-4.970309,34.054152,0</coordinates></Point></Placemark>
+<Placemark><name>Borj Nord</name><description>Borj Sud and Borj Nord
+Google Maps: https://goo.gl/maps/aXHuVUXkQ3egPdH48
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-4.984918,34.067179,0</coordinates></Point></Placemark>
+<Placemark><name>Tombs of the Merenids</name><description>Borj Sud and Borj Nord
+Google Maps: https://goo.gl/maps/WcaB7GGCqcTYKxgc8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-4.979431,34.069847,0</coordinates></Point></Placemark>
+<Placemark><name>Jnan Sbil</name><description>Jnan Sbil or Parc de Boujloud
+Google Maps: https://goo.gl/maps/hLte6prvJKWbmUTg6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-4.988114,34.059282,0</coordinates></Point></Placemark>
+<Placemark><name>Place des Alaouites</name><description>Jewish Quarter
+Google Maps: https://goo.gl/maps/K24JdwqRinsTMFVD7
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-4.994129,34.052395,0</coordinates></Point></Placemark>
+<Placemark><name>Aben Danan Synagogue</name><description>Jewish Quarter
+Google Maps: https://goo.gl/maps/76tmZ1emkYg1UuZ56
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-4.991694,34.052683,0</coordinates></Point></Placemark>
+<Placemark><name>Fez Jewish cemetery</name><description>Jewish Quarter
+Google Maps: https://goo.gl/maps/abjAVqEzABPTcpFz5
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-4.991714,34.051701,0</coordinates></Point></Placemark>
+<Placemark><name>Fez railway station</name><description>Jewish Quarter
+Google Maps: https://goo.gl/maps/TL7ctvM3CHzzCGGL9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-5.005367,34.047268,0</coordinates></Point></Placemark>
+<Placemark><name>Fez: Supratours buses</name><description>Jewish Quarter
+Google Maps: https://goo.gl/maps/67adoVh8MePYeQBz9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-5.004385,34.045832,0</coordinates></Point></Placemark>
+<Placemark><name>Fez: CTM buses</name><description>Jewish Quarter
+Google Maps: https://goo.gl/maps/u2jGDzmRdVt1wzh58
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-4.996449,34.031488,0</coordinates></Point></Placemark>
+<Placemark><name>Lahdim Square</name><description>Medina
+Google Maps: https://goo.gl/maps/JKEKR6NFAJcurTcw5
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.565644,33.893171,0</coordinates></Point></Placemark>
+<Placemark><name>Bab Mansour</name><description>Medina
+Google Maps: https://goo.gl/maps/K3GCE8waVzVwP4pF8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.564639,33.892611,0</coordinates></Point></Placemark>
+<Placemark><name>Bab el Khemis</name><description>Medina
+Google Maps: https://goo.gl/maps/hNwnauChmS3s4uvA9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.572378,33.891218,0</coordinates></Point></Placemark>
+<Placemark><name>Bassin Souani</name><description>Royal Stables (Heri es-Souani)
+Google Maps: https://goo.gl/maps/BAmpwg3s9GnCBcxaA
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.559321,33.881968,0</coordinates></Point></Placemark>
+<Placemark><name>Gare de Meknès-Amir Abdelkader</name><description>Mausoleum of Moulay Ismail
+Google Maps: https://goo.gl/maps/KpVg5c41dC6rQAzf9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-5.545529,33.899736,0</coordinates></Point></Placemark>
+<Placemark><name>Gare Meknès-Ville</name><description>Mausoleum of Moulay Ismail
+Google Maps: https://goo.gl/maps/W2EczdS7YK3XzF3q9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-5.531946,33.89694,0</coordinates></Point></Placemark>
+<Placemark><name>Meknes: CTM buses</name><description>Mausoleum of Moulay Ismail
+Google Maps: https://goo.gl/maps/dRm7ecJvKRAiyq4w9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-5.536739,33.897665,0</coordinates></Point></Placemark>
+<Placemark><name>La Grande Terrasse</name><description>What to do and see in Moulay Idriss Zerhoun
+Google Maps: https://goo.gl/maps/ApXF2c5PGf8pPses5
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-5.520683,34.054583,0</coordinates></Point></Placemark>
+<Placemark><name>Mahkama du Pacha</name><description>Mahkama du Pacha and Royal Palace
+Google Maps: https://goo.gl/maps/R9onTXyxWJoUgYJt5
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-7.606455,33.57881,0</coordinates></Point></Placemark>
+<Placemark><name>Habous market</name><description>Mahkama du Pacha and Royal Palace
+Google Maps: https://goo.gl/maps/1VuqXKdBx81hcmCu9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-7.606391,33.577457,0</coordinates></Point></Placemark>
+<Placemark><name>Mohammed V Square</name><description>Mahkama du Pacha and Royal Palace
+Google Maps: https://goo.gl/maps/ewYyq43uiagmG9tz8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-7.618485,33.59127,0</coordinates></Point></Placemark>
+<Placemark><name>Sidi Abderrahman</name><description>Mahkama du Pacha and Royal Palace
+Google Maps: https://goo.gl/maps/2pF6sGgEc5vrj6H4A
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-7.704319,33.582535,0</coordinates></Point></Placemark>
+<Placemark><name>Morocco Mall</name><description>Mahkama du Pacha and Royal Palace
+Google Maps: https://goo.gl/maps/wsz91XQbH9TjVHpZ8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-7.707998,33.575407,0</coordinates></Point></Placemark>
+<Placemark><name>Casa Port station</name><description>Mahkama du Pacha and Royal Palace
+Google Maps: https://goo.gl/maps/FaXd9HuXTKC3D23E6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-7.612313,33.59938,0</coordinates></Point></Placemark>
+<Placemark><name>Casa Voyageurs station</name><description>Mahkama du Pacha and Royal Palace
+Google Maps: https://goo.gl/maps/4ikFjgk1fAXuYrxw6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-7.590047,33.589994,0</coordinates></Point></Placemark>
+<Placemark><name>Casablanca: CTM buses</name><description>Mahkama du Pacha and Royal Palace
+Google Maps: https://goo.gl/maps/XKN7K3KR5sf8NB3A8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-7.611435,33.59606,0</coordinates></Point></Placemark>
+<Placemark><name>Djemaa El-Fna Square</name><description>Medina
+Google Maps: https://goo.gl/maps/ug8hD14m6W3zJ3TG9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-7.989239,31.625821,0</coordinates></Point></Placemark>
+<Placemark><name>Café Glacier</name><description>Medina
+Google Maps: https://goo.gl/maps/hnLtuaxrwVuCscnb8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>-7.988489,31.625412,0</coordinates></Point></Placemark>
+<Placemark><name>Koutoubia Mosque</name><description>Medina
+Google Maps: https://goo.gl/maps/9dUox7bqUUF5fd1W6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-7.993658,31.623808,0</coordinates></Point></Placemark>
+<Placemark><name>Parc Lalla Hasna</name><description>Medina
+Google Maps: https://goo.gl/maps/s7stH2pCaW4JEfKr5
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-7.995008,31.623178,0</coordinates></Point></Placemark>
+<Placemark><name>Ben Youssef Madrasa</name><description>Madrasa Ben Youssef
+Google Maps: https://goo.gl/maps/ez5k2meYYBKhQSf18
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-7.985964,31.631947,0</coordinates></Point></Placemark>
+<Placemark><name>Ali Ben Youssef Mosque</name><description>Madrasa Ben Youssef
+Google Maps: https://goo.gl/maps/nqj4gK6Cq44xTSGb6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-7.987162,31.631952,0</coordinates></Point></Placemark>
+<Placemark><name>Saadian Tombs</name><description>Saadian Tombs
+Google Maps: https://goo.gl/maps/BxBcK2pQqVTygLdP6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-7.988872,31.617237,0</coordinates></Point></Placemark>
+<Placemark><name>Bab Agnaou</name><description>Saadian Tombs
+Google Maps: https://goo.gl/maps/AVuU62GTNVGHFf3w6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-7.99074,31.617565,0</coordinates></Point></Placemark>
+<Placemark><name>Marrakech Jewish cemetery</name><description>Jewish Quarter
+Google Maps: https://goo.gl/maps/zG4dHRiBesV4yQc2A
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-7.978947,31.620073,0</coordinates></Point></Placemark>
+<Placemark><name>Majorelle Garden</name><description>Majorelle Gardens
+Google Maps: https://goo.gl/maps/kXkjEQwdR7GHuvaW9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-8.002916,31.641368,0</coordinates></Point></Placemark>
+<Placemark><name>Berbère Museum</name><description>Majorelle Gardens
+Google Maps: https://goo.gl/maps/XiLBRUzyqLWmQNL26
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-8.002864,31.641867,0</coordinates></Point></Placemark>
+<Placemark><name>Le Jardin Secret</name><description>Le Jardin Secret
+Google Maps: https://goo.gl/maps/QXj87XC1VDzQEiVb7
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-7.989934,31.630873,0</coordinates></Point></Placemark>
+<Placemark><name>Dar Si Saïd Museum</name><description>Dar Si Saïd Museum
+Google Maps: https://goo.gl/maps/8DigEe8f1vgkE2Eh8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-7.983915,31.62323,0</coordinates></Point></Placemark>
+<Placemark><name>Marrakech tanneries</name><description>Tanneries
+Google Maps: https://goo.gl/maps/JvifMYM79GjhhPPs8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-7.97847,31.633594,0</coordinates></Point></Placemark>
+<Placemark><name>Marrakech railway station</name><description>Agafay Desert
+Google Maps: https://goo.gl/maps/eu1GhVySAnTiqZ687
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-8.017673,31.63043,0</coordinates></Point></Placemark>
+<Placemark><name>Marrakech: Supratours buses</name><description>Agafay Desert
+Google Maps: https://goo.gl/maps/wa7pUY6CzGc8e3oV7
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-8.018978,31.629787,0</coordinates></Point></Placemark>
+<Placemark><name>Marrakech: CTM buses</name><description>Agafay Desert
+Google Maps: https://goo.gl/maps/zizbqUnhWTtKVS5w7
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-8.020284,31.626801,0</coordinates></Point></Placemark>
+<Placemark><name>Azzaden Trekking Lodge</name><description>Tizi Oussem
+Google Maps: https://goo.gl/maps/93GsoSWFVzNXAZZ37
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>-7.974658,31.133968,0</coordinates></Point></Placemark>
+<Placemark><name>Igholiden Waterfall</name><description>Tizi Oussem
+Google Maps: https://goo.gl/maps/A7kaGKB6gd3ccVha8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-7.967165,31.087149,0</coordinates></Point></Placemark>
+<Placemark><name>Marrakech: shared taxis</name><description>Tacheddirt
+Google Maps: https://goo.gl/maps/pVM21Td4neHvr9XX8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-7.990108,31.622015,0</coordinates></Point></Placemark>
+<Placemark><name>Skala Du Port</name><description>Medina
+Google Maps: https://goo.gl/maps/tSoQmoxuV44s8RGWA
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-9.773953,31.509938,0</coordinates></Point></Placemark>
+<Placemark><name>Place Moulay Hassan</name><description>Medina
+Google Maps: https://goo.gl/maps/bKX48khC53UjpbNu8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-9.772412,31.511679,0</coordinates></Point></Placemark>
+<Placemark><name>Bab El Marsa</name><description>Medina
+Google Maps: https://goo.gl/maps/FGJGrEe9rsXVkz988
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-9.773658,31.510052,0</coordinates></Point></Placemark>
+<Placemark><name>Dar Sultan Palace</name><description>Dar Sultan
+Google Maps: https://goo.gl/maps/W4tGYQ3iLabBwzjP7
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-9.769114,31.483639,0</coordinates></Point></Placemark>
+<Placemark><name>Essaouira: Supratours buses</name><description>Dar Sultan
+Google Maps: https://goo.gl/maps/o4pL6AdQ4n7aVQwT9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-9.767053,31.510889,0</coordinates></Point></Placemark>
+<Placemark><name>Essaouira: bus to Agadir</name><description>Paradise Valley
+Google Maps: https://goo.gl/maps/sHaRwa5fpZdkjcHR9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-9.758972,31.517179,0</coordinates></Point></Placemark>
+<Placemark><name>Agadir bus station</name><description>Paradise Valley
+Google Maps: https://goo.gl/maps/Ko3QREhX26nHLPaU7
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-9.565467,30.415882,0</coordinates></Point></Placemark>
+<Placemark><name>Old Agadir Kasbah (Oufella)</name><description>Kasbah
+Google Maps: https://maps.app.goo.gl/yLSWP7YX8Zda6bdM9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-9.624138,30.429224,0</coordinates></Point></Placemark>
+<Placemark><name>Ouarzazate bus station</name><description>What to do and see in Aït-Benhaddou
+Google Maps: https://goo.gl/maps/JGSiBNQ9ReqgDynS7
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-6.92903,30.925697,0</coordinates></Point></Placemark>
+<Placemark><name>Junction for Aït-Benhaddou</name><description>What to do and see in Aït-Benhaddou
+Google Maps: https://goo.gl/maps/GWjofdxDBG3EVY2n8
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-7.104301,30.974819,0</coordinates></Point></Placemark>
+<Placemark><name>CLA Studios</name><description>What to do and see in Ouarzazate
+Google Maps: https://goo.gl/maps/zA45GvV3VnzTm99LA
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-6.986285,30.941854,0</coordinates></Point></Placemark>
+<Placemark><name>Oasis de Fint</name><description>What to do and see in Ouarzazate
+Google Maps: https://goo.gl/maps/SF2ErjBMY1PzVo2e7
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-6.949402,30.821394,0</coordinates></Point></Placemark>
+<Placemark><name>Noor solar park</name><description>What to do and see in Ouarzazate
+Google Maps: https://goo.gl/maps/2YZvouogQeVwEMvU9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-6.862917,31.00934,0</coordinates></Point></Placemark>
+<Placemark><name>Les Pattes de Singe</name><description>What to do and see in the Dades Gorge
+Google Maps: https://goo.gl/maps/RmPMXL7gLqRQi3go6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.970463,31.449371,0</coordinates></Point></Placemark>
+<Placemark><name>Boumalne Dades: Grand Taxi</name><description>Canyon de Sidi Boubkere
+Google Maps: https://goo.gl/maps/mAiqkMvcyiG6QxYY9
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-5.985613,31.371714,0</coordinates></Point></Placemark>
+<Placemark><name>Dadès Gorges: roundabout</name><description>Canyon de Sidi Boubkere
+Google Maps: https://goo.gl/maps/vuiqZFGhJPQ1iKD4A
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-5.99253,31.375092,0</coordinates></Point></Placemark>
+<Placemark><name>Lagzira Beach</name><description>Plage Lagzira
+Google Maps: https://goo.gl/maps/aQL9x4KFJziXoAPR6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-10.121602,29.439882,0</coordinates></Point></Placemark>
+<Placemark><name>El Jadida: Cité Portugaise</name><description>El Jadida
+Google Maps: https://goo.gl/maps/by6HCqzXPoKepdME6
+Guide: https://ilbackpacker.it/en/destinations-en/backpacking-morocco/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-8.502332,33.256796,0</coordinates></Point></Placemark>
+</Document>
+</kml>

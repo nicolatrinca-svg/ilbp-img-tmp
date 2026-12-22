@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Lanzarote – Il Backpacker</name>
+<description>The places mentioned in the guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/
+Positions: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Punta Pechiguera lighthouse</name><description>What to do and see in Playa Blanca
+Google Maps: https://goo.gl/maps/gvB4c4FhNnt8wWgj6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.872266,28.855442,0</coordinates></Point></Placemark>
+<Placemark><name>Playa Flamingo</name><description>What to do and see in Playa Blanca
+Google Maps: https://goo.gl/maps/CBXCcigLg46JNvRt8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.842033,28.857633,0</coordinates></Point></Placemark>
+<Placemark><name>Playa Dorada</name><description>What to do and see in Playa Blanca
+Google Maps: https://goo.gl/maps/FCuXuiLzwzRxL8es8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.823342,28.861884,0</coordinates></Point></Placemark>
+<Placemark><name>Playa Mujeres</name><description>What to do and see in Playa Blanca
+Google Maps: https://goo.gl/maps/V8jBTnM7kYEk9uuT9
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.792911,28.853037,0</coordinates></Point></Placemark>
+<Placemark><name>Playa Caleton del Cobre</name><description>What to do and see in Playa Blanca
+Google Maps: https://goo.gl/maps/uBBWfuUGhVKmszJ89
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.791657,28.850921,0</coordinates></Point></Placemark>
+<Placemark><name>Playa Caleton San Marcial</name><description>What to do and see in Playa Blanca
+Google Maps: https://goo.gl/maps/CQYy3KuRvuysrXwRA
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.791228,28.850146,0</coordinates></Point></Placemark>
+<Placemark><name>Playa del Pozo</name><description>What to do and see in Playa Blanca
+Google Maps: https://goo.gl/maps/kpPx8XYix1UMU3zr5
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.789203,28.847017,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de la Cera</name><description>What to do and see in Playa Blanca
+Google Maps: https://goo.gl/maps/m8t5WgaLryrc49av8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.788828,28.844643,0</coordinates></Point></Placemark>
+<Placemark><name>Playa del Papagayo</name><description>What to do and see in Playa Blanca
+Google Maps: https://goo.gl/maps/WwYR81gdaKmLUdnS6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.788289,28.842462,0</coordinates></Point></Placemark>
+<Placemark><name>Playa Caleta de Congrio</name><description>What to do and see in Playa Blanca
+Google Maps: https://goo.gl/maps/fUjzLgYW4KH2cAj36
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.784182,28.842926,0</coordinates></Point></Placemark>
+<Placemark><name>Salinas de Janubio</name><description>Las Salinas de Janubio
+Google Maps: https://goo.gl/maps/sxvgxefZvWWNzC26A
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.819431,28.941921,0</coordinates></Point></Placemark>
+<Placemark><name>Playa del Janubio</name><description>Las Salinas de Janubio
+Google Maps: https://goo.gl/maps/mQuVhuwDE3F7iU9u6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.830635,28.934603,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de la Madera</name><description>El Golfo
+Google Maps: https://goo.gl/maps/a9by77eLPWJKWiCj7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.774765,29.06217,0</coordinates></Point></Placemark>
+<Placemark><name>El Golfo: parking</name><description>El Golfo
+Google Maps: https://goo.gl/maps/PAsFBPpf9PMZ6mKN8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-13.831366,28.984812,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza de Los Remedios</name><description>Yaiza
+Google Maps: https://goo.gl/maps/tH1TtYsf1ZkxASZFA
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-13.765422,28.952082,0</coordinates></Point></Placemark>
+<Placemark><name>Playa la Casa</name><description>Playa Quemada
+Google Maps: https://goo.gl/maps/9ZQBdNGKyPxqdYPz6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.745896,28.890759,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de la Arena</name><description>Playa Quemada
+Google Maps: https://goo.gl/maps/n9C3j2FAvobjjEDu7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.738574,28.904991,0</coordinates></Point></Placemark>
+<Placemark><name>Timanfaya: entrance</name><description>Parque Nacional Timanfaya
+Google Maps: https://goo.gl/maps/iYYGmqXHfEfMJhCq8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-13.734509,29.010034,0</coordinates></Point></Placemark>
+<Placemark><name>Timanfaya: Centro de Visitantes</name><description>Parque Nacional Timanfaya
+Google Maps: https://goo.gl/maps/SSoibWb3VAADusfp7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-13.703741,29.033044,0</coordinates></Point></Placemark>
+<Placemark><name>Montaña Colorada</name><description>Montaña Colorada
+Google Maps: https://goo.gl/maps/9J63WDyTsYcSkDEj9
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.682981,29.004803,0</coordinates></Point></Placemark>
+<Placemark><name>Caldera de los Cuervos: parking</name><description>Montaña de las Lapas o del Cuervo
+Google Maps: https://goo.gl/maps/FGjY8ZtbDmRqYj159
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-13.684643,28.996566,0</coordinates></Point></Placemark>
+<Placemark><name>Cueva de Las Palomas</name><description>Montaña de la pena de Santa Catalina
+Google Maps: https://goo.gl/maps/zGoZkt3jAXRPNp8Z6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.659553,29.011259,0</coordinates></Point></Placemark>
+<Placemark><name>Playa Reducto</name><description>Arrecife
+Google Maps: https://goo.gl/maps/qiXQKTFrApEwwmUD9
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.560492,28.957642,0</coordinates></Point></Placemark>
+<Placemark><name>Castillo de San Gabriel</name><description>Arrecife
+Google Maps: https://goo.gl/maps/NGvLDHCVKud1HvCk8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-13.54762,28.956385,0</coordinates></Point></Placemark>
+<Placemark><name>Arrecife: old port</name><description>Arrecife
+Google Maps: https://goo.gl/maps/PMhRABvfKRRqtT4c6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-13.548618,28.961904,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de las Cucharas</name><description>Arrecife
+Google Maps: https://goo.gl/maps/BfsMEJYvAQKs4YtS6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.488338,28.99827,0</coordinates></Point></Placemark>
+<Placemark><name>Iglesia de Nuestra Señora de Guadalupe</name><description>Teguise
+Google Maps: https://goo.gl/maps/87PM9i9XhUHP5Ahd9
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-13.560974,29.058603,0</coordinates></Point></Placemark>
+<Placemark><name>Teguise: Sunday market</name><description>Teguise
+Google Maps: https://goo.gl/maps/xfU4pPZw3enHE8Fu6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-13.560337,29.059925,0</coordinates></Point></Placemark>
+<Placemark><name>Cueva de Las Cabras</name><description>Caleta de Famara
+Google Maps: https://goo.gl/maps/Rqx6AweVB4K2hoSF9
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.525577,29.124392,0</coordinates></Point></Placemark>
+<Placemark><name>Casa-Museo César Manrique</name><description>Haría
+Google Maps: https://goo.gl/maps/smZivwboeQHJUvyX8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.504036,29.141843,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador Rincón de Haría</name><description>Haría
+Google Maps: https://goo.gl/maps/3DQ65JMUYQF82e5E7
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.519207,29.144894,0</coordinates></Point></Placemark>
+<Placemark><name>Cueva de los Verdes</name><description>Cueva de los Verdes and Jameos del Agua
+Google Maps: https://goo.gl/maps/r4J672ckYEHEw1Rv6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.439364,29.160425,0</coordinates></Point></Placemark>
+<Placemark><name>Cueva de los Siete Lagos</name><description>Cueva de los Verdes and Jameos del Agua
+Google Maps: https://goo.gl/maps/x5cYrwiyFdmGSideA
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.438729,29.15799,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador del Río</name><description>Mirador del Río
+Google Maps: https://goo.gl/maps/1BgidyqtLHZJ8KDi9
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.481301,29.214419,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador de Nahum</name><description>Mirador del Río
+Google Maps: https://goo.gl/maps/DHArgj8h8W2o43EJ8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.484131,29.211226,0</coordinates></Point></Placemark>
+<Placemark><name>Playa Caletón Blanco</name><description>Órzola
+Google Maps: https://goo.gl/maps/GEfvkS6Rs2RUwS7v5
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.442681,29.21581,0</coordinates></Point></Placemark>
+<Placemark><name>Caleta del Sebo</name><description>La Graciosa
+Google Maps: https://goo.gl/maps/fMdz4u5YseRpRCXf8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-13.503571,29.231123,0</coordinates></Point></Placemark>
+<Placemark><name>Playa de las Conchas</name><description>La Graciosa
+Google Maps: https://goo.gl/maps/QCoz9vd6EU98RXJc9
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.515854,29.275087,0</coordinates></Point></Placemark>
+<Placemark><name>Casas de Pedro Barba</name><description>La Graciosa
+Google Maps: https://goo.gl/maps/45ee4oh7FfoRy2VQ6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-13.479895,29.261595,0</coordinates></Point></Placemark>
+<Placemark><name>Playa Francesca</name><description>La Graciosa
+Google Maps: https://goo.gl/maps/5hhDRxjnjqTKX7kH6
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.528057,29.220675,0</coordinates></Point></Placemark>
+<Placemark><name>Montaña Amarilla</name><description>La Graciosa
+Google Maps: https://goo.gl/maps/28Do8EZSMwsHqNV8A
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.54028,29.221951,0</coordinates></Point></Placemark>
+<Placemark><name>Playa La Cocina</name><description>La Graciosa
+Google Maps: https://goo.gl/maps/TFNUy3nMSsHrJ2sK8
+Guide: https://ilbackpacker.it/en/destinations-en/spagna-en/backpacking-lanzarote/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-13.536973,29.22066,0</coordinates></Point></Placemark>
+</Document>
+</kml>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Argentina – Il Backpacker</name>
+<description>The places mentioned in the guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/
+Positions: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>La Bombonera</name><description>What to do and see in Buenos Aires
+Google Maps: https://maps.app.goo.gl/GHD3e1qHco9Q4U5SA
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-58.364815,-34.635603,0</coordinates></Point></Placemark>
+<Placemark><name>El Caminito</name><description>What to do and see in Buenos Aires
+Google Maps: https://maps.app.goo.gl/qcbagyVNcodzGq917
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-58.362469,-34.639479,0</coordinates></Point></Placemark>
+<Placemark><name>El Ateneo</name><description>What to do and see in Buenos Aires
+Google Maps: https://maps.app.goo.gl/QguQavaVZcjQr2yX8
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-58.394245,-34.596472,0</coordinates></Point></Placemark>
+<Placemark><name>La Recoleta Cemetery</name><description>What to do and see in Buenos Aires
+Google Maps: https://maps.app.goo.gl/BjgJ9D3gLUzGrgY97
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-58.393505,-34.587654,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza Dorrego</name><description>What to do and see in Buenos Aires
+Google Maps: https://maps.app.goo.gl/aGetnhhB7wW4KDmi9
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-58.371777,-34.620474,0</coordinates></Point></Placemark>
+<Placemark><name>National Flag Memorial</name><description>What to do and see in Rosario
+Google Maps: https://maps.app.goo.gl/vyoTnmigzm8wKDdK6
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-60.630821,-32.947515,0</coordinates></Point></Placemark>
+<Placemark><name>Che Guevara’s birthplace</name><description>What to do and see in Rosario
+Google Maps: https://maps.app.goo.gl/HaVy1N4RVtazMSyq6
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-60.640129,-32.942396,0</coordinates></Point></Placemark>
+<Placemark><name>Florida</name><description>What to do and see in Rosario
+Google Maps: https://maps.app.goo.gl/jsDyXiDLZVrqyXPL6
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-60.687143,-32.882561,0</coordinates></Point></Placemark>
+<Placemark><name>Iglesia San Francisco</name><description>What to do and see in Salta
+Google Maps: https://maps.app.goo.gl/EpVsW6wvnGYr4SJF7
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-65.408199,-24.790287,0</coordinates></Point></Placemark>
+<Placemark><name>Cerro San Bernardo</name><description>What to do and see in Salta
+Google Maps: https://maps.app.goo.gl/BXAtp7CjYAPRzt7Y9
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-65.39307,-24.790077,0</coordinates></Point></Placemark>
+<Placemark><name>La Garganta del Diablo</name><description>What to do and see in Salta
+Google Maps: https://maps.app.goo.gl/ZSmuEkgP1uLY5Jmc6
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-65.699608,-25.84845,0</coordinates></Point></Placemark>
+<Placemark><name>El Anfiteatro</name><description>What to do and see in Salta
+Google Maps: https://maps.app.goo.gl/bFtXL3Exed4corrq8
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-65.700291,-25.855448,0</coordinates></Point></Placemark>
+<Placemark><name>El Sapo</name><description>What to do and see in Salta
+Google Maps: https://maps.app.goo.gl/U3QR2BsSFCRFQdzY7
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-65.728153,-25.944479,0</coordinates></Point></Placemark>
+<Placemark><name>El Fraile</name><description>What to do and see in Salta
+Google Maps: https://maps.app.goo.gl/L4J8RF4RugifuGpn8
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-65.743713,-25.949156,0</coordinates></Point></Placemark>
+<Placemark><name>Las Ventanas</name><description>What to do and see in Salta
+Google Maps: https://maps.app.goo.gl/pqWiJJRYt8Sn8gbEA
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-65.799152,-26.010523,0</coordinates></Point></Placemark>
+<Placemark><name>Quebrada de Humahuaca</name><description>What to do and see in Salta
+Google Maps: https://maps.app.goo.gl/5ms2cs9KCcZNPtvg9
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-65.333336,-23.100002,0</coordinates></Point></Placemark>
+<Placemark><name>Manzana de los Jesuitas</name><description>What to do and see in Cordoba
+Google Maps: https://maps.app.goo.gl/G4FPCwvr2G5Q4rBv6
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-64.186916,-31.418413,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador Lago Moreno</name><description>What to do and see in Bariloche
+Google Maps: https://maps.app.goo.gl/pFr31VHaEADJ1Z4q6
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-71.556286,-41.055504,0</coordinates></Point></Placemark>
+<Placemark><name>Laguna Escondida</name><description>What to do and see in Bariloche
+Google Maps: https://maps.app.goo.gl/pPme8Y9RPDtCgveQ7
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-71.566326,-41.060394,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador del Cerro Llao Llao</name><description>What to do and see in Bariloche
+Google Maps: https://maps.app.goo.gl/ujLK78LE3nkumjeF9
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-71.555325,-41.045975,0</coordinates></Point></Placemark>
+<Placemark><name>Cerro Campanario</name><description>What to do and see in Bariloche
+Google Maps: https://maps.app.goo.gl/zCF4DDNVJZXmYQeB7
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.474426,-41.070641,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador Condor</name><description>What to do and see in El Chalten
+Google Maps: https://maps.app.goo.gl/Tt4kB6VimBupXzscA
+Guide: https://ilbackpacker.it/en/destinations-en/argentina-en/backpacking-argentina/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-72.870991,-49.350334,0</coordinates></Point></Placemark>
+</Document>
+</kml>

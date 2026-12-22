@@ -1,0 +1,444 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Filippine – Il Backpacker</name>
+<description>I luoghi citati nella guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/
+Posizioni: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Ufficio immigrazione di Manila</name><description>Documenti e vaccinazioni per entrare nelle Filippine
+Google Maps: https://goo.gl/maps/7SKBetLkhDBPHwZt8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>120.975571,14.594433,0</coordinates></Point></Placemark>
+<Placemark><name>Chiesa di San Agustín</name><description>Intramuros
+Google Maps: https://goo.gl/maps/YJaJu1MiqS1UypDdA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>120.975212,14.589297,0</coordinates></Point></Placemark>
+<Placemark><name>Cattedrale di Manila</name><description>Intramuros
+Google Maps: https://goo.gl/maps/Bv4Hzv8sFZXSL3hr8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>120.973404,14.591741,0</coordinates></Point></Placemark>
+<Placemark><name>Casa Manila</name><description>Intramuros
+Google Maps: https://goo.gl/maps/3NEJk7FPKKKpYFCW8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>120.975189,14.589574,0</coordinates></Point></Placemark>
+<Placemark><name>Malate Church (Our Lady of Remedies)</name><description>Altri quartieri della città
+Google Maps: https://goo.gl/maps/AEP8vRxMc6P48mHh7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>120.984482,14.569228,0</coordinates></Point></Placemark>
+<Placemark><name>Zoo di Manila</name><description>Altri quartieri della città
+Google Maps: https://goo.gl/maps/7ggSRzUZNryh1Trh7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>120.98822,14.564597,0</coordinates></Point></Placemark>
+<Placemark><name>Brunch El Nido</name><description>Tour in barca
+Google Maps: https://goo.gl/maps/TTDj57zhR13UsK8K6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>119.389481,11.179655,0</coordinates></Point></Placemark>
+<Placemark><name>Nacpan Beach</name><description>Spiagge a El Nido e dintorni
+Google Maps: https://goo.gl/maps/4r2Y7XXB1gV5k4fZ9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>119.42775,11.321195,0</coordinates></Point></Placemark>
+<Placemark><name>Las Cabanas Beach</name><description>Spiagge a El Nido e dintorni
+Google Maps: https://goo.gl/maps/FuDg9fYgDjCRiYze8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>119.394947,11.14566,0</coordinates></Point></Placemark>
+<Placemark><name>Bulalacao Waterfalls</name><description>Cascate a El Nido
+Google Maps: https://goo.gl/maps/FEoVesfJMVkou4mU6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>119.449402,11.224356,0</coordinates></Point></Placemark>
+<Placemark><name>Canopy Walk</name><description>Taraw Peak e Canopy Walk
+Google Maps: https://goo.gl/maps/Xcv3zSYU2h3BtqU4A
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>119.390175,11.177581,0</coordinates></Point></Placemark>
+<Placemark><name>El Nido: terminal</name><description>Come raggiungere El Nido?
+Google Maps: https://goo.gl/maps/FsCuCfPyB8iRSmCs7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>119.395416,11.171476,0</coordinates></Point></Placemark>
+<Placemark><name>Roxas: terminal dei bus</name><description>Come raggiungere El Nido?
+Google Maps: https://goo.gl/maps/b1GrE1ZSByr1Eiou9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>119.341644,10.31997,0</coordinates></Point></Placemark>
+<Placemark><name>Port Barton: terminal</name><description>Come raggiungere El Nido?
+Google Maps: https://goo.gl/maps/vcy1G9kXMm6ZR1Au6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>119.177914,10.409106,0</coordinates></Point></Placemark>
+<Placemark><name>Coconut Beach</name><description>Spiagge
+Google Maps: https://goo.gl/maps/757nExahXpM9VkK96
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>119.161839,10.410689,0</coordinates></Point></Placemark>
+<Placemark><name>White Beach</name><description>Spiagge
+Google Maps: https://goo.gl/maps/TRptps2Nzsk9TSyC8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>119.155163,10.406188,0</coordinates></Point></Placemark>
+<Placemark><name>Pamuayan Beach</name><description>Spiagge
+Google Maps: https://goo.gl/maps/NZNdksFUWY46NXJ88
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>119.187698,10.432927,0</coordinates></Point></Placemark>
+<Placemark><name>Pamuayan Waterfalls</name><description>Cascate
+Google Maps: https://goo.gl/maps/hdfRoR6DB425vL1CA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>119.202446,10.416671,0</coordinates></Point></Placemark>
+<Placemark><name>Underground River</name><description>Fiume Sotterraneo
+Google Maps: https://goo.gl/maps/HrjMQh879naAHJfcA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>118.925682,10.19894,0</coordinates></Point></Placemark>
+<Placemark><name>Nagtabon Beach</name><description>Nagtabon Beach
+Google Maps: https://goo.gl/maps/PUzmLrs3eVViB22w6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>118.645233,9.934872,0</coordinates></Point></Placemark>
+<Placemark><name>Olangoan Waterfalls</name><description>Olangoan Waterfalls
+Google Maps: https://goo.gl/maps/Ac3br2ALMjYRVMwT6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>119.047501,10.023159,0</coordinates></Point></Placemark>
+<Placemark><name>Kayangan Lake</name><description>Island hopping tour a Coron
+Google Maps: https://goo.gl/maps/s3oDX5knY4kjiWx2A
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>120.226036,11.957834,0</coordinates></Point></Placemark>
+<Placemark><name>Barracuda Lake</name><description>Island hopping tour a Coron
+Google Maps: https://goo.gl/maps/raRDAAqzfV1cTsUL6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>120.216705,11.955056,0</coordinates></Point></Placemark>
+<Placemark><name>Twin Lagoon</name><description>Island hopping tour a Coron
+Google Maps: https://goo.gl/maps/J8Yk6NMe47JUKVRW6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>120.209557,11.947754,0</coordinates></Point></Placemark>
+<Placemark><name>Banul Beach</name><description>Island hopping tour a Coron
+Google Maps: https://goo.gl/maps/oMpZF4CnuZ3kXkty6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>120.193092,11.950267,0</coordinates></Point></Placemark>
+<Placemark><name>Malcapuya Island</name><description>Island hopping tour a Coron
+Google Maps: https://goo.gl/maps/9bEUFF45DHo4qHsz9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>120.113434,11.790659,0</coordinates></Point></Placemark>
+<Placemark><name>Bulog Dos Island</name><description>Island hopping tour a Coron
+Google Maps: https://goo.gl/maps/xCUhbCi6cfcx8mAv8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>120.134727,11.781292,0</coordinates></Point></Placemark>
+<Placemark><name>Black Island</name><description>Island hopping tour a Coron
+Google Maps: https://goo.gl/maps/tKnWMbhc4aWQ4qHo8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>119.818779,12.1559,0</coordinates></Point></Placemark>
+<Placemark><name>Mount Tapyas</name><description>Mount Tapyas
+Google Maps: https://goo.gl/maps/MyhZm6dwDqvzguur8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>120.204666,12.005111,0</coordinates></Point></Placemark>
+<Placemark><name>Maquinit Hot Spring</name><description>Maquinit Hot Spring
+Google Maps: https://goo.gl/maps/5PhXprtxVRJ1qt8u7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>120.228104,11.99177,0</coordinates></Point></Placemark>
+<Placemark><name>Coron Port</name><description>Come raggiungere Coron?
+Google Maps: https://goo.gl/maps/gzF1RQaBLH4C1xYy5
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>120.211342,11.991033,0</coordinates></Point></Placemark>
+<Placemark><name>Croce di Magellano</name><description>Cosa fare e vedere a Cebu City
+Google Maps: https://goo.gl/maps/rpwVesht7MNmPxDz9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>123.901955,10.293501,0</coordinates></Point></Placemark>
+<Placemark><name>Forte di San Pedro</name><description>Cosa fare e vedere a Cebu City
+Google Maps: https://goo.gl/maps/JxYvF4YxbF2p4cet6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>123.905632,10.292506,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza Independencia</name><description>Cosa fare e vedere a Cebu City
+Google Maps: https://goo.gl/maps/au3mFM79U4zBNeoS6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.904823,10.293015,0</coordinates></Point></Placemark>
+<Placemark><name>Sirao Garden</name><description>Cosa fare e vedere a Cebu City
+Google Maps: https://goo.gl/maps/5NviFG7czZbhV4946
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.866554,10.407079,0</coordinates></Point></Placemark>
+<Placemark><name>Temple of Leah</name><description>Cosa fare e vedere a Cebu City
+Google Maps: https://goo.gl/maps/qyJTP8cjT7thKXDH6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>123.873318,10.368869,0</coordinates></Point></Placemark>
+<Placemark><name>TOPS: punto panoramico</name><description>Cosa fare e vedere a Cebu City
+Google Maps: https://goo.gl/maps/S9gzYATpif3vECtKA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.870796,10.370963,0</coordinates></Point></Placemark>
+<Placemark><name>Cebu South Bus Terminal</name><description>Come raggiungere Cebu City?
+Google Maps: https://goo.gl/maps/VzkdxXgZnxhzSyWy5
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>123.893463,10.297899,0</coordinates></Point></Placemark>
+<Placemark><name>Chili Bar</name><description>Sardines Run
+Google Maps: https://goo.gl/maps/njWc8CzgwXmbAyAV7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>123.365753,9.94865,0</coordinates></Point></Placemark>
+<Placemark><name>Kasai Point (Moalboal)</name><description>Sardines Run
+Google Maps: https://goo.gl/maps/Gh19vRwt5WjzpkTS8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>123.367897,9.957311,0</coordinates></Point></Placemark>
+<Placemark><name>Talisay Point (Moalboal)</name><description>Sardines Run
+Google Maps: https://goo.gl/maps/Kq2YXc1VktnWXJMj8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>123.367733,9.942533,0</coordinates></Point></Placemark>
+<Placemark><name>Aguinid Falls</name><description>Altre cascate
+Google Maps: https://goo.gl/maps/gKfpXyB7GZTDPjEq5
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.302231,9.506585,0</coordinates></Point></Placemark>
+<Placemark><name>Inambakan Falls</name><description>Altre cascate
+Google Maps: https://goo.gl/maps/j9q2CynLZ4jyeaj78
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.338448,9.568589,0</coordinates></Point></Placemark>
+<Placemark><name>Kabutongan Falls</name><description>Altre cascate
+Google Maps: https://goo.gl/maps/durjdi7c9tFaC7C5A
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.330185,9.613734,0</coordinates></Point></Placemark>
+<Placemark><name>White Beach</name><description>White Beach
+Google Maps: https://goo.gl/maps/UAfTFRb7cKX6QZjP9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.368637,9.983979,0</coordinates></Point></Placemark>
+<Placemark><name>Osmeña Peak</name><description>Osmeña Peak e Casino Peak
+Google Maps: https://goo.gl/maps/Gejja424RqUB6c9X8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.442345,9.820149,0</coordinates></Point></Placemark>
+<Placemark><name>Moalboal: fermata del bus</name><description>Come raggiungere Moalboal?
+Google Maps: https://goo.gl/maps/X1iZ6aBgVWPLnPq29
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>123.393471,9.936243,0</coordinates></Point></Placemark>
+<Placemark><name>Tumalog Waterfalls</name><description>Oslob
+Google Maps: https://goo.gl/maps/3f4KicjaiL4j2o4h9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.369347,9.485885,0</coordinates></Point></Placemark>
+<Placemark><name>Sharks Tail Dive Resort</name><description>Immersioni con gli squali volpe
+Google Maps: https://goo.gl/maps/EidLkYqCAEBPztp8A
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>124.11879,11.328171,0</coordinates></Point></Placemark>
+<Placemark><name>Shark Point</name><description>Shark Point
+Google Maps: https://goo.gl/maps/HGSoRCw65u3cGyUe9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>124.111885,11.327178,0</coordinates></Point></Placemark>
+<Placemark><name>Langob Beach</name><description>Langob Beach
+Google Maps: https://goo.gl/maps/seJkVK5bgizMebfR6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>124.113491,11.345524,0</coordinates></Point></Placemark>
+<Placemark><name>Maya Bus Terminal</name><description>Come raggiungere Malapascua?
+Google Maps: https://goo.gl/maps/yNJFTzNxnAASqepQ6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>124.061417,11.279633,0</coordinates></Point></Placemark>
+<Placemark><name>Campanario de Dumaguete</name><description>Cosa fare e vedere a Dumaguete
+Google Maps: https://goo.gl/maps/fDtT1W29pzPJR1rp9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>123.307648,9.304957,0</coordinates></Point></Placemark>
+<Placemark><name>Cattedrale di Dumaguete</name><description>Cosa fare e vedere a Dumaguete
+Google Maps: https://goo.gl/maps/9mYekoiWpUP1ZMN49
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>123.307434,9.305418,0</coordinates></Point></Placemark>
+<Placemark><name>Silliman University</name><description>Cosa fare e vedere a Dumaguete
+Google Maps: https://goo.gl/maps/jQBTcuYRrZ9Sxf4V8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>123.307938,9.31092,0</coordinates></Point></Placemark>
+<Placemark><name>Balinsasayao Twin Lakes</name><description>Balinsasayao Twin Lakes
+Google Maps: https://goo.gl/maps/PSGutP5Vj46HfYJVA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.179359,9.353974,0</coordinates></Point></Placemark>
+<Placemark><name>Hey Dudz: noleggio scooter</name><description>Balinsasayao Twin Lakes
+Google Maps: https://goo.gl/maps/f6jxnwKwCu4ywcK4A
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>123.308464,9.303625,0</coordinates></Point></Placemark>
+<Placemark><name>Cascata Casaroro</name><description>Casaroro Falls
+Google Maps: https://goo.gl/maps/HrCmmLVvRXhz7R8z7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.205215,9.278643,0</coordinates></Point></Placemark>
+<Placemark><name>Pulangbato Falls</name><description>Pulangbato Falls e Red Rocks waterfall
+Google Maps: https://goo.gl/maps/PuWVcmTqzX62duu87
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.193489,9.321269,0</coordinates></Point></Placemark>
+<Placemark><name>Red Rock Hot Spring</name><description>Pulangbato Falls e Red Rocks waterfall
+Google Maps: https://goo.gl/maps/d5mMSMZ1M3zzow8k6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.196693,9.31425,0</coordinates></Point></Placemark>
+<Placemark><name>Apo Island</name><description>Apo Island
+Google Maps: https://goo.gl/maps/7YHo9quGioeMHLbx7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.271225,9.077876,0</coordinates></Point></Placemark>
+<Placemark><name>Casa Arrieta</name><description>Apo Island
+Google Maps: https://goo.gl/maps/pkbG4xiWgg4ZtS6n8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>123.307045,9.32021,0</coordinates></Point></Placemark>
+<Placemark><name>Mario’s Homestay</name><description>Apo Island
+Google Maps: https://goo.gl/maps/SHvNeJpjfRGYc7zc8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>123.268906,9.077519,0</coordinates></Point></Placemark>
+<Placemark><name>Liberty Lodge</name><description>Apo Island
+Google Maps: https://goo.gl/maps/wEm7aCtFGS8gaRJA9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>123.269089,9.078519,0</coordinates></Point></Placemark>
+<Placemark><name>Porto di Bato</name><description>Come raggiungere Dumaguete?
+Google Maps: https://goo.gl/maps/9cSA3c3pt6jcWPQp6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>123.301311,9.45914,0</coordinates></Point></Placemark>
+<Placemark><name>Porto di Tampi</name><description>Come raggiungere Dumaguete?
+Google Maps: https://goo.gl/maps/QbjbwtjMNvDjwmx5A
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>123.236496,9.441304,0</coordinates></Point></Placemark>
+<Placemark><name>Terminal di Bato</name><description>Come raggiungere Dumaguete?
+Google Maps: https://goo.gl/maps/71FFXDiPYZ1oEoe78
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>123.303612,9.45449,0</coordinates></Point></Placemark>
+<Placemark><name>Porto di Liloan</name><description>Come raggiungere Dumaguete?
+Google Maps: https://goo.gl/maps/Wzd8Ymw3c1BBvgno6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>123.302956,9.416599,0</coordinates></Point></Placemark>
+<Placemark><name>Fermata del bus vicino alla cattedrale</name><description>Come raggiungere Dauin?
+Google Maps: https://goo.gl/maps/i7SL8X8sbqPGiGc67
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>123.306938,9.30537,0</coordinates></Point></Placemark>
+<Placemark><name>Paliton Beach</name><description>Spiagge e Santuari Marini
+Google Maps: https://goo.gl/maps/g71C7pY5DgZ7dTDV6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.46225,9.178031,0</coordinates></Point></Placemark>
+<Placemark><name>Wonderland Restaurant</name><description>Spiagge e Santuari Marini
+Google Maps: https://goo.gl/maps/YeVWEucv8ohVcjLaA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>123.463776,9.183036,0</coordinates></Point></Placemark>
+<Placemark><name>Maite Marine Sanctuary</name><description>Spiagge e Santuari Marini
+Google Maps: https://goo.gl/maps/RCyMQq3ppmemi8LZ7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.498093,9.15218,0</coordinates></Point></Placemark>
+<Placemark><name>Tulapos Marine Sanctuary</name><description>Spiagge e Santuari Marini
+Google Maps: https://goo.gl/maps/cfcyRPt4arfwTziY8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.643208,9.284207,0</coordinates></Point></Placemark>
+<Placemark><name>Salagdoong Beach</name><description>Spiagge e Santuari Marini
+Google Maps: https://goo.gl/maps/VvqhD3qyEB84ajzr7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.681671,9.213114,0</coordinates></Point></Placemark>
+<Placemark><name>Cambugahay Falls</name><description>Cascate di Siquijor
+Google Maps: https://goo.gl/maps/qn1Gn5XCP4Aq1VSy6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.62674,9.140076,0</coordinates></Point></Placemark>
+<Placemark><name>Locong Falls</name><description>Cascate di Siquijor
+Google Maps: https://goo.gl/maps/PGosKTB4PFpZK5c59
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.619293,9.128775,0</coordinates></Point></Placemark>
+<Placemark><name>Kawasan Falls</name><description>Cascate di Siquijor
+Google Maps: https://goo.gl/maps/fA38yRLELuA4mVmW7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.617531,9.132908,0</coordinates></Point></Placemark>
+<Placemark><name>Sambulawan Underground River</name><description>Cascate di Siquijor
+Google Maps: https://goo.gl/maps/tBAXSbuT3Suq199T8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>123.639572,9.14853,0</coordinates></Point></Placemark>
+<Placemark><name>Lugnason Falls</name><description>Cascate di Siquijor
+Google Maps: https://goo.gl/maps/CtH6t4t3eAvq6Dj77
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.534142,9.148049,0</coordinates></Point></Placemark>
+<Placemark><name>Albero incantato di Balete</name><description>Cascate di Siquijor
+Google Maps: https://goo.gl/maps/17LUuiHiVs8jEq3KA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>123.575493,9.120944,0</coordinates></Point></Placemark>
+<Placemark><name>Hidden Valley</name><description>Cascate di Siquijor
+Google Maps: https://goo.gl/maps/kp28FW1qbXpxkmCbA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>123.577202,9.115894,0</coordinates></Point></Placemark>
+<Placemark><name>Convento di Lazi</name><description>Lazi Convent
+Google Maps: https://goo.gl/maps/p8R6cZisH4BqTMm18
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>123.633904,9.127838,0</coordinates></Point></Placemark>
+<Placemark><name>Twenty4 Restaurant</name><description>Lazi Convent
+Google Maps: https://goo.gl/maps/o2KWQCDLBXxhMqsz6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>123.635056,9.126236,0</coordinates></Point></Placemark>
+<Placemark><name>Roch Cuisine</name><description>Lazi Convent
+Google Maps: https://goo.gl/maps/yfDA8ksBVzqtuT3u6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>123.48494,9.165629,0</coordinates></Point></Placemark>
+<Placemark><name>Cantabon Cave</name><description>Mt. Bandilaan National Park
+Google Maps: https://goo.gl/maps/RA3AbzaYwHYMa5Tw8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.563988,9.187742,0</coordinates></Point></Placemark>
+<Placemark><name>Cangbangag Falls</name><description>Mt. Bandilaan National Park
+Google Maps: https://goo.gl/maps/ThUFsgSriz9KfFdd6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.613647,9.196517,0</coordinates></Point></Placemark>
+<Placemark><name>Porto di Dumaguete</name><description>Come raggiungere Siquijor?
+Google Maps: https://goo.gl/maps/xyqkZhL8oUyAPcH27
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>123.310791,9.312546,0</coordinates></Point></Placemark>
+<Placemark><name>Porto di Santander (Liloan/Mainit)</name><description>Come raggiungere Siquijor?
+Google Maps: https://goo.gl/maps/oVsqyYQMprEGrHSj8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>123.359337,9.432543,0</coordinates></Point></Placemark>
+<Placemark><name>Alona Beach</name><description>Panglao
+Google Maps: https://goo.gl/maps/6XbXcT4dtXmT6FCh7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.774033,9.548556,0</coordinates></Point></Placemark>
+<Placemark><name>South Palms Resort</name><description>Panglao
+Google Maps: https://goo.gl/maps/zeoyM46xgycTByAu8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>123.798294,9.552551,0</coordinates></Point></Placemark>
+<Placemark><name>Hinagdanan Cave</name><description>Panglao
+Google Maps: https://goo.gl/maps/kwzTu7S9xxdk88XJ8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.800926,9.625462,0</coordinates></Point></Placemark>
+<Placemark><name>Balicasag Island</name><description>Island Hopping
+Google Maps: https://goo.gl/maps/Fd4rpWfzPRYNckMz8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.684326,9.517173,0</coordinates></Point></Placemark>
+<Placemark><name>Virgin Island</name><description>Island Hopping
+Google Maps: https://goo.gl/maps/owd9Xt61DRWU13jeA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.717209,9.555956,0</coordinates></Point></Placemark>
+<Placemark><name>Loboc River Cruise</name><description>Loboc River
+Google Maps: https://goo.gl/maps/95B7brHBaBgi6Bbn6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>124.030182,9.634817,0</coordinates></Point></Placemark>
+<Placemark><name>Chocolate Hills</name><description>Chocolate Hills
+Google Maps: https://goo.gl/maps/tkJY8aUnCJhLqUGGA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>124.168549,9.798184,0</coordinates></Point></Placemark>
+<Placemark><name>Kawasan Falls</name><description>Cascate a Bohol
+Google Maps: https://goo.gl/maps/cPpCzVV2mXBkoQmq9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.944527,9.766809,0</coordinates></Point></Placemark>
+<Placemark><name>Mag-Aso Falls</name><description>Cascate a Bohol
+Google Maps: https://goo.gl/maps/dCF2VZ9mQd7RBUheA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.910751,9.784594,0</coordinates></Point></Placemark>
+<Placemark><name>Camugao Falls</name><description>Cascate a Bohol
+Google Maps: https://goo.gl/maps/vBNBRfL1hQ8uDgEw5
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>123.966209,9.781848,0</coordinates></Point></Placemark>
+<Placemark><name>Pahangog Falls</name><description>Cascate a Bohol
+Google Maps: https://goo.gl/maps/ptjBwMSCYKrubGKT7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>124.159256,9.644527,0</coordinates></Point></Placemark>
+<Placemark><name>Cabagnow Cave Pool</name><description>Anda
+Google Maps: https://goo.gl/maps/WLULVG444F2DdZmT9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>124.570335,9.733298,0</coordinates></Point></Placemark>
+<Placemark><name>Quinale Beach</name><description>Anda
+Google Maps: https://goo.gl/maps/j1TKiUt9E9VfX9H76
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>124.577126,9.742953,0</coordinates></Point></Placemark>
+<Placemark><name>Cadapdapan Rice Terraces</name><description>Anda
+Google Maps: https://goo.gl/maps/4Nm1uP9wmpv35iMC8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>124.419403,9.827834,0</coordinates></Point></Placemark>
+<Placemark><name>Eleuterio’s Restaurant and Rice Terraces</name><description>Anda
+Google Maps: https://goo.gl/maps/KjmoCkxxJkhkdcTs6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>124.41935,9.827932,0</coordinates></Point></Placemark>
+<Placemark><name>Cascata Can-umantad</name><description>Anda
+Google Maps: https://goo.gl/maps/B8VWf27UZ4rXjUzG8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>124.419762,9.830159,0</coordinates></Point></Placemark>
+<Placemark><name>Porto di Tagbilaran</name><description>Come raggiungere Bohol?
+Google Maps: https://goo.gl/maps/k6rsqHqaK2XxnFjw9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>123.847324,9.649908,0</coordinates></Point></Placemark>
+<Placemark><name>Porto di Tubigon</name><description>Come raggiungere Bohol?
+Google Maps: https://goo.gl/maps/QXEZkM6d6UiCPsEN8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>123.956718,9.957362,0</coordinates></Point></Placemark>
+<Placemark><name>Porto di Getafe</name><description>Come raggiungere Bohol?
+Google Maps: https://goo.gl/maps/wQXMNkivoG4mo5rv6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>124.158195,10.15362,0</coordinates></Point></Placemark>
+<Placemark><name>Porto di Balbagon</name><description>Come raggiungere Bohol?
+Google Maps: https://goo.gl/maps/ixRJzZ3PY6sbBUg29
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>124.737453,9.24328,0</coordinates></Point></Placemark>
+<Placemark><name>Porto di Jagna</name><description>Come raggiungere Bohol?
+Google Maps: https://goo.gl/maps/Aic2AG8kMzbX697x9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>124.367401,9.647921,0</coordinates></Point></Placemark>
+<Placemark><name>Bohol: stazione dei jeepney</name><description>Come raggiungere Bohol?
+Google Maps: https://goo.gl/maps/D16r9MW6fFTWotvE9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>123.857239,9.642541,0</coordinates></Point></Placemark>
+<Placemark><name>Mantigue: imbarco</name><description>Mantigue Island
+Google Maps: https://goo.gl/maps/LtuBsMu5jiqdKt7d9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>124.823166,9.171381,0</coordinates></Point></Placemark>
+<Placemark><name>White Island</name><description>White Island
+Google Maps: https://goo.gl/maps/ZjrfmcvqDqJXYwg7A
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>124.654922,9.258085,0</coordinates></Point></Placemark>
+<Placemark><name>Sunken Cemetery</name><description>Rovine chiesa spagnola e Cimitero sommerso
+Google Maps: https://goo.gl/maps/aWLYERqTrWV7tcW18
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>124.632771,9.206803,0</coordinates></Point></Placemark>
+<Placemark><name>Old Spanish Church Ruins</name><description>Rovine chiesa spagnola e Cimitero sommerso
+Google Maps: https://goo.gl/maps/xpYbEJDGv458yDK26
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>124.634727,9.201935,0</coordinates></Point></Placemark>
+<Placemark><name>Katibawasan Falls</name><description>Cascate a Camiguin
+Google Maps: https://goo.gl/maps/Aitg33KUtbUwP8a57
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>124.717934,9.213578,0</coordinates></Point></Placemark>
+<Placemark><name>Binangawan Falls</name><description>Cascate a Camiguin
+Google Maps: https://goo.gl/maps/EUPY9iXEbBcsNCrf7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>124.733177,9.155963,0</coordinates></Point></Placemark>
+<Placemark><name>Tusan Falls</name><description>Cascate a Camiguin
+Google Maps: https://goo.gl/maps/R7jd6y2fBBCzKpbM8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>124.680977,9.176833,0</coordinates></Point></Placemark>
+<Placemark><name>Ardent Hot Spring</name><description>Ardent Hot Spring
+Google Maps: https://goo.gl/maps/AXT6xmCYRGqpSAC7A
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>124.688194,9.226452,0</coordinates></Point></Placemark>
+<Placemark><name>Camiguin: ufficio DENR</name><description>Trekking sull’isola
+Google Maps: https://goo.gl/maps/7GxNEqSv58wkQP9L7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>124.726494,9.245184,0</coordinates></Point></Placemark>
+<Placemark><name>Calvario (Old Volcano)</name><description>Trekking sull’isola
+Google Maps: https://goo.gl/maps/Ks8zDcAxQBtduwEi6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>124.640427,9.210709,0</coordinates></Point></Placemark>
+<Placemark><name>Giant Clams Sanctuary and White Beach</name><description>Giant Clams Sanctuary &amp; White Beach
+Google Maps: https://goo.gl/maps/bKMSeNQS9gjVdy8t8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>124.803032,9.105675,0</coordinates></Point></Placemark>
+<Placemark><name>Soda Water Pool</name><description>Giant Clams Sanctuary &amp; White Beach
+Google Maps: https://goo.gl/maps/eNoNZk3fFiGin5xc6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>124.656971,9.171068,0</coordinates></Point></Placemark>
+<Placemark><name>Sto Niño Cold Spring</name><description>Giant Clams Sanctuary &amp; White Beach
+Google Maps: https://goo.gl/maps/kRaRDeqMCZxx94H99
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>124.674339,9.150047,0</coordinates></Point></Placemark>
+<Placemark><name>Porto di Benoni</name><description>Come raggiungere Camiguin?
+Google Maps: https://goo.gl/maps/ZiQNbjHmMXj8K9k68
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>124.793945,9.139236,0</coordinates></Point></Placemark>
+<Placemark><name>Porto di Balingoan</name><description>Come raggiungere Camiguin?
+Google Maps: https://goo.gl/maps/wPwXXx7vQkopfuvN7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>124.846207,9.005637,0</coordinates></Point></Placemark>
+<Placemark><name>Cloud 9 Surfing Area</name><description>Surf
+Google Maps: https://goo.gl/maps/xXfeUrPCcS1jiWAb9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>126.1651,9.813645,0</coordinates></Point></Placemark>
+<Placemark><name>Guyam Island</name><description>Tour in Barca
+Google Maps: https://goo.gl/maps/GbxCEN3hyN3dCExj7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>126.167923,9.765263,0</coordinates></Point></Placemark>
+<Placemark><name>Naked Island</name><description>Tour in Barca
+Google Maps: https://goo.gl/maps/Nw8T43mUYjL1sxcs7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>126.125935,9.734855,0</coordinates></Point></Placemark>
+<Placemark><name>Kawhagan Island</name><description>Tour in Barca
+Google Maps: https://goo.gl/maps/2CWuqpT82oiKx5Qy6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>125.893791,9.922237,0</coordinates></Point></Placemark>
+<Placemark><name>Porto di Del Carmen</name><description>Tour in Barca
+Google Maps: https://goo.gl/maps/JQyDT2sSSFbiLaCx6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>125.968552,9.867507,0</coordinates></Point></Placemark>
+<Placemark><name>Casolian Island</name><description>Tour in Barca
+Google Maps: https://goo.gl/maps/g8qxkYW6skbq3YBCA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>126.081738,9.692863,0</coordinates></Point></Placemark>
+<Placemark><name>Coconut Viewpoint</name><description>Tour dell’isola
+Google Maps: https://goo.gl/maps/AhHQtDVajEcAdbJR6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>126.059303,9.81233,0</coordinates></Point></Placemark>
+<Placemark><name>Coconut Road</name><description>Tour dell’isola
+Google Maps: https://goo.gl/maps/mP6EZbqJgLti6PiAA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>126.054787,9.816543,0</coordinates></Point></Placemark>
+<Placemark><name>Maasin Bridge</name><description>Tour dell’isola
+Google Maps: https://goo.gl/maps/tgRKVNMrA3UNPocT7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>126.056202,9.821447,0</coordinates></Point></Placemark>
+<Placemark><name>Magpupungko Tidal Pool</name><description>Tour dell’isola
+Google Maps: https://goo.gl/maps/uABHcTwas7SQuobk8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>126.119919,9.875506,0</coordinates></Point></Placemark>
+<Placemark><name>Magpopongko White Beach</name><description>Tour dell’isola
+Google Maps: https://goo.gl/maps/ghWESUAeFjEGCvaTA
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>126.117966,9.874721,0</coordinates></Point></Placemark>
+<Placemark><name>Pacifico Beach</name><description>Tour dell’isola
+Google Maps: https://goo.gl/maps/TKUyrXA2nQXshZv9A
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>126.101608,9.947261,0</coordinates></Point></Placemark>
+<Placemark><name>Alegria Beach</name><description>Tour dell’isola
+Google Maps: https://goo.gl/maps/JKn8LcJjH5CYQEAP9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>126.071217,10.053349,0</coordinates></Point></Placemark>
+<Placemark><name>Taktak Falls</name><description>Tour dell’isola
+Google Maps: https://goo.gl/maps/pyraJztewqnkSE3Z6
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>126.043457,10.034262,0</coordinates></Point></Placemark>
+<Placemark><name>Balingoan: terminal dei bus</name><description>Come raggiungere Siargao?
+Google Maps: https://goo.gl/maps/HJUuncQGGKcu6BT39
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>124.845375,9.003785,0</coordinates></Point></Placemark>
+<Placemark><name>Porto di Dapa</name><description>Come raggiungere Siargao?
+Google Maps: https://goo.gl/maps/ovPKVZ9RegqBSbBD9
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>126.050407,9.755104,0</coordinates></Point></Placemark>
+<Placemark><name>Aeroporto di Siargao</name><description>Come raggiungere Siargao?
+Google Maps: https://goo.gl/maps/4BwY6bX1VvUvfRWu8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>126.015907,9.856816,0</coordinates></Point></Placemark>
+<Placemark><name>HSBC Makati</name><description>Altri costi (prelievi e sim card)
+Google Maps: https://maps.app.goo.gl/eDBqfGPK9U7FppoA7
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>121.021271,14.55626,0</coordinates></Point></Placemark>
+<Placemark><name>HSBC Cebu</name><description>Altri costi (prelievi e sim card)
+Google Maps: https://maps.app.goo.gl/rqzgQvcYcHTh2FcV8
+Guida: https://ilbackpacker.it/destinzioni/viaggio-filippine/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>123.906448,10.316364,0</coordinates></Point></Placemark>
+</Document>
+</kml>

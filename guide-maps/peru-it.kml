@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Perù – Il Backpacker</name>
+<description>I luoghi citati nella guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/
+Posizioni: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Plaza Mayor</name><description>Visita il centro storico
+Google Maps: https://maps.app.goo.gl/dqrhro7An3jdUFYQ8
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-77.030571,-12.045935,0</coordinates></Point></Placemark>
+<Placemark><name>Palazzo del governo (Lima)</name><description>Visita il centro storico
+Google Maps: https://maps.app.goo.gl/1v2nQxC7ZVLoN5Eu5
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-77.029888,-12.045139,0</coordinates></Point></Placemark>
+<Placemark><name>Parque Kennedy</name><description>Miraflores
+Google Maps: https://maps.app.goo.gl/RVexerEpTjMyakkTA
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-77.030174,-12.121739,0</coordinates></Point></Placemark>
+<Placemark><name>Parque del Amor</name><description>Miraflores
+Google Maps: https://maps.app.goo.gl/RjSjnEBXmFtE8tGu9
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-77.036053,-12.126754,0</coordinates></Point></Placemark>
+<Placemark><name>Circuito Mágico del Agua</name><description>Parque de la Reserva
+Google Maps: https://maps.app.goo.gl/79EajneyEYeheBdr9
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-77.034546,-12.071285,0</coordinates></Point></Placemark>
+<Placemark><name>Museo Julio C. Tello</name><description>Cosa fare e vedere a Paracas
+Google Maps: https://maps.app.goo.gl/mBQgupoYUTD9NytZA
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-76.273117,-13.867923,0</coordinates></Point></Placemark>
+<Placemark><name>Tambo Colorado</name><description>Cosa fare e vedere a Paracas
+Google Maps: https://maps.app.goo.gl/rGMgzfZUZCpXHati6
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-75.829391,-13.705103,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza de Armas</name><description>Visita il centro storico
+Google Maps: https://maps.app.goo.gl/T3iZnDpZDG54mPAt8
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.978809,-13.516751,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza San Francisco</name><description>Visita il centro storico
+Google Maps: https://maps.app.goo.gl/6ce7d5r15RYsna4Z6
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-71.981365,-13.518505,0</coordinates></Point></Placemark>
+<Placemark><name>Convento di San Francisco: museo e catacombe</name><description>Visita il centro storico
+Google Maps: https://maps.app.goo.gl/ZGv3BeehD3aX5Sfq6
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.981865,-13.518527,0</coordinates></Point></Placemark>
+<Placemark><name>Tambomachay</name><description>Cusco -&gt; Tambomachay/Pukapukara
+Google Maps: https://maps.app.goo.gl/xZiKdvxrYtduqHqR7
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.967426,-13.478784,0</coordinates></Point></Placemark>
+<Placemark><name>Puka Pukara</name><description>Cusco -&gt; Tambomachay/Pukapukara
+Google Maps: https://maps.app.goo.gl/UsBsYpwN7poP8sd99
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.962116,-13.483274,0</coordinates></Point></Placemark>
+<Placemark><name>Monkey Temple</name><description>Tempio della Luna -&gt; Tempio della scimmia
+Google Maps: https://maps.app.goo.gl/bymd1p1CudqN95Fg8
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.965725,-13.508391,0</coordinates></Point></Placemark>
+<Placemark><name>Q’Enqo</name><description>Tempio della scimmia-&gt; Q’Enqo
+Google Maps: https://maps.app.goo.gl/kUTctLuiZ9w8ikbcA
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.970646,-13.508898,0</coordinates></Point></Placemark>
+<Placemark><name>Sacsayhuaman</name><description>Q’Enqo -&gt; Sacsayhuaman
+Google Maps: https://maps.app.goo.gl/cnvQJoYB2kzqajc8A
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-71.980705,-13.506691,0</coordinates></Point></Placemark>
+<Placemark><name>Cusco: colectivos per Urubamba</name><description>Giorno 2 Machu Picchu -&gt; Hidroelettrica -&gt; Cusco
+Google Maps: https://maps.app.goo.gl/2whLTajowFq6MpNe6
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.977695,-13.523616,0</coordinates></Point></Placemark>
+<Placemark><name>Inka Watana</name><description>Giorno 2 Machu Picchu -&gt; Hidroelettrica -&gt; Cusco
+Google Maps: https://maps.app.goo.gl/xkVzvYL5kD1gSBDJA
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-72.266933,-13.255383,0</coordinates></Point></Placemark>
+<Placemark><name>Plaza de Armas</name><description>Visita il centro storico
+Google Maps: https://maps.app.goo.gl/GDtNi9u8Z4ayjnaS9
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.536972,-16.398826,0</coordinates></Point></Placemark>
+<Placemark><name>Mercato San Camilo</name><description>Visita il centro storico
+Google Maps: https://maps.app.goo.gl/cLAq66uXWeW25vnA7
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.535076,-16.40298,0</coordinates></Point></Placemark>
+<Placemark><name>Mirador Yanahuara</name><description>Visita il centro storico
+Google Maps: https://maps.app.goo.gl/RJ5pjekaSpPDeTZF7
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-71.541752,-16.387475,0</coordinates></Point></Placemark>
+<Placemark><name>Museo Santuarios Andinos</name><description>Visita il centro storico
+Google Maps: https://maps.app.goo.gl/xzg2L1BiAxPCSEZk6
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.537533,-16.39969,0</coordinates></Point></Placemark>
+<Placemark><name>Convento de Santa Catalina</name><description>Visita il centro storico
+Google Maps: https://maps.app.goo.gl/MhKm638A9LBQHPDN6
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-71.536678,-16.3957,0</coordinates></Point></Placemark>
+<Placemark><name>Cruz del Condor</name><description>Giorno 1 Cabanaconde -&gt; Sangalle
+Google Maps: https://maps.app.goo.gl/Z2JfBjFVW1B4qbfH9
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>-71.906445,-15.61115,0</coordinates></Point></Placemark>
+<Placemark><name>Chan Chan</name><description>Le rovine di Chan Chan
+Google Maps: https://maps.app.goo.gl/mUop3RRkzRPXyN6RA
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-79.075008,-8.105995,0</coordinates></Point></Placemark>
+<Placemark><name>Huaca de la Luna</name><description>Huaca de la Luna (tempio della luna)
+Google Maps: https://maps.app.goo.gl/4QN3wRbaJrSWqrqr7
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-78.991856,-8.136311,0</coordinates></Point></Placemark>
+<Placemark><name>Ventanillas de Otuzco</name><description>Ventanillas de Otuzco
+Google Maps: https://maps.app.goo.gl/ifjqCPX9hbtpPEJHA
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-78.457706,-7.12589,0</coordinates></Point></Placemark>
+<Placemark><name>Nuevo Tingo</name><description>Kuélap
+Google Maps: https://maps.app.goo.gl/JcWZ5G2m5S6VVmp97
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-77.910095,-6.373729,0</coordinates></Point></Placemark>
+<Placemark><name>Chachapoyas: terminal dei bus</name><description>Kuélap
+Google Maps: https://maps.app.goo.gl/m9eqQMsdCoXpdDP39
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-blue</styleUrl><Point><coordinates>-77.862949,-6.231379,0</coordinates></Point></Placemark>
+<Placemark><name>Sarcofagi di Karajía</name><description>Karajia
+Google Maps: https://maps.app.goo.gl/pYSfFtyzkEhtgWah8
+Guida: https://ilbackpacker.it/destinzioni/peru/viaggio-peru/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>-78.022362,-6.162138,0</coordinates></Point></Placemark>
+</Document>
+</kml>

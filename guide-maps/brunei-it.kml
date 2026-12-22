@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Brunei – Il Backpacker</name>
+<description>I luoghi citati nella guida: https://ilbackpacker.it/destinzioni/brunei/viaggio-brunei/
+Posizioni: © OpenStreetMap contributors (ODbL), Overture Maps Foundation.</description>
+<Style id="placemark-red"><IconStyle><color>ff3643f4</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-blue"><IconStyle><color>fff39621</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-green"><IconStyle><color>ff50af4c</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="placemark-orange"><IconStyle><color>ff0098ff</color><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Placemark><name>Sultan Omar Ali Saifuddin Mosque</name><description>Moschee
+Google Maps: https://maps.app.goo.gl/RrkPE6hV6atMEHpBA
+Guida: https://ilbackpacker.it/destinzioni/brunei/viaggio-brunei/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.93914,4.889578,0</coordinates></Point></Placemark>
+<Placemark><name>Jame’ Asr Hassanil Bolkiah Mosque</name><description>Moschee
+Google Maps: https://maps.app.goo.gl/imX1XSZEr1DTnRVv5
+Guida: https://ilbackpacker.it/destinzioni/brunei/viaggio-brunei/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.921928,4.897822,0</coordinates></Point></Placemark>
+<Placemark><name>Kampong Ayer</name><description>Kampong Ayer
+Google Maps: https://maps.app.goo.gl/SgVeFGKYnxRrBzFs6
+Guida: https://ilbackpacker.it/destinzioni/brunei/viaggio-brunei/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.943893,4.88186,0</coordinates></Point></Placemark>
+<Placemark><name>Raja Isteri Pengiran Anak Hajah Saleha Bridge</name><description>Kampong Ayer
+Google Maps: https://maps.app.goo.gl/v7Mvk4gdYJDBaj2Z9
+Guida: https://ilbackpacker.it/destinzioni/brunei/viaggio-brunei/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.949177,4.876639,0</coordinates></Point></Placemark>
+<Placemark><name>Royal Regalia Museum</name><description>Musei
+Google Maps: https://maps.app.goo.gl/WWRsRDxsqt2UffTf9
+Guida: https://ilbackpacker.it/destinzioni/brunei/viaggio-brunei/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.941528,4.892889,0</coordinates></Point></Placemark>
+<Placemark><name>Malay Technology Museum</name><description>Musei
+Google Maps: https://maps.app.goo.gl/teY5i3ibPnQqipY76
+Guida: https://ilbackpacker.it/destinzioni/brunei/viaggio-brunei/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.969627,4.883617,0</coordinates></Point></Placemark>
+<Placemark><name>Brunei Maritime Museum</name><description>Musei
+Google Maps: https://maps.app.goo.gl/HuY3tvMNw8i3qrMa9
+Guida: https://ilbackpacker.it/destinzioni/brunei/viaggio-brunei/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.968567,4.88187,0</coordinates></Point></Placemark>
+<Placemark><name>Brunei History Center</name><description>Musei
+Google Maps: https://maps.app.goo.gl/pkmYFnSvagF5CSHD9
+Guida: https://ilbackpacker.it/destinzioni/brunei/viaggio-brunei/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.941673,4.891846,0</coordinates></Point></Placemark>
+<Placemark><name>Tasek Lama Recreational Park</name><description>Tasek Lama Recreational Park
+Google Maps: https://maps.app.goo.gl/uVJt87vhBYKYbzQM7
+Guida: https://ilbackpacker.it/destinzioni/brunei/viaggio-brunei/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.944283,4.901685,0</coordinates></Point></Placemark>
+<Placemark><name>Gadong Night Market</name><description>Gadong Night Market
+Google Maps: https://maps.app.goo.gl/eAFgvVSvAhLFy73j7
+Guida: https://ilbackpacker.it/destinzioni/brunei/viaggio-brunei/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.919395,4.90496,0</coordinates></Point></Placemark>
+<Placemark><name>Kianggeh Market</name><description>Gadong Night Market
+Google Maps: https://maps.app.goo.gl/eb7nixJG9WA97mj39
+Guida: https://ilbackpacker.it/destinzioni/brunei/viaggio-brunei/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.944633,4.890259,0</coordinates></Point></Placemark>
+<Placemark><name>The Empire Brunei (hotel)</name><description>Come raggiungere Bandar Seri Begawan?
+Google Maps: https://maps.app.goo.gl/6SvmuxSSeoTCDnJK7
+Guida: https://ilbackpacker.it/destinzioni/brunei/viaggio-brunei/</description><styleUrl>#placemark-orange</styleUrl><Point><coordinates>114.853447,4.968348,0</coordinates></Point></Placemark>
+<Placemark><name>Billionth Barrel Monument</name><description>Come raggiungere Bandar Seri Begawan?
+Google Maps: https://maps.app.goo.gl/jTRkKsHJ155RCwzJA
+Guida: https://ilbackpacker.it/destinzioni/brunei/viaggio-brunei/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.317177,4.616758,0</coordinates></Point></Placemark>
+<Placemark><name>Pantai Jerudong</name><description>Ulu Temburong National Park
+Google Maps: https://maps.app.goo.gl/MLSXT7jy4apA6AMK6
+Guida: https://ilbackpacker.it/destinzioni/brunei/viaggio-brunei/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>114.839111,4.955859,0</coordinates></Point></Placemark>
+<Placemark><name>Pantai Muara</name><description>Ulu Temburong National Park
+Google Maps: https://maps.app.goo.gl/cP6b6U1Yg9JeaBsT6
+Guida: https://ilbackpacker.it/destinzioni/brunei/viaggio-brunei/</description><styleUrl>#placemark-green</styleUrl><Point><coordinates>115.076942,5.038087,0</coordinates></Point></Placemark>
+<Placemark><name>Oceanic Quest Sdn Bhd</name><description>Ulu Temburong National Park
+Google Maps: https://maps.app.goo.gl/qiYobXad2oCZUGfR9
+Guida: https://ilbackpacker.it/destinzioni/brunei/viaggio-brunei/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>115.061333,5.025187,0</coordinates></Point></Placemark>
+<Placemark><name>Banca BIBD in centro</name><description>Altri costi (prelievi e sim card)
+Google Maps: https://maps.app.goo.gl/reX8aN2zZErneGCK9
+Guida: https://ilbackpacker.it/destinzioni/brunei/viaggio-brunei/</description><styleUrl>#placemark-red</styleUrl><Point><coordinates>114.94236,4.888585,0</coordinates></Point></Placemark>
+</Document>
+</kml>
